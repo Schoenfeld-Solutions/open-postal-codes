@@ -103,7 +103,7 @@
       "location_rank": 1,
       "postal_code_rank": 8,
       "source": "address_fallback",
-      "evidence_count": 569
+      "evidence_count": 667
     },
     {
       "code": "1004",
@@ -116,7 +116,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1227
+      "evidence_count": 1237
     },
     {
       "code": "1005",
@@ -129,7 +129,7 @@
       "location_rank": 1,
       "postal_code_rank": 6,
       "source": "address_fallback",
-      "evidence_count": 765
+      "evidence_count": 768
     },
     {
       "code": "1006",
@@ -142,7 +142,7 @@
       "location_rank": 1,
       "postal_code_rank": 7,
       "source": "address_fallback",
-      "evidence_count": 749
+      "evidence_count": 750
     },
     {
       "code": "1007",
@@ -155,7 +155,7 @@
       "location_rank": 1,
       "postal_code_rank": 2,
       "source": "address_fallback",
-      "evidence_count": 1030
+      "evidence_count": 1031
     },
     {
       "code": "1008",
@@ -257,7 +257,7 @@
       "time_zone": "W. Europe Standard Time",
       "is_primary_location": true,
       "location_rank": 1,
-      "postal_code_rank": 4,
+      "postal_code_rank": 5,
       "source": "address_fallback",
       "evidence_count": 805
     },
@@ -309,9 +309,9 @@
       "time_zone": "W. Europe Standard Time",
       "is_primary_location": true,
       "location_rank": 1,
-      "postal_code_rank": 5,
+      "postal_code_rank": 4,
       "source": "address_fallback",
-      "evidence_count": 805
+      "evidence_count": 806
     },
     {
       "code": "1020",
@@ -389,7 +389,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 299
+      "evidence_count": 300
     },
     {
       "code": "1023",
@@ -402,7 +402,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 495
+      "evidence_count": 496
     },
     {
       "code": "1024",
@@ -558,7 +558,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 987
+      "evidence_count": 989
     },
     {
       "code": "1031",
@@ -649,7 +649,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 297
+      "evidence_count": 298
     },
     {
       "code": "1035",
@@ -714,7 +714,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1461
+      "evidence_count": 1462
     },
     {
       "code": "1040",
@@ -779,7 +779,7 @@
       "location_rank": 4,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 87
+      "evidence_count": 88
     },
     {
       "code": "1041",
@@ -805,7 +805,7 @@
       "location_rank": 5,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 45
+      "evidence_count": 54
     },
     {
       "code": "1041",
@@ -818,7 +818,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 248
+      "evidence_count": 265
     },
     {
       "code": "1041",
@@ -857,7 +857,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 156
+      "evidence_count": 159
     },
     {
       "code": "1042",
@@ -961,7 +961,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1661
+      "evidence_count": 1663
     },
     {
       "code": "1053",
@@ -1000,7 +1000,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 426
+      "evidence_count": 425
     },
     {
       "code": "1054",
@@ -1113,8 +1113,8 @@
       "state": "Vaud",
       "county": "District du Gros-de-Vaud",
       "time_zone": "W. Europe Standard Time",
-      "is_primary_location": true,
-      "location_rank": 1,
+      "is_primary_location": false,
+      "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
       "evidence_count": 116
@@ -1126,11 +1126,11 @@
       "state": "Vaud",
       "county": "District du Gros-de-Vaud",
       "time_zone": "W. Europe Standard Time",
-      "is_primary_location": false,
-      "location_rank": 3,
+      "is_primary_location": true,
+      "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 40
+      "evidence_count": 188
     },
     {
       "code": "1063",
@@ -1143,7 +1143,7 @@
       "location_rank": 4,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 4
+      "evidence_count": 30
     },
     {
       "code": "1063",
@@ -1153,10 +1153,10 @@
       "county": "District du Gros-de-Vaud",
       "time_zone": "W. Europe Standard Time",
       "is_primary_location": false,
-      "location_rank": 2,
+      "location_rank": 3,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 52
+      "evidence_count": 55
     },
     {
       "code": "1066",
@@ -1169,7 +1169,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1545
+      "evidence_count": 1544
     },
     {
       "code": "1066",
@@ -1182,7 +1182,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 9
+      "evidence_count": 12
     },
     {
       "code": "1068",
@@ -1312,7 +1312,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 190
+      "evidence_count": 189
     },
     {
       "code": "1078",
@@ -1368,19 +1368,6 @@
     },
     {
       "code": "1083",
-      "city": "Mézières",
-      "country": "CH",
-      "state": "Vaud",
-      "county": "District de Lavaux-Oron",
-      "time_zone": "W. Europe Standard Time",
-      "is_primary_location": false,
-      "location_rank": 2,
-      "postal_code_rank": 1,
-      "source": "address_fallback",
-      "evidence_count": 4
-    },
-    {
-      "code": "1083",
       "city": "Mézières VD",
       "country": "CH",
       "state": "Vaud",
@@ -1390,7 +1377,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 121
+      "evidence_count": 284
     },
     {
       "code": "1084",
@@ -1403,7 +1390,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 204
+      "evidence_count": 265
     },
     {
       "code": "1085",
@@ -1663,7 +1650,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1867
+      "evidence_count": 1866
     },
     {
       "code": "1112",
@@ -1793,7 +1780,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 62
+      "evidence_count": 61
     },
     {
       "code": "1124",
@@ -2599,7 +2586,7 @@
       "location_rank": 1,
       "postal_code_rank": 6,
       "source": "address_fallback",
-      "evidence_count": 336
+      "evidence_count": 337
     },
     {
       "code": "1204",
@@ -2612,7 +2599,7 @@
       "location_rank": 1,
       "postal_code_rank": 2,
       "source": "address_fallback",
-      "evidence_count": 1135
+      "evidence_count": 1134
     },
     {
       "code": "1205",
@@ -2651,7 +2638,7 @@
       "location_rank": 1,
       "postal_code_rank": 5,
       "source": "address_fallback",
-      "evidence_count": 423
+      "evidence_count": 425
     },
     {
       "code": "1208",
@@ -2898,7 +2885,7 @@
       "location_rank": 5,
       "postal_code_rank": 2,
       "source": "address_fallback",
-      "evidence_count": 11
+      "evidence_count": 12
     },
     {
       "code": "1220",
@@ -3041,7 +3028,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 305
+      "evidence_count": 306
     },
     {
       "code": "1228",
@@ -3054,7 +3041,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 257
+      "evidence_count": 258
     },
     {
       "code": "1231",
@@ -3613,7 +3600,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 42
+      "evidence_count": 140
     },
     {
       "code": "1273",
@@ -3990,7 +3977,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 40
+      "evidence_count": 67
     },
     {
       "code": "1298",
@@ -4211,7 +4198,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 313
+      "evidence_count": 314
     },
     {
       "code": "1313",
@@ -4237,7 +4224,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 206
+      "evidence_count": 211
     },
     {
       "code": "1316",
@@ -4744,7 +4731,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1119
+      "evidence_count": 1122
     },
     {
       "code": "1374",
@@ -4887,7 +4874,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 3825
+      "evidence_count": 3833
     },
     {
       "code": "1401",
@@ -5316,7 +5303,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 50
+      "evidence_count": 62
     },
     {
       "code": "1421",
@@ -5329,7 +5316,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 85
+      "evidence_count": 95
     },
     {
       "code": "1422",
@@ -5342,7 +5329,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1345
+      "evidence_count": 1346
     },
     {
       "code": "1423",
@@ -5446,33 +5433,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 352
-    },
-    {
-      "code": "1426",
-      "city": "Corcelles Près Concise",
-      "country": "CH",
-      "state": "Vaud",
-      "county": "District du Jura-Nord vaudois",
-      "time_zone": "W. Europe Standard Time",
-      "is_primary_location": false,
-      "location_rank": 4,
-      "postal_code_rank": 1,
-      "source": "address_fallback",
-      "evidence_count": 9
-    },
-    {
-      "code": "1426",
-      "city": "Corcelles-Près-Concise",
-      "country": "CH",
-      "state": "Vaud",
-      "county": "District du Jura-Nord vaudois",
-      "time_zone": "W. Europe Standard Time",
-      "is_primary_location": false,
-      "location_rank": 2,
-      "postal_code_rank": 1,
-      "source": "address_fallback",
-      "evidence_count": 88
+      "evidence_count": 354
     },
     {
       "code": "1426",
@@ -5482,10 +5443,10 @@
       "county": "District du Jura-Nord vaudois",
       "time_zone": "W. Europe Standard Time",
       "is_primary_location": false,
-      "location_rank": 3,
-      "postal_code_rank": 2,
+      "location_rank": 2,
+      "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 38
+      "evidence_count": 155
     },
     {
       "code": "1427",
@@ -5732,7 +5693,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 196
+      "evidence_count": 198
     },
     {
       "code": "1441",
@@ -5758,7 +5719,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 303
+      "evidence_count": 304
     },
     {
       "code": "1443",
@@ -5784,7 +5745,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 45
+      "evidence_count": 47
     },
     {
       "code": "1443",
@@ -5836,7 +5797,7 @@
       "location_rank": 3,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 63
+      "evidence_count": 94
     },
     {
       "code": "1450",
@@ -5849,7 +5810,7 @@
       "location_rank": 5,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 40
+      "evidence_count": 44
     },
     {
       "code": "1450",
@@ -5888,7 +5849,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 195
+      "evidence_count": 198
     },
     {
       "code": "1452",
@@ -5914,7 +5875,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 256
+      "evidence_count": 258
     },
     {
       "code": "1453",
@@ -5940,7 +5901,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 436
+      "evidence_count": 435
     },
     {
       "code": "1454",
@@ -6057,7 +6018,20 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1627
+      "evidence_count": 1613
+    },
+    {
+      "code": "1468",
+      "city": "Cheyres-Châbles",
+      "country": "CH",
+      "state": "Fribourg/Freiburg",
+      "county": "District de la Broye",
+      "time_zone": "W. Europe Standard Time",
+      "is_primary_location": false,
+      "location_rank": 2,
+      "postal_code_rank": 1,
+      "source": "address_fallback",
+      "evidence_count": 15
     },
     {
       "code": "1470",
@@ -6071,6 +6045,19 @@
       "postal_code_rank": 1,
       "source": "address_fallback",
       "evidence_count": 71
+    },
+    {
+      "code": "1470",
+      "city": "Estavayer",
+      "country": "CH",
+      "state": "Fribourg/Freiburg",
+      "county": "District de la Broye",
+      "time_zone": "W. Europe Standard Time",
+      "is_primary_location": false,
+      "location_rank": 6,
+      "postal_code_rank": 1,
+      "source": "address_fallback",
+      "evidence_count": 3
     },
     {
       "code": "1470",
@@ -6369,7 +6356,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 103
+      "evidence_count": 195
     },
     {
       "code": "1510",
@@ -6525,7 +6512,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 16
+      "evidence_count": 19
     },
     {
       "code": "1524",
@@ -6642,7 +6629,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1657
+      "evidence_count": 1733
     },
     {
       "code": "1532",
@@ -6850,7 +6837,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 288
+      "evidence_count": 289
     },
     {
       "code": "1551",
@@ -7071,7 +7058,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 662
+      "evidence_count": 663
     },
     {
       "code": "1580",
@@ -7422,7 +7409,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 229
+      "evidence_count": 235
     },
     {
       "code": "1610",
@@ -7448,7 +7435,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 376
+      "evidence_count": 378
     },
     {
       "code": "1610",
@@ -7773,7 +7760,7 @@
       "location_rank": 2,
       "postal_code_rank": 2,
       "source": "address_fallback",
-      "evidence_count": 114
+      "evidence_count": 116
     },
     {
       "code": "1632",
@@ -7825,7 +7812,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 528
+      "evidence_count": 617
     },
     {
       "code": "1633",
@@ -7838,7 +7825,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 142
+      "evidence_count": 172
     },
     {
       "code": "1634",
@@ -7903,7 +7890,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 435
+      "evidence_count": 576
     },
     {
       "code": "1637",
@@ -7942,7 +7929,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 337
+      "evidence_count": 359
     },
     {
       "code": "1643",
@@ -7955,7 +7942,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 248
+      "evidence_count": 348
     },
     {
       "code": "1644",
@@ -8020,7 +8007,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 282
+      "evidence_count": 295
     },
     {
       "code": "1646",
@@ -8059,7 +8046,20 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 45
+      "evidence_count": 363
+    },
+    {
+      "code": "1647",
+      "city": "Hauteville",
+      "country": "CH",
+      "state": "Fribourg/Freiburg",
+      "county": "District de la Gruyère",
+      "time_zone": "W. Europe Standard Time",
+      "is_primary_location": false,
+      "location_rank": 2,
+      "postal_code_rank": 2,
+      "source": "address_fallback",
+      "evidence_count": 3
     },
     {
       "code": "1648",
@@ -8072,7 +8072,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 19
+      "evidence_count": 121
     },
     {
       "code": "1649",
@@ -8085,7 +8085,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 169
+      "evidence_count": 171
     },
     {
       "code": "1651",
@@ -8098,7 +8098,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 77
+      "evidence_count": 228
     },
     {
       "code": "1652",
@@ -8514,7 +8514,7 @@
       "location_rank": 5,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 40
+      "evidence_count": 51
     },
     {
       "code": "1669",
@@ -8761,7 +8761,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 292
+      "evidence_count": 291
     },
     {
       "code": "1679",
@@ -8813,7 +8813,7 @@
       "location_rank": 4,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 7
+      "evidence_count": 8
     },
     {
       "code": "1680",
@@ -8839,7 +8839,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 636
+      "evidence_count": 637
     },
     {
       "code": "1681",
@@ -9125,7 +9125,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 107
+      "evidence_count": 108
     },
     {
       "code": "1691",
@@ -9372,7 +9372,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 3200
+      "evidence_count": 3205
     },
     {
       "code": "1700",
@@ -9502,7 +9502,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 489
+      "evidence_count": 488
     },
     {
       "code": "1716",
@@ -9697,7 +9697,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1140
+      "evidence_count": 1146
     },
     {
       "code": "1723",
@@ -9944,7 +9944,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 416
+      "evidence_count": 418
     },
     {
       "code": "1730",
@@ -10126,7 +10126,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 12
+      "evidence_count": 61
     },
     {
       "code": "1740",
@@ -10269,7 +10269,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1723
+      "evidence_count": 1725
     },
     {
       "code": "1753",
@@ -10295,7 +10295,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 212
+      "evidence_count": 395
     },
     {
       "code": "1754",
@@ -10360,7 +10360,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 493
+      "evidence_count": 494
     },
     {
       "code": "1763",
@@ -10373,7 +10373,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 320
+      "evidence_count": 322
     },
     {
       "code": "1772",
@@ -11010,7 +11010,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 219
+      "evidence_count": 225
     },
     {
       "code": "1806",
@@ -11101,7 +11101,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 837
+      "evidence_count": 838
     },
     {
       "code": "1814",
@@ -11179,7 +11179,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 331
+      "evidence_count": 333
     },
     {
       "code": "1820",
@@ -11452,7 +11452,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1774
+      "evidence_count": 1777
     },
     {
       "code": "1862",
@@ -12271,7 +12271,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 641
+      "evidence_count": 645
     },
     {
       "code": "1905",
@@ -12297,7 +12297,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 837
+      "evidence_count": 870
     },
     {
       "code": "1907",
@@ -12453,7 +12453,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 3769
+      "evidence_count": 3781
     },
     {
       "code": "1921",
@@ -12570,7 +12570,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 2969
+      "evidence_count": 2970
     },
     {
       "code": "1927",
@@ -12752,7 +12752,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1634
+      "evidence_count": 1632
     },
     {
       "code": "1938",
@@ -13103,7 +13103,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 3654
+      "evidence_count": 3655
     },
     {
       "code": "1951",
@@ -13324,7 +13324,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 3421
+      "evidence_count": 3422
     },
     {
       "code": "1966",
@@ -13402,7 +13402,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 343
+      "evidence_count": 349
     },
     {
       "code": "1966",
@@ -13441,7 +13441,7 @@
       "location_rank": 5,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 151
+      "evidence_count": 152
     },
     {
       "code": "1966",
@@ -13714,7 +13714,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 691
+      "evidence_count": 692
     },
     {
       "code": "1981",
@@ -14199,19 +14199,6 @@
     },
     {
       "code": "2000",
-      "city": "Boudry",
-      "country": "CH",
-      "state": "Neuchâtel",
-      "county": "Région Littoral",
-      "time_zone": "W. Europe Standard Time",
-      "is_primary_location": false,
-      "location_rank": 2,
-      "postal_code_rank": 2,
-      "source": "address_fallback",
-      "evidence_count": 12
-    },
-    {
-      "code": "2000",
       "city": "Neuchâtel",
       "country": "CH",
       "state": "Neuchâtel",
@@ -14221,7 +14208,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1864
+      "evidence_count": 2142
     },
     {
       "code": "2001",
@@ -14234,7 +14221,7 @@
       "location_rank": 1,
       "postal_code_rank": 2,
       "source": "address_fallback",
-      "evidence_count": 5
+      "evidence_count": 4
     },
     {
       "code": "2002",
@@ -14260,7 +14247,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 47
+      "evidence_count": 412
     },
     {
       "code": "2013",
@@ -14312,7 +14299,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 25
+      "evidence_count": 118
     },
     {
       "code": "2015",
@@ -14351,7 +14338,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 153
+      "evidence_count": 350
     },
     {
       "code": "2019",
@@ -14364,7 +14351,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 26
+      "evidence_count": 147
     },
     {
       "code": "2019",
@@ -14377,7 +14364,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 31
+      "evidence_count": 195
     },
     {
       "code": "2022",
@@ -14481,7 +14468,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 128
+      "evidence_count": 129
     },
     {
       "code": "2034",
@@ -14494,7 +14481,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 274
+      "evidence_count": 642
     },
     {
       "code": "2035",
@@ -14503,11 +14490,11 @@
       "state": "Neuchâtel",
       "county": "Région Littoral",
       "time_zone": "W. Europe Standard Time",
-      "is_primary_location": true,
-      "location_rank": 1,
+      "is_primary_location": false,
+      "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 268
+      "evidence_count": 105
     },
     {
       "code": "2035",
@@ -14516,50 +14503,24 @@
       "state": "Neuchâtel",
       "county": "Région Littoral",
       "time_zone": "W. Europe Standard Time",
-      "is_primary_location": false,
-      "location_rank": 4,
+      "is_primary_location": true,
+      "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 3
+      "evidence_count": 558
     },
     {
       "code": "2035",
       "city": "Corcelles-Cormondrèche",
-      "country": "CH",
-      "state": "Neuchâtel",
-      "county": "Région Littoral",
-      "time_zone": "W. Europe Standard Time",
-      "is_primary_location": false,
-      "location_rank": 2,
-      "postal_code_rank": 1,
-      "source": "address_fallback",
-      "evidence_count": 87
-    },
-    {
-      "code": "2035",
-      "city": "Peseux",
       "country": "CH",
       "state": "Neuchâtel",
       "county": "Région Littoral",
       "time_zone": "W. Europe Standard Time",
       "is_primary_location": false,
       "location_rank": 3,
-      "postal_code_rank": 2,
+      "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 4
-    },
-    {
-      "code": "2036",
-      "city": "Corcelles-Cormondrèche",
-      "country": "CH",
-      "state": "Neuchâtel",
-      "county": "Région Littoral",
-      "time_zone": "W. Europe Standard Time",
-      "is_primary_location": false,
-      "location_rank": 2,
-      "postal_code_rank": 2,
-      "source": "address_fallback",
-      "evidence_count": 17
+      "evidence_count": 16
     },
     {
       "code": "2036",
@@ -14572,7 +14533,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 54
+      "evidence_count": 438
     },
     {
       "code": "2037",
@@ -14585,7 +14546,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 3
+      "evidence_count": 122
     },
     {
       "code": "2037",
@@ -14598,7 +14559,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 173
+      "evidence_count": 237
     },
     {
       "code": "2042",
@@ -14611,7 +14572,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 88
+      "evidence_count": 112
     },
     {
       "code": "2043",
@@ -14845,7 +14806,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 348
+      "evidence_count": 349
     },
     {
       "code": "2067",
@@ -14897,7 +14858,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 423
+      "evidence_count": 425
     },
     {
       "code": "2072",
@@ -15248,7 +15209,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 117
+      "evidence_count": 385
     },
     {
       "code": "2207",
@@ -15365,7 +15326,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 67
+      "evidence_count": 114
     },
     {
       "code": "2316",
@@ -15703,7 +15664,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1729
+      "evidence_count": 1730
     },
     {
       "code": "2400",
@@ -16093,7 +16054,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 494
+      "evidence_count": 495
     },
     {
       "code": "2520",
@@ -18537,7 +18498,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "postal_boundary",
-      "evidence_count": 3937
+      "evidence_count": 3939
     },
     {
       "code": "3007",
@@ -18550,7 +18511,7 @@
       "location_rank": 1,
       "postal_code_rank": 4,
       "source": "postal_boundary",
-      "evidence_count": 2251
+      "evidence_count": 2250
     },
     {
       "code": "3008",
@@ -18563,7 +18524,7 @@
       "location_rank": 1,
       "postal_code_rank": 7,
       "source": "postal_boundary",
-      "evidence_count": 1598
+      "evidence_count": 1597
     },
     {
       "code": "3010",
@@ -18589,7 +18550,7 @@
       "location_rank": 1,
       "postal_code_rank": 6,
       "source": "postal_boundary",
-      "evidence_count": 1799
+      "evidence_count": 1800
     },
     {
       "code": "3012",
@@ -18602,7 +18563,7 @@
       "location_rank": 1,
       "postal_code_rank": 3,
       "source": "postal_boundary",
-      "evidence_count": 2296
+      "evidence_count": 2297
     },
     {
       "code": "3013",
@@ -18615,7 +18576,7 @@
       "location_rank": 1,
       "postal_code_rank": 8,
       "source": "postal_boundary",
-      "evidence_count": 1446
+      "evidence_count": 1445
     },
     {
       "code": "3014",
@@ -18628,7 +18589,7 @@
       "location_rank": 1,
       "postal_code_rank": 5,
       "source": "postal_boundary",
-      "evidence_count": 1961
+      "evidence_count": 1962
     },
     {
       "code": "3015",
@@ -18654,7 +18615,7 @@
       "location_rank": 1,
       "postal_code_rank": 2,
       "source": "postal_boundary",
-      "evidence_count": 2386
+      "evidence_count": 2387
     },
     {
       "code": "3019",
@@ -18901,7 +18862,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "postal_boundary",
-      "evidence_count": 2670
+      "evidence_count": 2671
     },
     {
       "code": "3053",
@@ -18992,7 +18953,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "postal_boundary",
-      "evidence_count": 1901
+      "evidence_count": 1903
     },
     {
       "code": "3065",
@@ -19005,7 +18966,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 2104
+      "evidence_count": 2105
     },
     {
       "code": "3066",
@@ -19070,7 +19031,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "postal_boundary",
-      "evidence_count": 2813
+      "evidence_count": 2807
     },
     {
       "code": "3073",
@@ -19421,7 +19382,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1803
+      "evidence_count": 1801
     },
     {
       "code": "3098",
@@ -19434,7 +19395,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1492
+      "evidence_count": 1493
     },
     {
       "code": "3098",
@@ -19486,7 +19447,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "postal_boundary",
-      "evidence_count": 3435
+      "evidence_count": 3436
     },
     {
       "code": "3111",
@@ -20110,7 +20071,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 18
+      "evidence_count": 20
     },
     {
       "code": "3185",
@@ -20149,7 +20110,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1574
+      "evidence_count": 1580
     },
     {
       "code": "3202",
@@ -20201,7 +20162,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "postal_boundary",
-      "evidence_count": 671
+      "evidence_count": 672
     },
     {
       "code": "3206",
@@ -20500,7 +20461,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 592
+      "evidence_count": 591
     },
     {
       "code": "3237",
@@ -20539,7 +20500,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 3129
+      "evidence_count": 3127
     },
     {
       "code": "3251",
@@ -20864,7 +20825,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 522
+      "evidence_count": 523
     },
     {
       "code": "3273",
@@ -21839,7 +21800,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 4734
+      "evidence_count": 4738
     },
     {
       "code": "3401",
@@ -21891,7 +21852,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1479
+      "evidence_count": 1498
     },
     {
       "code": "3415",
@@ -21904,7 +21865,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 715
+      "evidence_count": 714
     },
     {
       "code": "3415",
@@ -22073,7 +22034,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1745
+      "evidence_count": 1750
     },
     {
       "code": "3422",
@@ -22190,7 +22151,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1922
+      "evidence_count": 1971
     },
     {
       "code": "3428",
@@ -22268,7 +22229,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 323
+      "evidence_count": 326
     },
     {
       "code": "3434",
@@ -22281,7 +22242,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 282
+      "evidence_count": 283
     },
     {
       "code": "3434",
@@ -22320,7 +22281,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1217
+      "evidence_count": 1225
     },
     {
       "code": "3437",
@@ -22333,7 +22294,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 325
+      "evidence_count": 327
     },
     {
       "code": "3438",
@@ -22346,7 +22307,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 360
+      "evidence_count": 366
     },
     {
       "code": "3439",
@@ -22359,7 +22320,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 341
+      "evidence_count": 343
     },
     {
       "code": "3452",
@@ -22749,7 +22710,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 411
+      "evidence_count": 416
     },
     {
       "code": "3520",
@@ -22827,7 +22788,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 948
+      "evidence_count": 953
     },
     {
       "code": "3535",
@@ -22840,7 +22801,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 527
+      "evidence_count": 535
     },
     {
       "code": "3536",
@@ -22853,7 +22814,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 356
+      "evidence_count": 359
     },
     {
       "code": "3537",
@@ -22866,7 +22827,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1327
+      "evidence_count": 1338
     },
     {
       "code": "3538",
@@ -22892,7 +22853,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 360
+      "evidence_count": 361
     },
     {
       "code": "3550",
@@ -22931,7 +22892,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 2451
+      "evidence_count": 2453
     },
     {
       "code": "3551",
@@ -22983,7 +22944,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 908
+      "evidence_count": 915
     },
     {
       "code": "3556",
@@ -22996,7 +22957,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 722
+      "evidence_count": 726
     },
     {
       "code": "3557",
@@ -23009,7 +22970,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 326
+      "evidence_count": 327
     },
     {
       "code": "3600",
@@ -23945,7 +23906,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 3227
+      "evidence_count": 3224
     },
     {
       "code": "3702",
@@ -24179,7 +24140,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1270
+      "evidence_count": 1269
     },
     {
       "code": "3722",
@@ -24504,7 +24465,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 2958
+      "evidence_count": 2960
     },
     {
       "code": "3776",
@@ -24660,7 +24621,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1271
+      "evidence_count": 1272
     },
     {
       "code": "3800",
@@ -25427,7 +25388,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 303
+      "evidence_count": 302
     },
     {
       "code": "3903",
@@ -25726,7 +25687,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1949
+      "evidence_count": 1948
     },
     {
       "code": "3922",
@@ -25960,7 +25921,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1289
+      "evidence_count": 1290
     },
     {
       "code": "3937",
@@ -26038,7 +25999,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 106
+      "evidence_count": 107
     },
     {
       "code": "3940",
@@ -27468,7 +27429,7 @@
       "location_rank": 1,
       "postal_code_rank": 10,
       "source": "address_fallback",
-      "evidence_count": 317
+      "evidence_count": 316
     },
     {
       "code": "4002",
@@ -27611,7 +27572,7 @@
       "location_rank": 1,
       "postal_code_rank": 6,
       "source": "address_fallback",
-      "evidence_count": 2397
+      "evidence_count": 2393
     },
     {
       "code": "4058",
@@ -27624,7 +27585,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 3802
+      "evidence_count": 3801
     },
     {
       "code": "4059",
@@ -27715,7 +27676,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1472
+      "evidence_count": 1485
     },
     {
       "code": "4106",
@@ -27910,7 +27871,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 5133
+      "evidence_count": 5160
     },
     {
       "code": "4124",
@@ -27962,7 +27923,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 2154
+      "evidence_count": 2156
     },
     {
       "code": "4127",
@@ -28040,7 +28001,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 2716
+      "evidence_count": 2729
     },
     {
       "code": "4144",
@@ -28118,7 +28079,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 3226
+      "evidence_count": 3238
     },
     {
       "code": "4148",
@@ -28135,13 +28096,26 @@
     },
     {
       "code": "4153",
-      "city": "Reinach (BL)",
+      "city": "Reinach",
       "country": "CH",
       "state": "Basel-Landschaft",
       "county": "Bezirk Arlesheim",
       "time_zone": "W. Europe Standard Time",
       "is_primary_location": false,
       "location_rank": 2,
+      "postal_code_rank": 1,
+      "source": "address_fallback",
+      "evidence_count": 3
+    },
+    {
+      "code": "4153",
+      "city": "Reinach (BL)",
+      "country": "CH",
+      "state": "Basel-Landschaft",
+      "county": "Bezirk Arlesheim",
+      "time_zone": "W. Europe Standard Time",
+      "is_primary_location": false,
+      "location_rank": 3,
       "postal_code_rank": 1,
       "source": "address_fallback",
       "evidence_count": 3
@@ -28157,7 +28131,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 5938
+      "evidence_count": 5939
     },
     {
       "code": "4202",
@@ -28560,7 +28534,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 188
+      "evidence_count": 191
     },
     {
       "code": "4310",
@@ -28573,7 +28547,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 2238
+      "evidence_count": 2239
     },
     {
       "code": "4312",
@@ -28586,7 +28560,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1310
+      "evidence_count": 1312
     },
     {
       "code": "4313",
@@ -28612,7 +28586,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 836
+      "evidence_count": 837
     },
     {
       "code": "4315",
@@ -28638,7 +28612,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 328
+      "evidence_count": 330
     },
     {
       "code": "4317",
@@ -28664,7 +28638,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 435
+      "evidence_count": 436
     },
     {
       "code": "4323",
@@ -28729,7 +28703,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 78
+      "evidence_count": 82
     },
     {
       "code": "4333",
@@ -28768,7 +28742,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 502
+      "evidence_count": 506
     },
     {
       "code": "4402",
@@ -28846,7 +28820,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1551
+      "evidence_count": 1552
     },
     {
       "code": "4414",
@@ -28950,7 +28924,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 867
+      "evidence_count": 868
     },
     {
       "code": "4423",
@@ -28976,7 +28950,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 373
+      "evidence_count": 375
     },
     {
       "code": "4425",
@@ -29015,7 +28989,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 437
+      "evidence_count": 438
     },
     {
       "code": "4432",
@@ -29119,7 +29093,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 629
+      "evidence_count": 635
     },
     {
       "code": "4441",
@@ -29314,7 +29288,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 629
+      "evidence_count": 630
     },
     {
       "code": "4458",
@@ -29457,7 +29431,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 305
+      "evidence_count": 311
     },
     {
       "code": "4492",
@@ -29548,7 +29522,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 388
+      "evidence_count": 409
     },
     {
       "code": "4502",
@@ -29600,7 +29574,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 27
+      "evidence_count": 28
     },
     {
       "code": "4515",
@@ -29730,7 +29704,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 2011
+      "evidence_count": 2021
     },
     {
       "code": "4532",
@@ -29912,7 +29886,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 46
+      "evidence_count": 49
     },
     {
       "code": "4553",
@@ -30042,7 +30016,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 193
+      "evidence_count": 196
     },
     {
       "code": "4563",
@@ -30445,20 +30419,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1827
-    },
-    {
-      "code": "4613",
-      "city": "Rickenbach (SO)",
-      "country": "CH",
-      "state": "Solothurn",
-      "county": "Bezirk Olten",
-      "time_zone": "W. Europe Standard Time",
-      "is_primary_location": false,
-      "location_rank": 2,
-      "postal_code_rank": 1,
-      "source": "address_fallback",
-      "evidence_count": 4
+      "evidence_count": 1828
     },
     {
       "code": "4613",
@@ -30471,7 +30432,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 116
+      "evidence_count": 432
     },
     {
       "code": "4614",
@@ -30484,7 +30445,20 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 529
+      "evidence_count": 1871
+    },
+    {
+      "code": "4615",
+      "city": "Allerheiligenberg",
+      "country": "CH",
+      "state": "Solothurn",
+      "county": "Bezirk Olten",
+      "time_zone": "W. Europe Standard Time",
+      "is_primary_location": true,
+      "location_rank": 1,
+      "postal_code_rank": 1,
+      "source": "address_fallback",
+      "evidence_count": 13
     },
     {
       "code": "4616",
@@ -30497,7 +30471,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 145
+      "evidence_count": 1073
     },
     {
       "code": "4617",
@@ -30510,7 +30484,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 625
+      "evidence_count": 694
     },
     {
       "code": "4618",
@@ -30523,7 +30497,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 366
+      "evidence_count": 367
     },
     {
       "code": "4622",
@@ -30536,7 +30510,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 163
+      "evidence_count": 1141
     },
     {
       "code": "4623",
@@ -30549,7 +30523,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 19
+      "evidence_count": 840
     },
     {
       "code": "4624",
@@ -30562,7 +30536,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 110
+      "evidence_count": 709
     },
     {
       "code": "4625",
@@ -30575,7 +30549,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 171
+      "evidence_count": 905
     },
     {
       "code": "4626",
@@ -30588,7 +30562,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 27
+      "evidence_count": 504
     },
     {
       "code": "4628",
@@ -30614,7 +30588,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 784
+      "evidence_count": 864
     },
     {
       "code": "4632",
@@ -30757,7 +30731,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1615
+      "evidence_count": 1616
     },
     {
       "code": "4658",
@@ -30796,7 +30770,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1748
+      "evidence_count": 1759
     },
     {
       "code": "4665",
@@ -30809,7 +30783,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 3320
+      "evidence_count": 3324
     },
     {
       "code": "4701",
@@ -30822,7 +30796,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 4
+      "evidence_count": 5
     },
     {
       "code": "4702",
@@ -30835,7 +30809,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 136
+      "evidence_count": 1772
     },
     {
       "code": "4703",
@@ -30848,7 +30822,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 43
+      "evidence_count": 844
     },
     {
       "code": "4704",
@@ -30900,7 +30874,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 159
+      "evidence_count": 161
     },
     {
       "code": "4712",
@@ -31030,7 +31004,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 37
+      "evidence_count": 38
     },
     {
       "code": "4719",
@@ -31056,7 +31030,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 2666
+      "evidence_count": 2667
     },
     {
       "code": "4802",
@@ -31082,7 +31056,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 625
+      "evidence_count": 624
     },
     {
       "code": "4805",
@@ -31108,7 +31082,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 365
+      "evidence_count": 367
     },
     {
       "code": "4812",
@@ -31160,7 +31134,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 442
+      "evidence_count": 444
     },
     {
       "code": "4814",
@@ -31186,7 +31160,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 2413
+      "evidence_count": 2412
     },
     {
       "code": "4853",
@@ -31212,7 +31186,7 @@
       "location_rank": 4,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 6
+      "evidence_count": 3
     },
     {
       "code": "4853",
@@ -31225,7 +31199,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 317
+      "evidence_count": 323
     },
     {
       "code": "4853",
@@ -31264,7 +31238,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 4952
+      "evidence_count": 4951
     },
     {
       "code": "4901",
@@ -31303,7 +31277,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1850
+      "evidence_count": 1852
     },
     {
       "code": "4913",
@@ -31355,7 +31329,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1882
+      "evidence_count": 1883
     },
     {
       "code": "4915",
@@ -31459,7 +31433,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 952
+      "evidence_count": 953
     },
     {
       "code": "4922",
@@ -31784,7 +31758,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 3536
+      "evidence_count": 3997
     },
     {
       "code": "5001",
@@ -31797,7 +31771,7 @@
       "location_rank": 1,
       "postal_code_rank": 3,
       "source": "address_fallback",
-      "evidence_count": 28
+      "evidence_count": 3
     },
     {
       "code": "5004",
@@ -31810,7 +31784,7 @@
       "location_rank": 1,
       "postal_code_rank": 2,
       "source": "address_fallback",
-      "evidence_count": 65
+      "evidence_count": 60
     },
     {
       "code": "5012",
@@ -31820,10 +31794,10 @@
       "county": "Bezirk Olten",
       "time_zone": "W. Europe Standard Time",
       "is_primary_location": false,
-      "location_rank": 2,
+      "location_rank": 3,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 63
+      "evidence_count": 73
     },
     {
       "code": "5012",
@@ -31836,7 +31810,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1754
+      "evidence_count": 1755
     },
     {
       "code": "5012",
@@ -31846,10 +31820,10 @@
       "county": "Bezirk Olten",
       "time_zone": "W. Europe Standard Time",
       "is_primary_location": false,
-      "location_rank": 3,
+      "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 9
+      "evidence_count": 81
     },
     {
       "code": "5013",
@@ -31875,20 +31849,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1139
-    },
-    {
-      "code": "5015",
-      "city": "Erlinsbach (SO)",
-      "country": "CH",
-      "state": "Solothurn",
-      "county": "Bezirk Gösgen",
-      "time_zone": "W. Europe Standard Time",
-      "is_primary_location": false,
-      "location_rank": 2,
-      "postal_code_rank": 1,
-      "source": "address_fallback",
-      "evidence_count": 9
+      "evidence_count": 1141
     },
     {
       "code": "5015",
@@ -31901,7 +31862,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 93
+      "evidence_count": 1342
     },
     {
       "code": "5017",
@@ -31914,7 +31875,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 8
+      "evidence_count": 12
     },
     {
       "code": "5018",
@@ -31927,7 +31888,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1332
+      "evidence_count": 1344
     },
     {
       "code": "5018",
@@ -31940,7 +31901,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 27
+      "evidence_count": 15
     },
     {
       "code": "5022",
@@ -31979,7 +31940,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 653
+      "evidence_count": 656
     },
     {
       "code": "5024",
@@ -32031,7 +31992,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 218
+      "evidence_count": 219
     },
     {
       "code": "5027",
@@ -32044,7 +32005,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 506
+      "evidence_count": 507
     },
     {
       "code": "5027",
@@ -32083,7 +32044,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 290
+      "evidence_count": 292
     },
     {
       "code": "5032",
@@ -32096,7 +32057,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 771
+      "evidence_count": 776
     },
     {
       "code": "5033",
@@ -32109,7 +32070,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 370
+      "evidence_count": 174
     },
     {
       "code": "5033",
@@ -32122,7 +32083,7 @@
       "location_rank": 3,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 34
+      "evidence_count": 28
     },
     {
       "code": "5033",
@@ -32135,7 +32096,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1253
+      "evidence_count": 1514
     },
     {
       "code": "5034",
@@ -32148,7 +32109,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 2067
+      "evidence_count": 2081
     },
     {
       "code": "5035",
@@ -32161,7 +32122,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1077
+      "evidence_count": 1079
     },
     {
       "code": "5036",
@@ -32174,7 +32135,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1790
+      "evidence_count": 1809
     },
     {
       "code": "5037",
@@ -32200,7 +32161,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1535
+      "evidence_count": 1537
     },
     {
       "code": "5042",
@@ -32213,7 +32174,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 573
+      "evidence_count": 574
     },
     {
       "code": "5043",
@@ -32239,7 +32200,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 333
+      "evidence_count": 335
     },
     {
       "code": "5044",
@@ -32291,7 +32252,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 287
+      "evidence_count": 288
     },
     {
       "code": "5053",
@@ -32304,7 +32265,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 450
+      "evidence_count": 452
     },
     {
       "code": "5053",
@@ -32330,7 +32291,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 428
+      "evidence_count": 431
     },
     {
       "code": "5054",
@@ -32343,7 +32304,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 404
+      "evidence_count": 405
     },
     {
       "code": "5056",
@@ -32369,7 +32330,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 114
+      "evidence_count": 115
     },
     {
       "code": "5057",
@@ -32382,7 +32343,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 604
+      "evidence_count": 605
     },
     {
       "code": "5058",
@@ -32395,7 +32356,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 68
+      "evidence_count": 69
     },
     {
       "code": "5062",
@@ -32408,7 +32369,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 216
+      "evidence_count": 217
     },
     {
       "code": "5063",
@@ -32421,7 +32382,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 340
+      "evidence_count": 341
     },
     {
       "code": "5064",
@@ -32434,7 +32395,20 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 459
+      "evidence_count": 460
+    },
+    {
+      "code": "5070",
+      "city": "FRick",
+      "country": "CH",
+      "state": "Aargau",
+      "county": "Bezirk Laufenburg",
+      "time_zone": "W. Europe Standard Time",
+      "is_primary_location": false,
+      "location_rank": 2,
+      "postal_code_rank": 3,
+      "source": "address_fallback",
+      "evidence_count": 3
     },
     {
       "code": "5070",
@@ -32447,7 +32421,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1387
+      "evidence_count": 1390
     },
     {
       "code": "5072",
@@ -32538,7 +32512,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 263
+      "evidence_count": 264
     },
     {
       "code": "5077",
@@ -32577,7 +32551,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 239
+      "evidence_count": 241
     },
     {
       "code": "5078",
@@ -32616,7 +32590,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 606
+      "evidence_count": 608
     },
     {
       "code": "5082",
@@ -32704,10 +32678,10 @@
       "county": "Bezirk Lenzburg",
       "time_zone": "W. Europe Standard Time",
       "is_primary_location": false,
-      "location_rank": 3,
+      "location_rank": 4,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 76
+      "evidence_count": 10
     },
     {
       "code": "5103",
@@ -32720,7 +32694,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 317
+      "evidence_count": 1013
     },
     {
       "code": "5103",
@@ -32730,7 +32704,7 @@
       "county": "Bezirk Lenzburg",
       "time_zone": "W. Europe Standard Time",
       "is_primary_location": false,
-      "location_rank": 4,
+      "location_rank": 3,
       "postal_code_rank": 1,
       "source": "address_fallback",
       "evidence_count": 14
@@ -32746,7 +32720,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 91
+      "evidence_count": 230
     },
     {
       "code": "5105",
@@ -32798,7 +32772,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 689
+      "evidence_count": 693
     },
     {
       "code": "5107",
@@ -32850,7 +32824,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 97
+      "evidence_count": 100
     },
     {
       "code": "5113",
@@ -32876,7 +32850,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 217
+      "evidence_count": 218
     },
     {
       "code": "5116",
@@ -32889,7 +32863,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 372
+      "evidence_count": 371
     },
     {
       "code": "5116",
@@ -32915,7 +32889,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 13
+      "evidence_count": 15
     },
     {
       "code": "5200",
@@ -32928,7 +32902,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 2317
+      "evidence_count": 2318
     },
     {
       "code": "5210",
@@ -32941,7 +32915,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1538
+      "evidence_count": 1539
     },
     {
       "code": "5212",
@@ -33084,7 +33058,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 433
+      "evidence_count": 432
     },
     {
       "code": "5235",
@@ -33110,7 +33084,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 317
+      "evidence_count": 318
     },
     {
       "code": "5236",
@@ -33136,7 +33110,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 259
+      "evidence_count": 260
     },
     {
       "code": "5242",
@@ -33162,7 +33136,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 525
+      "evidence_count": 526
     },
     {
       "code": "5243",
@@ -33240,7 +33214,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 368
+      "evidence_count": 372
     },
     {
       "code": "5273",
@@ -33292,7 +33266,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 251
+      "evidence_count": 252
     },
     {
       "code": "5277",
@@ -33422,7 +33396,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1076
+      "evidence_count": 1080
     },
     {
       "code": "5314",
@@ -33461,7 +33435,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 653
+      "evidence_count": 654
     },
     {
       "code": "5317",
@@ -33526,7 +33500,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 372
+      "evidence_count": 376
     },
     {
       "code": "5325",
@@ -33539,7 +33513,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 454
+      "evidence_count": 456
     },
     {
       "code": "5326",
@@ -33630,7 +33604,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 2813
+      "evidence_count": 2816
     },
     {
       "code": "5401",
@@ -33708,7 +33682,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 666
+      "evidence_count": 667
     },
     {
       "code": "5406",
@@ -33734,7 +33708,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 946
+      "evidence_count": 947
     },
     {
       "code": "5412",
@@ -33747,7 +33721,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1027
+      "evidence_count": 1028
     },
     {
       "code": "5412",
@@ -33838,7 +33812,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1034
+      "evidence_count": 1035
     },
     {
       "code": "5415",
@@ -33929,7 +33903,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 320
+      "evidence_count": 321
     },
     {
       "code": "5425",
@@ -33968,7 +33942,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 840
+      "evidence_count": 841
     },
     {
       "code": "5430",
@@ -33994,7 +33968,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 549
+      "evidence_count": 550
     },
     {
       "code": "5436",
@@ -34072,7 +34046,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 530
+      "evidence_count": 531
     },
     {
       "code": "5453",
@@ -34085,7 +34059,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 557
+      "evidence_count": 560
     },
     {
       "code": "5454",
@@ -34098,7 +34072,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 248
+      "evidence_count": 513
     },
     {
       "code": "5462",
@@ -34111,7 +34085,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 224
+      "evidence_count": 226
     },
     {
       "code": "5463",
@@ -34150,7 +34124,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 115
+      "evidence_count": 116
     },
     {
       "code": "5466",
@@ -34176,7 +34150,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 166
+      "evidence_count": 167
     },
     {
       "code": "5502",
@@ -34189,7 +34163,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 980
+      "evidence_count": 982
     },
     {
       "code": "5503",
@@ -34215,7 +34189,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 875
+      "evidence_count": 939
     },
     {
       "code": "5505",
@@ -34241,7 +34215,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 401
+      "evidence_count": 402
     },
     {
       "code": "5507",
@@ -34254,7 +34228,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 216
+      "evidence_count": 532
     },
     {
       "code": "5512",
@@ -34267,7 +34241,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 274
+      "evidence_count": 278
     },
     {
       "code": "5512",
@@ -34293,7 +34267,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 272
+      "evidence_count": 274
     },
     {
       "code": "5524",
@@ -34355,10 +34329,10 @@
       "county": "Bezirk Lenzburg",
       "time_zone": "W. Europe Standard Time",
       "is_primary_location": false,
-      "location_rank": 2,
+      "location_rank": 3,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 255
+      "evidence_count": 14
     },
     {
       "code": "5600",
@@ -34368,10 +34342,10 @@
       "county": "Bezirk Lenzburg",
       "time_zone": "W. Europe Standard Time",
       "is_primary_location": false,
-      "location_rank": 3,
+      "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 4
+      "evidence_count": 244
     },
     {
       "code": "5600",
@@ -34384,7 +34358,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1271
+      "evidence_count": 2232
     },
     {
       "code": "5603",
@@ -34397,7 +34371,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 449
+      "evidence_count": 879
     },
     {
       "code": "5604",
@@ -34423,7 +34397,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 313
+      "evidence_count": 408
     },
     {
       "code": "5605",
@@ -34436,7 +34410,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 928
+      "evidence_count": 1014
     },
     {
       "code": "5606",
@@ -34449,7 +34423,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 564
+      "evidence_count": 573
     },
     {
       "code": "5607",
@@ -34462,7 +34436,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 828
+      "evidence_count": 867
     },
     {
       "code": "5608",
@@ -34540,7 +34514,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 2928
+      "evidence_count": 2930
     },
     {
       "code": "5611",
@@ -34566,7 +34540,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1542
+      "evidence_count": 1544
     },
     {
       "code": "5612",
@@ -34657,7 +34631,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 216
+      "evidence_count": 219
     },
     {
       "code": "5619",
@@ -34687,32 +34661,6 @@
     },
     {
       "code": "5620",
-      "city": "Bremgarten",
-      "country": "CH",
-      "state": "Aargau",
-      "county": "Bezirk Bremgarten",
-      "time_zone": "W. Europe Standard Time",
-      "is_primary_location": false,
-      "location_rank": 2,
-      "postal_code_rank": 1,
-      "source": "address_fallback",
-      "evidence_count": 374
-    },
-    {
-      "code": "5620",
-      "city": "Bremgarten (AG)",
-      "country": "CH",
-      "state": "Aargau",
-      "county": "Bezirk Bremgarten",
-      "time_zone": "W. Europe Standard Time",
-      "is_primary_location": false,
-      "location_rank": 3,
-      "postal_code_rank": 1,
-      "source": "address_fallback",
-      "evidence_count": 5
-    },
-    {
-      "code": "5620",
       "city": "Bremgarten AG",
       "country": "CH",
       "state": "Aargau",
@@ -34722,7 +34670,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 908
+      "evidence_count": 1387
     },
     {
       "code": "5621",
@@ -34761,7 +34709,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 763
+      "evidence_count": 765
     },
     {
       "code": "5624",
@@ -34774,7 +34722,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 331
+      "evidence_count": 333
     },
     {
       "code": "5624",
@@ -34813,7 +34761,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 409
+      "evidence_count": 412
     },
     {
       "code": "5627",
@@ -34891,7 +34839,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 403
+      "evidence_count": 404
     },
     {
       "code": "5632",
@@ -34917,7 +34865,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 750
+      "evidence_count": 752
     },
     {
       "code": "5636",
@@ -34995,7 +34943,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 309
+      "evidence_count": 310
     },
     {
       "code": "5643",
@@ -35047,7 +34995,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 499
+      "evidence_count": 503
     },
     {
       "code": "5645",
@@ -35112,7 +35060,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 396
+      "evidence_count": 397
     },
     {
       "code": "5702",
@@ -35125,7 +35073,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 567
+      "evidence_count": 1292
     },
     {
       "code": "5703",
@@ -35151,7 +35099,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 507
+      "evidence_count": 510
     },
     {
       "code": "5705",
@@ -35177,7 +35125,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 564
+      "evidence_count": 567
     },
     {
       "code": "5707",
@@ -35203,7 +35151,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 741
+      "evidence_count": 740
     },
     {
       "code": "5708",
@@ -35255,7 +35203,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1562
+      "evidence_count": 1563
     },
     {
       "code": "5722",
@@ -35268,7 +35216,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 2301
+      "evidence_count": 2308
     },
     {
       "code": "5723",
@@ -35320,7 +35268,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 500
+      "evidence_count": 502
     },
     {
       "code": "5724",
@@ -35385,7 +35333,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 784
+      "evidence_count": 786
     },
     {
       "code": "5732",
@@ -35398,7 +35346,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 493
+      "evidence_count": 494
     },
     {
       "code": "5733",
@@ -35437,7 +35385,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 189
+      "evidence_count": 190
     },
     {
       "code": "5734",
@@ -35450,7 +35398,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 8
+      "evidence_count": 9
     },
     {
       "code": "5734",
@@ -35463,7 +35411,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 2191
+      "evidence_count": 2189
     },
     {
       "code": "5735",
@@ -35528,7 +35476,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 2028
+      "evidence_count": 2030
     },
     {
       "code": "5745",
@@ -35541,7 +35489,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1629
+      "evidence_count": 1630
     },
     {
       "code": "5746",
@@ -35576,8 +35524,8 @@
       "state": "Luzern",
       "county": "",
       "time_zone": "W. Europe Standard Time",
-      "is_primary_location": false,
-      "location_rank": 2,
+      "is_primary_location": true,
+      "location_rank": 1,
       "postal_code_rank": 8,
       "source": "address_fallback",
       "evidence_count": 12
@@ -35589,11 +35537,11 @@
       "state": "Luzern",
       "county": "",
       "time_zone": "W. Europe Standard Time",
-      "is_primary_location": true,
-      "location_rank": 1,
+      "is_primary_location": false,
+      "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 16
+      "evidence_count": 6
     },
     {
       "code": "6002",
@@ -35645,7 +35593,7 @@
       "location_rank": 1,
       "postal_code_rank": 4,
       "source": "address_fallback",
-      "evidence_count": 1639
+      "evidence_count": 1649
     },
     {
       "code": "6005",
@@ -35697,7 +35645,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 3136
+      "evidence_count": 3146
     },
     {
       "code": "6010",
@@ -35853,7 +35801,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 2591
+      "evidence_count": 2592
     },
     {
       "code": "6021",
@@ -36178,7 +36126,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1667
+      "evidence_count": 1666
     },
     {
       "code": "6052",
@@ -36217,7 +36165,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 989
+      "evidence_count": 991
     },
     {
       "code": "6053",
@@ -36477,7 +36425,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 589
+      "evidence_count": 591
     },
     {
       "code": "6084",
@@ -37218,7 +37166,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1782
+      "evidence_count": 1783
     },
     {
       "code": "6211",
@@ -37283,7 +37231,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 658
+      "evidence_count": 659
     },
     {
       "code": "6215",
@@ -37946,7 +37894,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 319
+      "evidence_count": 320
     },
     {
       "code": "6289",
@@ -38011,7 +37959,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 3656
+      "evidence_count": 3658
     },
     {
       "code": "6300",
@@ -38206,7 +38154,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1194
+      "evidence_count": 1193
     },
     {
       "code": "6330",
@@ -38479,7 +38427,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 229
+      "evidence_count": 232
     },
     {
       "code": "6362",
@@ -38918,7 +38866,7 @@
       "county": "Schwyz",
       "time_zone": "W. Europe Standard Time",
       "is_primary_location": false,
-      "location_rank": 4,
+      "location_rank": 5,
       "postal_code_rank": 1,
       "source": "address_fallback",
       "evidence_count": 16
@@ -38944,10 +38892,10 @@
       "county": "Schwyz",
       "time_zone": "W. Europe Standard Time",
       "is_primary_location": false,
-      "location_rank": 5,
+      "location_rank": 4,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 16
+      "evidence_count": 20
     },
     {
       "code": "6414",
@@ -39077,7 +39025,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 566
+      "evidence_count": 567
     },
     {
       "code": "6424",
@@ -39090,7 +39038,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 279
+      "evidence_count": 301
     },
     {
       "code": "6424",
@@ -39285,7 +39233,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 643
+      "evidence_count": 646
     },
     {
       "code": "6443",
@@ -39662,7 +39610,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 3028
+      "evidence_count": 3029
     },
     {
       "code": "6501",
@@ -39701,7 +39649,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 2157
+      "evidence_count": 2158
     },
     {
       "code": "6513",
@@ -39909,7 +39857,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 611
+      "evidence_count": 613
     },
     {
       "code": "6534",
@@ -39935,7 +39883,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1403
+      "evidence_count": 1413
     },
     {
       "code": "6537",
@@ -39961,7 +39909,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 187
+      "evidence_count": 189
     },
     {
       "code": "6540",
@@ -40039,7 +39987,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 193
+      "evidence_count": 194
     },
     {
       "code": "6546",
@@ -40091,7 +40039,7 @@
       "location_rank": 3,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 84
+      "evidence_count": 85
     },
     {
       "code": "6549",
@@ -40130,7 +40078,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 457
+      "evidence_count": 459
     },
     {
       "code": "6558",
@@ -40143,7 +40091,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 514
+      "evidence_count": 517
     },
     {
       "code": "6562",
@@ -40156,7 +40104,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 314
+      "evidence_count": 318
     },
     {
       "code": "6563",
@@ -40403,7 +40351,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 825
+      "evidence_count": 827
     },
     {
       "code": "6593",
@@ -40481,7 +40429,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 462
+      "evidence_count": 463
     },
     {
       "code": "6598",
@@ -40494,7 +40442,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 9
+      "evidence_count": 8
     },
     {
       "code": "6599",
@@ -40546,7 +40494,7 @@
       "location_rank": 3,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 510
+      "evidence_count": 511
     },
     {
       "code": "6600",
@@ -40598,7 +40546,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1856
+      "evidence_count": 1863
     },
     {
       "code": "6613",
@@ -40689,7 +40637,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 240
+      "evidence_count": 241
     },
     {
       "code": "6632",
@@ -40806,7 +40754,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1611
+      "evidence_count": 1614
     },
     {
       "code": "6648",
@@ -40988,7 +40936,7 @@
       "location_rank": 10,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 90
+      "evidence_count": 92
     },
     {
       "code": "6661",
@@ -41040,7 +40988,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 198
+      "evidence_count": 199
     },
     {
       "code": "6661",
@@ -41092,7 +41040,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 245
+      "evidence_count": 248
     },
     {
       "code": "6670",
@@ -41118,7 +41066,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 698
+      "evidence_count": 699
     },
     {
       "code": "6673",
@@ -41131,7 +41079,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 721
+      "evidence_count": 722
     },
     {
       "code": "6674",
@@ -41222,7 +41170,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 551
+      "evidence_count": 552
     },
     {
       "code": "6678",
@@ -41248,7 +41196,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 416
+      "evidence_count": 417
     },
     {
       "code": "6678",
@@ -41391,7 +41339,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 439
+      "evidence_count": 440
     },
     {
       "code": "6705",
@@ -41404,7 +41352,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 298
+      "evidence_count": 300
     },
     {
       "code": "6707",
@@ -41443,7 +41391,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 758
+      "evidence_count": 761
     },
     {
       "code": "6714",
@@ -41599,7 +41547,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 376
+      "evidence_count": 377
     },
     {
       "code": "6721",
@@ -41742,7 +41690,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 418
+      "evidence_count": 420
     },
     {
       "code": "6745",
@@ -42054,7 +42002,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1501
+      "evidence_count": 1517
     },
     {
       "code": "6781",
@@ -42093,7 +42041,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 793
+      "evidence_count": 796
     },
     {
       "code": "6803",
@@ -42158,7 +42106,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 354
+      "evidence_count": 355
     },
     {
       "code": "6807",
@@ -42184,7 +42132,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 375
+      "evidence_count": 376
     },
     {
       "code": "6809",
@@ -42197,7 +42145,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 471
+      "evidence_count": 472
     },
     {
       "code": "6810",
@@ -42314,7 +42262,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 404
+      "evidence_count": 405
     },
     {
       "code": "6822",
@@ -42353,7 +42301,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 313
+      "evidence_count": 314
     },
     {
       "code": "6826",
@@ -42366,7 +42314,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1005
+      "evidence_count": 1006
     },
     {
       "code": "6827",
@@ -42392,7 +42340,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 854
+      "evidence_count": 855
     },
     {
       "code": "6830",
@@ -42457,7 +42405,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1170
+      "evidence_count": 1171
     },
     {
       "code": "6835",
@@ -42561,7 +42509,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1665
+      "evidence_count": 1673
     },
     {
       "code": "6852",
@@ -42587,7 +42535,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 603
+      "evidence_count": 605
     },
     {
       "code": "6854",
@@ -42600,7 +42548,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 514
+      "evidence_count": 517
     },
     {
       "code": "6855",
@@ -42613,7 +42561,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 863
+      "evidence_count": 867
     },
     {
       "code": "6862",
@@ -42652,7 +42600,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 434
+      "evidence_count": 435
     },
     {
       "code": "6865",
@@ -42665,7 +42613,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 217
+      "evidence_count": 218
     },
     {
       "code": "6866",
@@ -42678,7 +42626,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 217
+      "evidence_count": 221
     },
     {
       "code": "6872",
@@ -42795,7 +42743,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 764
+      "evidence_count": 766
     },
     {
       "code": "6900",
@@ -42808,7 +42756,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 2682
+      "evidence_count": 2689
     },
     {
       "code": "6900",
@@ -42821,7 +42769,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 607
+      "evidence_count": 608
     },
     {
       "code": "6900",
@@ -42860,7 +42808,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 333
+      "evidence_count": 335
     },
     {
       "code": "6913",
@@ -42977,7 +42925,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 582
+      "evidence_count": 586
     },
     {
       "code": "6924",
@@ -42990,7 +42938,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 384
+      "evidence_count": 385
     },
     {
       "code": "6925",
@@ -43055,7 +43003,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 464
+      "evidence_count": 467
     },
     {
       "code": "6929",
@@ -43224,7 +43172,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 430
+      "evidence_count": 435
     },
     {
       "code": "6943",
@@ -43302,7 +43250,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 450
+      "evidence_count": 452
     },
     {
       "code": "6949",
@@ -43559,10 +43507,10 @@
       "county": "Distretto di Lugano",
       "time_zone": "W. Europe Standard Time",
       "is_primary_location": false,
-      "location_rank": 3,
+      "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 28
+      "evidence_count": 58
     },
     {
       "code": "6959",
@@ -43585,7 +43533,7 @@
       "county": "Distretto di Lugano",
       "time_zone": "W. Europe Standard Time",
       "is_primary_location": false,
-      "location_rank": 2,
+      "location_rank": 3,
       "postal_code_rank": 1,
       "source": "address_fallback",
       "evidence_count": 43
@@ -43627,7 +43575,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 747
+      "evidence_count": 749
     },
     {
       "code": "6963",
@@ -43666,7 +43614,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 539
+      "evidence_count": 544
     },
     {
       "code": "6965",
@@ -43679,7 +43627,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 789
+      "evidence_count": 790
     },
     {
       "code": "6966",
@@ -43705,7 +43653,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 360
+      "evidence_count": 362
     },
     {
       "code": "6968",
@@ -43796,7 +43744,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 257
+      "evidence_count": 258
     },
     {
       "code": "6981",
@@ -43874,7 +43822,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 641
+      "evidence_count": 642
     },
     {
       "code": "6984",
@@ -43887,7 +43835,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 636
+      "evidence_count": 640
     },
     {
       "code": "6986",
@@ -43965,7 +43913,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 239
+      "evidence_count": 241
     },
     {
       "code": "6990",
@@ -44017,7 +43965,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 300
+      "evidence_count": 301
     },
     {
       "code": "6993",
@@ -44069,7 +44017,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 454
+      "evidence_count": 456
     },
     {
       "code": "6998",
@@ -44082,7 +44030,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 557
+      "evidence_count": 559
     },
     {
       "code": "6999",
@@ -44108,7 +44056,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 6608
+      "evidence_count": 6622
     },
     {
       "code": "7012",
@@ -44134,7 +44082,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1899
+      "evidence_count": 1914
     },
     {
       "code": "7013",
@@ -44160,7 +44108,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 484
+      "evidence_count": 495
     },
     {
       "code": "7015",
@@ -44173,7 +44121,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 586
+      "evidence_count": 605
     },
     {
       "code": "7016",
@@ -44186,7 +44134,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 245
+      "evidence_count": 275
     },
     {
       "code": "7017",
@@ -44199,7 +44147,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 968
+      "evidence_count": 969
     },
     {
       "code": "7018",
@@ -44342,7 +44290,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 777
+      "evidence_count": 779
     },
     {
       "code": "7032",
@@ -44368,7 +44316,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 298
+      "evidence_count": 299
     },
     {
       "code": "7050",
@@ -44433,7 +44381,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 80
+      "evidence_count": 81
     },
     {
       "code": "7063",
@@ -44459,7 +44407,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 357
+      "evidence_count": 358
     },
     {
       "code": "7074",
@@ -44472,7 +44420,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 604
+      "evidence_count": 605
     },
     {
       "code": "7075",
@@ -44485,7 +44433,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 682
+      "evidence_count": 683
     },
     {
       "code": "7076",
@@ -44511,7 +44459,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 642
+      "evidence_count": 632
     },
     {
       "code": "7078",
@@ -44524,7 +44472,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 36
+      "evidence_count": 29
     },
     {
       "code": "7078",
@@ -44537,7 +44485,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1012
+      "evidence_count": 1049
     },
     {
       "code": "7082",
@@ -44550,7 +44498,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 273
+      "evidence_count": 290
     },
     {
       "code": "7083",
@@ -44589,7 +44537,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 217
+      "evidence_count": 218
     },
     {
       "code": "7106",
@@ -44615,7 +44563,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 173
+      "evidence_count": 187
     },
     {
       "code": "7109",
@@ -44628,7 +44576,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 164
+      "evidence_count": 176
     },
     {
       "code": "7110",
@@ -44654,7 +44602,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 112
+      "evidence_count": 116
     },
     {
       "code": "7112",
@@ -44667,7 +44615,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 68
+      "evidence_count": 69
     },
     {
       "code": "7113",
@@ -44715,11 +44663,11 @@
       "state": "Graubünden/Grischun/Grigioni",
       "county": "Surselva",
       "time_zone": "W. Europe Standard Time",
-      "is_primary_location": false,
-      "location_rank": 2,
+      "is_primary_location": true,
+      "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 15
+      "evidence_count": 59
     },
     {
       "code": "7116",
@@ -44728,8 +44676,8 @@
       "state": "Graubünden/Grischun/Grigioni",
       "county": "Surselva",
       "time_zone": "W. Europe Standard Time",
-      "is_primary_location": true,
-      "location_rank": 1,
+      "is_primary_location": false,
+      "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
       "evidence_count": 39
@@ -44745,7 +44693,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 276
+      "evidence_count": 288
     },
     {
       "code": "7126",
@@ -44771,7 +44719,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 148
+      "evidence_count": 149
     },
     {
       "code": "7128",
@@ -44784,7 +44732,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 130
+      "evidence_count": 134
     },
     {
       "code": "7130",
@@ -44810,7 +44758,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 64
+      "evidence_count": 65
     },
     {
       "code": "7132",
@@ -44823,7 +44771,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 376
+      "evidence_count": 542
     },
     {
       "code": "7133",
@@ -44849,7 +44797,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1054
+      "evidence_count": 1053
     },
     {
       "code": "7134",
@@ -44875,7 +44823,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 6
+      "evidence_count": 7
     },
     {
       "code": "7137",
@@ -44901,7 +44849,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 314
+      "evidence_count": 315
     },
     {
       "code": "7141",
@@ -44914,7 +44862,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 203
+      "evidence_count": 217
     },
     {
       "code": "7142",
@@ -44927,7 +44875,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 171
+      "evidence_count": 172
     },
     {
       "code": "7143",
@@ -44966,7 +44914,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 107
+      "evidence_count": 108
     },
     {
       "code": "7146",
@@ -45005,7 +44953,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 269
+      "evidence_count": 271
     },
     {
       "code": "7149",
@@ -45018,7 +44966,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 165
+      "evidence_count": 166
     },
     {
       "code": "7151",
@@ -45031,7 +44979,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 291
+      "evidence_count": 294
     },
     {
       "code": "7152",
@@ -45044,7 +44992,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 439
+      "evidence_count": 440
     },
     {
       "code": "7153",
@@ -45057,7 +45005,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 573
+      "evidence_count": 576
     },
     {
       "code": "7154",
@@ -45070,7 +45018,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 320
+      "evidence_count": 326
     },
     {
       "code": "7155",
@@ -45083,7 +45031,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 149
+      "evidence_count": 156
     },
     {
       "code": "7156",
@@ -45096,7 +45044,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 41
+      "evidence_count": 43
     },
     {
       "code": "7156",
@@ -45109,7 +45057,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 324
+      "evidence_count": 325
     },
     {
       "code": "7157",
@@ -45122,7 +45070,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 195
+      "evidence_count": 202
     },
     {
       "code": "7158",
@@ -45135,7 +45083,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 400
+      "evidence_count": 401
     },
     {
       "code": "7159",
@@ -45187,7 +45135,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 97
+      "evidence_count": 98
     },
     {
       "code": "7165",
@@ -45213,7 +45161,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 502
+      "evidence_count": 566
     },
     {
       "code": "7167",
@@ -45226,7 +45174,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 63
+      "evidence_count": 82
     },
     {
       "code": "7168",
@@ -45239,7 +45187,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 98
+      "evidence_count": 123
     },
     {
       "code": "7172",
@@ -45252,7 +45200,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 262
+      "evidence_count": 263
     },
     {
       "code": "7173",
@@ -45343,7 +45291,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1039
+      "evidence_count": 1040
     },
     {
       "code": "7182",
@@ -45382,7 +45330,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 258
+      "evidence_count": 259
     },
     {
       "code": "7185",
@@ -45408,7 +45356,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 232
+      "evidence_count": 233
     },
     {
       "code": "7187",
@@ -45460,7 +45408,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 241
+      "evidence_count": 266
     },
     {
       "code": "7203",
@@ -45486,7 +45434,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1332
+      "evidence_count": 1331
     },
     {
       "code": "7203",
@@ -45525,7 +45473,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1393
+      "evidence_count": 1396
     },
     {
       "code": "7206",
@@ -45551,7 +45499,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1089
+      "evidence_count": 1092
     },
     {
       "code": "7212",
@@ -45577,7 +45525,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 676
+      "evidence_count": 681
     },
     {
       "code": "7212",
@@ -45590,7 +45538,7 @@
       "location_rank": 3,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 84
+      "evidence_count": 85
     },
     {
       "code": "7212",
@@ -45603,7 +45551,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 87
+      "evidence_count": 88
     },
     {
       "code": "7213",
@@ -45616,7 +45564,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 180
+      "evidence_count": 189
     },
     {
       "code": "7214",
@@ -45655,7 +45603,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 754
+      "evidence_count": 759
     },
     {
       "code": "7222",
@@ -45733,7 +45681,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 101
+      "evidence_count": 107
     },
     {
       "code": "7228",
@@ -45798,7 +45746,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 549
+      "evidence_count": 551
     },
     {
       "code": "7240",
@@ -45876,7 +45824,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 97
+      "evidence_count": 98
     },
     {
       "code": "7246",
@@ -45941,7 +45889,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1559
+      "evidence_count": 1564
     },
     {
       "code": "7252",
@@ -46006,7 +45954,7 @@
       "location_rank": 2,
       "postal_code_rank": 2,
       "source": "address_fallback",
-      "evidence_count": 10
+      "evidence_count": 16
     },
     {
       "code": "7270",
@@ -46019,7 +45967,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1307
+      "evidence_count": 1305
     },
     {
       "code": "7272",
@@ -46084,7 +46032,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1379
+      "evidence_count": 1380
     },
     {
       "code": "7302",
@@ -46136,7 +46084,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1322
+      "evidence_count": 1323
     },
     {
       "code": "7306",
@@ -46149,7 +46097,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 409
+      "evidence_count": 410
     },
     {
       "code": "7307",
@@ -46175,7 +46123,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1583
+      "evidence_count": 1584
     },
     {
       "code": "7312",
@@ -46240,7 +46188,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 189
+      "evidence_count": 188
     },
     {
       "code": "7317",
@@ -46331,7 +46279,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 872
+      "evidence_count": 875
     },
     {
       "code": "7403",
@@ -46344,7 +46292,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 519
+      "evidence_count": 521
     },
     {
       "code": "7404",
@@ -46409,7 +46357,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 478
+      "evidence_count": 479
     },
     {
       "code": "7411",
@@ -46448,7 +46396,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 448
+      "evidence_count": 548
     },
     {
       "code": "7412",
@@ -46487,7 +46435,7 @@
       "location_rank": 2,
       "postal_code_rank": 2,
       "source": "address_fallback",
-      "evidence_count": 41
+      "evidence_count": 9
     },
     {
       "code": "7413",
@@ -46513,7 +46461,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 113
+      "evidence_count": 114
     },
     {
       "code": "7414",
@@ -46552,7 +46500,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 120
+      "evidence_count": 121
     },
     {
       "code": "7416",
@@ -46578,7 +46526,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 235
+      "evidence_count": 236
     },
     {
       "code": "7418",
@@ -46643,7 +46591,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 54
+      "evidence_count": 55
     },
     {
       "code": "7423",
@@ -46721,7 +46669,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 227
+      "evidence_count": 236
     },
     {
       "code": "7428",
@@ -46734,7 +46682,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 245
+      "evidence_count": 253
     },
     {
       "code": "7430",
@@ -46773,7 +46721,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 743
+      "evidence_count": 775
     },
     {
       "code": "7431",
@@ -46803,19 +46751,6 @@
     },
     {
       "code": "7432",
-      "city": "Reischen",
-      "country": "CH",
-      "state": "Graubünden/Grischun/Grigioni",
-      "county": "Region Viamala",
-      "time_zone": "W. Europe Standard Time",
-      "is_primary_location": false,
-      "location_rank": 2,
-      "postal_code_rank": 1,
-      "source": "address_fallback",
-      "evidence_count": 23
-    },
-    {
-      "code": "7432",
       "city": "Zillis",
       "country": "CH",
       "state": "Graubünden/Grischun/Grigioni",
@@ -46825,7 +46760,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 167
+      "evidence_count": 275
     },
     {
       "code": "7432",
@@ -46835,7 +46770,7 @@
       "county": "Region Viamala",
       "time_zone": "W. Europe Standard Time",
       "is_primary_location": false,
-      "location_rank": 3,
+      "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
       "evidence_count": 4
@@ -46916,7 +46851,7 @@
       "location_rank": 3,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 97
+      "evidence_count": 98
     },
     {
       "code": "7433",
@@ -46981,7 +46916,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 150
+      "evidence_count": 151
     },
     {
       "code": "7435",
@@ -47150,7 +47085,7 @@
       "location_rank": 2,
       "postal_code_rank": 2,
       "source": "address_fallback",
-      "evidence_count": 82
+      "evidence_count": 81
     },
     {
       "code": "7450",
@@ -47176,7 +47111,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 144
+      "evidence_count": 154
     },
     {
       "code": "7451",
@@ -47410,7 +47345,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 303
+      "evidence_count": 306
     },
     {
       "code": "7482",
@@ -47436,7 +47371,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 440
+      "evidence_count": 441
     },
     {
       "code": "7482",
@@ -47459,10 +47394,10 @@
       "county": "Albula/Alvra",
       "time_zone": "W. Europe Standard Time",
       "is_primary_location": false,
-      "location_rank": 2,
+      "location_rank": 3,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 67
+      "evidence_count": 66
     },
     {
       "code": "7482",
@@ -47472,10 +47407,10 @@
       "county": "Albula/Alvra",
       "time_zone": "W. Europe Standard Time",
       "is_primary_location": false,
-      "location_rank": 3,
+      "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 66
+      "evidence_count": 67
     },
     {
       "code": "7484",
@@ -47488,7 +47423,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 122
+      "evidence_count": 123
     },
     {
       "code": "7492",
@@ -47527,7 +47462,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 153
+      "evidence_count": 156
     },
     {
       "code": "7493",
@@ -47579,7 +47514,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1491
+      "evidence_count": 1505
     },
     {
       "code": "7502",
@@ -47592,7 +47527,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 291
+      "evidence_count": 294
     },
     {
       "code": "7503",
@@ -47605,7 +47540,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1065
+      "evidence_count": 1073
     },
     {
       "code": "7504",
@@ -47618,7 +47553,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 804
+      "evidence_count": 807
     },
     {
       "code": "7505",
@@ -47644,7 +47579,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 193
+      "evidence_count": 205
     },
     {
       "code": "7513",
@@ -47670,7 +47605,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 214
+      "evidence_count": 216
     },
     {
       "code": "7514",
@@ -47696,7 +47631,7 @@
       "location_rank": 3,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 4
+      "evidence_count": 3
     },
     {
       "code": "7514",
@@ -47709,7 +47644,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 162
+      "evidence_count": 253
     },
     {
       "code": "7515",
@@ -47723,19 +47658,6 @@
       "postal_code_rank": 1,
       "source": "address_fallback",
       "evidence_count": 68
-    },
-    {
-      "code": "7515",
-      "city": "Sils/Segl Maria",
-      "country": "CH",
-      "state": "Graubünden/Grischun/Grigioni",
-      "county": "Maloja",
-      "time_zone": "W. Europe Standard Time",
-      "is_primary_location": false,
-      "location_rank": 2,
-      "postal_code_rank": 2,
-      "source": "address_fallback",
-      "evidence_count": 5
     },
     {
       "code": "7516",
@@ -47774,7 +47696,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 409
+      "evidence_count": 410
     },
     {
       "code": "7523",
@@ -47800,7 +47722,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 625
+      "evidence_count": 626
     },
     {
       "code": "7525",
@@ -47865,7 +47787,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 450
+      "evidence_count": 453
     },
     {
       "code": "7532",
@@ -47891,7 +47813,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 82
+      "evidence_count": 86
     },
     {
       "code": "7534",
@@ -47904,7 +47826,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 61
+      "evidence_count": 62
     },
     {
       "code": "7535",
@@ -47930,7 +47852,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 239
+      "evidence_count": 248
     },
     {
       "code": "7537",
@@ -47943,7 +47865,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 340
+      "evidence_count": 346
     },
     {
       "code": "7542",
@@ -47995,7 +47917,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 351
+      "evidence_count": 355
     },
     {
       "code": "7550",
@@ -48008,7 +47930,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1056
+      "evidence_count": 1059
     },
     {
       "code": "7551",
@@ -48021,7 +47943,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 365
+      "evidence_count": 364
     },
     {
       "code": "7552",
@@ -48060,7 +47982,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 582
+      "evidence_count": 584
     },
     {
       "code": "7556",
@@ -48073,7 +47995,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 160
+      "evidence_count": 187
     },
     {
       "code": "7557",
@@ -48086,7 +48008,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 75
+      "evidence_count": 79
     },
     {
       "code": "7558",
@@ -48099,7 +48021,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 63
+      "evidence_count": 128
     },
     {
       "code": "7559",
@@ -48112,7 +48034,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 119
+      "evidence_count": 147
     },
     {
       "code": "7560",
@@ -48125,7 +48047,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 52
+      "evidence_count": 79
     },
     {
       "code": "7562",
@@ -48138,7 +48060,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 232
+      "evidence_count": 233
     },
     {
       "code": "7563",
@@ -48294,7 +48216,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 438
+      "evidence_count": 444
     },
     {
       "code": "7742",
@@ -48320,7 +48242,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 891
+      "evidence_count": 900
     },
     {
       "code": "7742",
@@ -48333,7 +48255,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 113
+      "evidence_count": 118
     },
     {
       "code": "7743",
@@ -48346,7 +48268,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 341
+      "evidence_count": 368
     },
     {
       "code": "7743",
@@ -48359,7 +48281,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 15
+      "evidence_count": 16
     },
     {
       "code": "7744",
@@ -48385,7 +48307,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 519
+      "evidence_count": 522
     },
     {
       "code": "7746",
@@ -48398,7 +48320,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 245
+      "evidence_count": 254
     },
     {
       "code": "7747",
@@ -48411,7 +48333,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 120
+      "evidence_count": 124
     },
     {
       "code": "7748",
@@ -48424,7 +48346,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 175
+      "evidence_count": 179
     },
     {
       "code": "8001",
@@ -48437,7 +48359,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 3405
+      "evidence_count": 3408
     },
     {
       "code": "8002",
@@ -48463,7 +48385,7 @@
       "location_rank": 1,
       "postal_code_rank": 10,
       "source": "address_fallback",
-      "evidence_count": 1853
+      "evidence_count": 1854
     },
     {
       "code": "8004",
@@ -48476,7 +48398,7 @@
       "location_rank": 1,
       "postal_code_rank": 2,
       "source": "address_fallback",
-      "evidence_count": 2998
+      "evidence_count": 2999
     },
     {
       "code": "8005",
@@ -48502,7 +48424,7 @@
       "location_rank": 1,
       "postal_code_rank": 5,
       "source": "address_fallback",
-      "evidence_count": 2572
+      "evidence_count": 2571
     },
     {
       "code": "8008",
@@ -48515,7 +48437,7 @@
       "location_rank": 1,
       "postal_code_rank": 4,
       "source": "address_fallback",
-      "evidence_count": 2763
+      "evidence_count": 2762
     },
     {
       "code": "8010",
@@ -48606,7 +48528,7 @@
       "location_rank": 1,
       "postal_code_rank": 12,
       "source": "address_fallback",
-      "evidence_count": 1740
+      "evidence_count": 1741
     },
     {
       "code": "8038",
@@ -48710,7 +48632,7 @@
       "location_rank": 1,
       "postal_code_rank": 18,
       "source": "address_fallback",
-      "evidence_count": 860
+      "evidence_count": 862
     },
     {
       "code": "8048",
@@ -48723,7 +48645,7 @@
       "location_rank": 1,
       "postal_code_rank": 6,
       "source": "address_fallback",
-      "evidence_count": 2469
+      "evidence_count": 2472
     },
     {
       "code": "8049",
@@ -48736,7 +48658,7 @@
       "location_rank": 1,
       "postal_code_rank": 22,
       "source": "address_fallback",
-      "evidence_count": 409
+      "evidence_count": 410
     },
     {
       "code": "8050",
@@ -48749,7 +48671,7 @@
       "location_rank": 1,
       "postal_code_rank": 8,
       "source": "address_fallback",
-      "evidence_count": 2039
+      "evidence_count": 2036
     },
     {
       "code": "8051",
@@ -48814,7 +48736,7 @@
       "location_rank": 1,
       "postal_code_rank": 7,
       "source": "address_fallback",
-      "evidence_count": 2350
+      "evidence_count": 2349
     },
     {
       "code": "8058",
@@ -48844,13 +48766,26 @@
     },
     {
       "code": "8058",
-      "city": "Zürich Flughafen",
+      "city": "Zürich",
       "country": "CH",
       "state": "Zürich",
       "county": "Bezirk Bülach",
       "time_zone": "W. Europe Standard Time",
       "is_primary_location": false,
       "location_rank": 4,
+      "postal_code_rank": 1,
+      "source": "address_fallback",
+      "evidence_count": 3
+    },
+    {
+      "code": "8058",
+      "city": "Zürich Flughafen",
+      "country": "CH",
+      "state": "Zürich",
+      "county": "Bezirk Bülach",
+      "time_zone": "W. Europe Standard Time",
+      "is_primary_location": false,
+      "location_rank": 5,
       "postal_code_rank": 1,
       "source": "address_fallback",
       "evidence_count": 3
@@ -48909,6 +48844,19 @@
     },
     {
       "code": "8092",
+      "city": "ETH Zentrum",
+      "country": "CH",
+      "state": "Zürich",
+      "county": "Bezirk Zürich",
+      "time_zone": "W. Europe Standard Time",
+      "is_primary_location": false,
+      "location_rank": 2,
+      "postal_code_rank": 1,
+      "source": "address_fallback",
+      "evidence_count": 3
+    },
+    {
+      "code": "8092",
       "city": "Zürich",
       "country": "CH",
       "state": "Zürich",
@@ -48918,7 +48866,7 @@
       "location_rank": 1,
       "postal_code_rank": 26,
       "source": "address_fallback",
-      "evidence_count": 41
+      "evidence_count": 39
     },
     {
       "code": "8093",
@@ -49152,7 +49100,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 988
+      "evidence_count": 989
     },
     {
       "code": "8108",
@@ -49191,7 +49139,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 813
+      "evidence_count": 814
     },
     {
       "code": "8113",
@@ -49451,7 +49399,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1619
+      "evidence_count": 1621
     },
     {
       "code": "8135",
@@ -49490,7 +49438,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 41
+      "evidence_count": 95
     },
     {
       "code": "8142",
@@ -49711,7 +49659,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 116
+      "evidence_count": 117
     },
     {
       "code": "8162",
@@ -49789,7 +49737,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 390
+      "evidence_count": 398
     },
     {
       "code": "8166",
@@ -49854,7 +49802,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 563
+      "evidence_count": 564
     },
     {
       "code": "8174",
@@ -50231,7 +50179,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 576
+      "evidence_count": 574
     },
     {
       "code": "8212",
@@ -50257,7 +50205,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 18
+      "evidence_count": 19
     },
     {
       "code": "8214",
@@ -50335,7 +50283,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 110
+      "evidence_count": 114
     },
     {
       "code": "8222",
@@ -50751,7 +50699,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 184
+      "evidence_count": 423
     },
     {
       "code": "8255",
@@ -50764,7 +50712,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 125
+      "evidence_count": 293
     },
     {
       "code": "8259",
@@ -50777,7 +50725,7 @@
       "location_rank": 3,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 69
+      "evidence_count": 78
     },
     {
       "code": "8259",
@@ -50790,7 +50738,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 174
+      "evidence_count": 234
     },
     {
       "code": "8259",
@@ -50803,7 +50751,7 @@
       "location_rank": 4,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 40
+      "evidence_count": 66
     },
     {
       "code": "8259",
@@ -50816,7 +50764,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 158
+      "evidence_count": 224
     },
     {
       "code": "8260",
@@ -50829,7 +50777,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1138
+      "evidence_count": 1150
     },
     {
       "code": "8261",
@@ -50998,7 +50946,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 863
+      "evidence_count": 861
     },
     {
       "code": "8273",
@@ -51011,7 +50959,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 151
+      "evidence_count": 150
     },
     {
       "code": "8274",
@@ -51037,7 +50985,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1156
+      "evidence_count": 1257
     },
     {
       "code": "8280",
@@ -51050,7 +50998,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 5
+      "evidence_count": 3
     },
     {
       "code": "8280",
@@ -51063,7 +51011,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 3838
+      "evidence_count": 3857
     },
     {
       "code": "8301",
@@ -51089,7 +51037,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1365
+      "evidence_count": 1366
     },
     {
       "code": "8303",
@@ -51115,7 +51063,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 933
+      "evidence_count": 941
     },
     {
       "code": "8304",
@@ -51206,7 +51154,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1343
+      "evidence_count": 1356
     },
     {
       "code": "8307",
@@ -51622,7 +51570,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 2042
+      "evidence_count": 2041
     },
     {
       "code": "8342",
@@ -51674,7 +51622,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 668
+      "evidence_count": 674
     },
     {
       "code": "8352",
@@ -51778,7 +51726,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 987
+      "evidence_count": 1003
     },
     {
       "code": "8355",
@@ -51795,19 +51743,6 @@
     },
     {
       "code": "8356",
-      "city": "Ettenhausen",
-      "country": "CH",
-      "state": "Thurgau",
-      "county": "Bezirk Münchwilen",
-      "time_zone": "W. Europe Standard Time",
-      "is_primary_location": false,
-      "location_rank": 2,
-      "postal_code_rank": 1,
-      "source": "address_fallback",
-      "evidence_count": 11
-    },
-    {
-      "code": "8356",
       "city": "Ettenhausen TG",
       "country": "CH",
       "state": "Thurgau",
@@ -51817,20 +51752,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 443
-    },
-    {
-      "code": "8357",
-      "city": "Guntershausen",
-      "country": "CH",
-      "state": "Thurgau",
-      "county": "Bezirk Münchwilen",
-      "time_zone": "W. Europe Standard Time",
-      "is_primary_location": false,
-      "location_rank": 2,
-      "postal_code_rank": 1,
-      "source": "address_fallback",
-      "evidence_count": 167
+      "evidence_count": 453
     },
     {
       "code": "8357",
@@ -51843,7 +51765,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 324
+      "evidence_count": 492
     },
     {
       "code": "8360",
@@ -51856,7 +51778,7 @@
       "location_rank": 3,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 75
+      "evidence_count": 42
     },
     {
       "code": "8360",
@@ -51869,7 +51791,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 770
+      "evidence_count": 807
     },
     {
       "code": "8360",
@@ -51947,7 +51869,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 968
+      "evidence_count": 1445
     },
     {
       "code": "8371",
@@ -51960,7 +51882,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 243
+      "evidence_count": 251
     },
     {
       "code": "8372",
@@ -51973,7 +51895,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 271
+      "evidence_count": 274
     },
     {
       "code": "8374",
@@ -51986,7 +51908,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 403
+      "evidence_count": 452
     },
     {
       "code": "8374",
@@ -52012,7 +51934,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 230
+      "evidence_count": 279
     },
     {
       "code": "8376",
@@ -52025,7 +51947,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 20
+      "evidence_count": 33
     },
     {
       "code": "8376",
@@ -52038,7 +51960,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 159
+      "evidence_count": 168
     },
     {
       "code": "8400",
@@ -52051,7 +51973,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 6121
+      "evidence_count": 6184
     },
     {
       "code": "8401",
@@ -52116,7 +52038,7 @@
       "location_rank": 1,
       "postal_code_rank": 2,
       "source": "address_fallback",
-      "evidence_count": 1401
+      "evidence_count": 1400
     },
     {
       "code": "8405",
@@ -52129,7 +52051,7 @@
       "location_rank": 1,
       "postal_code_rank": 5,
       "source": "address_fallback",
-      "evidence_count": 842
+      "evidence_count": 844
     },
     {
       "code": "8405",
@@ -52155,7 +52077,7 @@
       "location_rank": 1,
       "postal_code_rank": 4,
       "source": "address_fallback",
-      "evidence_count": 1361
+      "evidence_count": 1362
     },
     {
       "code": "8408",
@@ -52181,7 +52103,7 @@
       "location_rank": 1,
       "postal_code_rank": 6,
       "source": "address_fallback",
-      "evidence_count": 267
+      "evidence_count": 268
     },
     {
       "code": "8412",
@@ -52779,7 +52701,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 205
+      "evidence_count": 212
     },
     {
       "code": "8468",
@@ -52788,8 +52710,8 @@
       "state": "Zürich",
       "county": "Bezirk Andelfingen",
       "time_zone": "W. Europe Standard Time",
-      "is_primary_location": true,
-      "location_rank": 1,
+      "is_primary_location": false,
+      "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
       "evidence_count": 129
@@ -52801,11 +52723,11 @@
       "state": "Zürich",
       "county": "Bezirk Andelfingen",
       "time_zone": "W. Europe Standard Time",
-      "is_primary_location": false,
-      "location_rank": 2,
+      "is_primary_location": true,
+      "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 129
+      "evidence_count": 130
     },
     {
       "code": "8471",
@@ -52948,7 +52870,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 405
+      "evidence_count": 406
     },
     {
       "code": "8478",
@@ -53351,7 +53273,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 207
+      "evidence_count": 208
     },
     {
       "code": "8500",
@@ -53364,7 +53286,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 5655
+      "evidence_count": 5657
     },
     {
       "code": "8500",
@@ -53767,7 +53689,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 174
+      "evidence_count": 175
     },
     {
       "code": "8543",
@@ -54001,7 +53923,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 61
+      "evidence_count": 108
     },
     {
       "code": "8554",
@@ -54014,20 +53936,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 38
-    },
-    {
-      "code": "8555",
-      "city": "Müllheim",
-      "country": "CH",
-      "state": "Thurgau",
-      "county": "Bezirk Frauenfeld",
-      "time_zone": "W. Europe Standard Time",
-      "is_primary_location": false,
-      "location_rank": 2,
-      "postal_code_rank": 1,
-      "source": "address_fallback",
-      "evidence_count": 234
+      "evidence_count": 42
     },
     {
       "code": "8555",
@@ -54040,7 +53949,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 662
+      "evidence_count": 970
     },
     {
       "code": "8556",
@@ -54053,7 +53962,7 @@
       "location_rank": 3,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 43
+      "evidence_count": 44
     },
     {
       "code": "8556",
@@ -54066,7 +53975,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 103
+      "evidence_count": 106
     },
     {
       "code": "8556",
@@ -54079,7 +53988,7 @@
       "location_rank": 4,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 21
+      "evidence_count": 25
     },
     {
       "code": "8556",
@@ -54092,7 +54001,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 432
+      "evidence_count": 468
     },
     {
       "code": "8558",
@@ -54118,7 +54027,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 628
+      "evidence_count": 634
     },
     {
       "code": "8561",
@@ -54154,7 +54063,7 @@
       "county": "Bezirk Kreuzlingen",
       "time_zone": "W. Europe Standard Time",
       "is_primary_location": false,
-      "location_rank": 6,
+      "location_rank": 7,
       "postal_code_rank": 1,
       "source": "address_fallback",
       "evidence_count": 28
@@ -54167,7 +54076,7 @@
       "county": "Bezirk Kreuzlingen",
       "time_zone": "W. Europe Standard Time",
       "is_primary_location": false,
-      "location_rank": 5,
+      "location_rank": 6,
       "postal_code_rank": 1,
       "source": "address_fallback",
       "evidence_count": 29
@@ -54193,7 +54102,7 @@
       "county": "Bezirk Kreuzlingen",
       "time_zone": "W. Europe Standard Time",
       "is_primary_location": false,
-      "location_rank": 4,
+      "location_rank": 5,
       "postal_code_rank": 1,
       "source": "address_fallback",
       "evidence_count": 43
@@ -54219,10 +54128,10 @@
       "county": "Bezirk Weinfelden",
       "time_zone": "W. Europe Standard Time",
       "is_primary_location": false,
-      "location_rank": 7,
+      "location_rank": 4,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 26
+      "evidence_count": 49
     },
     {
       "code": "8564",
@@ -54248,7 +54157,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 154
+      "evidence_count": 171
     },
     {
       "code": "8566",
@@ -54261,7 +54170,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 114
+      "evidence_count": 127
     },
     {
       "code": "8566",
@@ -54274,7 +54183,7 @@
       "location_rank": 3,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 62
+      "evidence_count": 65
     },
     {
       "code": "8566",
@@ -54287,7 +54196,7 @@
       "location_rank": 4,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 47
+      "evidence_count": 62
     },
     {
       "code": "8566",
@@ -54300,7 +54209,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 212
+      "evidence_count": 219
     },
     {
       "code": "8570",
@@ -54313,7 +54222,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 2305
+      "evidence_count": 2647
     },
     {
       "code": "8572",
@@ -54404,7 +54313,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 94
+      "evidence_count": 100
     },
     {
       "code": "8573",
@@ -54417,7 +54326,7 @@
       "location_rank": 3,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 76
+      "evidence_count": 97
     },
     {
       "code": "8573",
@@ -54430,7 +54339,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 157
+      "evidence_count": 213
     },
     {
       "code": "8574",
@@ -54443,7 +54352,7 @@
       "location_rank": 4,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 21
+      "evidence_count": 77
     },
     {
       "code": "8574",
@@ -54456,7 +54365,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 151
+      "evidence_count": 155
     },
     {
       "code": "8574",
@@ -54469,20 +54378,7 @@
       "location_rank": 3,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 132
-    },
-    {
-      "code": "8574",
-      "city": "Oberhofen",
-      "country": "CH",
-      "state": "Thurgau",
-      "county": "Bezirk Kreuzlingen",
-      "time_zone": "W. Europe Standard Time",
-      "is_primary_location": false,
-      "location_rank": 5,
-      "postal_code_rank": 1,
-      "source": "address_fallback",
-      "evidence_count": 11
+      "evidence_count": 148
     },
     {
       "code": "8574",
@@ -54495,7 +54391,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 190
+      "evidence_count": 202
     },
     {
       "code": "8575",
@@ -54599,7 +54495,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 2428
+      "evidence_count": 2494
     },
     {
       "code": "8580",
@@ -54612,20 +54508,7 @@
       "location_rank": 4,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 56
-    },
-    {
-      "code": "8580",
-      "city": "Hagenwil",
-      "country": "CH",
-      "state": "Thurgau",
-      "county": "Bezirk Arbon",
-      "time_zone": "W. Europe Standard Time",
-      "is_primary_location": false,
-      "location_rank": 6,
-      "postal_code_rank": 1,
-      "source": "address_fallback",
-      "evidence_count": 7
+      "evidence_count": 57
     },
     {
       "code": "8580",
@@ -54638,7 +54521,7 @@
       "location_rank": 5,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 38
+      "evidence_count": 49
     },
     {
       "code": "8580",
@@ -54677,7 +54560,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 126
+      "evidence_count": 127
     },
     {
       "code": "8582",
@@ -55002,7 +54885,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 260
+      "evidence_count": 267
     },
     {
       "code": "8588",
@@ -55028,7 +54911,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 290
+      "evidence_count": 291
     },
     {
       "code": "8590",
@@ -55041,7 +54924,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 2293
+      "evidence_count": 2417
     },
     {
       "code": "8592",
@@ -55054,7 +54937,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 513
+      "evidence_count": 511
     },
     {
       "code": "8593",
@@ -55132,7 +55015,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 368
+      "evidence_count": 367
     },
     {
       "code": "8598",
@@ -55145,7 +55028,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 588
+      "evidence_count": 585
     },
     {
       "code": "8599",
@@ -55171,7 +55054,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 2234
+      "evidence_count": 2235
     },
     {
       "code": "8600",
@@ -55301,7 +55184,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 453
+      "evidence_count": 452
     },
     {
       "code": "8606",
@@ -55379,7 +55262,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1034
+      "evidence_count": 1033
     },
     {
       "code": "8610",
@@ -55392,7 +55275,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 3700
+      "evidence_count": 3702
     },
     {
       "code": "8614",
@@ -55639,7 +55522,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 569
+      "evidence_count": 570
     },
     {
       "code": "8626",
@@ -55925,7 +55808,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1389
+      "evidence_count": 1382
     },
     {
       "code": "8645",
@@ -55938,7 +55821,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 3398
+      "evidence_count": 3399
     },
     {
       "code": "8645",
@@ -56146,7 +56029,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 2127
+      "evidence_count": 2129
     },
     {
       "code": "8712",
@@ -56458,7 +56341,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1870
+      "evidence_count": 1869
     },
     {
       "code": "8750",
@@ -56510,7 +56393,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1836
+      "evidence_count": 1835
     },
     {
       "code": "8753",
@@ -56597,11 +56480,11 @@
       "state": "Glarus",
       "county": "",
       "time_zone": "W. Europe Standard Time",
-      "is_primary_location": true,
-      "location_rank": 1,
+      "is_primary_location": false,
+      "location_rank": 4,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1213
+      "evidence_count": 98
     },
     {
       "code": "8762",
@@ -56610,11 +56493,11 @@
       "state": "Glarus",
       "county": "",
       "time_zone": "W. Europe Standard Time",
-      "is_primary_location": false,
-      "location_rank": 4,
+      "is_primary_location": true,
+      "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 3
+      "evidence_count": 1127
     },
     {
       "code": "8762",
@@ -56624,10 +56507,23 @@
       "county": "",
       "time_zone": "W. Europe Standard Time",
       "is_primary_location": false,
+      "location_rank": 5,
+      "postal_code_rank": 1,
+      "source": "address_fallback",
+      "evidence_count": 19
+    },
+    {
+      "code": "8762",
+      "city": "Schwändi b. Schwanden",
+      "country": "CH",
+      "state": "Glarus",
+      "county": "",
+      "time_zone": "W. Europe Standard Time",
+      "is_primary_location": false,
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 326
+      "evidence_count": 308
     },
     {
       "code": "8762",
@@ -56701,11 +56597,24 @@
       "state": "Glarus",
       "county": "",
       "time_zone": "W. Europe Standard Time",
+      "is_primary_location": false,
+      "location_rank": 2,
+      "postal_code_rank": 1,
+      "source": "address_fallback",
+      "evidence_count": 70
+    },
+    {
+      "code": "8773",
+      "city": "Haslen GL",
+      "country": "CH",
+      "state": "Glarus",
+      "county": "",
+      "time_zone": "W. Europe Standard Time",
       "is_primary_location": true,
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 387
+      "evidence_count": 317
     },
     {
       "code": "8774",
@@ -56753,8 +56662,8 @@
       "state": "Glarus",
       "county": "",
       "time_zone": "W. Europe Standard Time",
-      "is_primary_location": false,
-      "location_rank": 2,
+      "is_primary_location": true,
+      "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
       "evidence_count": 226
@@ -56766,11 +56675,24 @@
       "state": "Glarus",
       "county": "",
       "time_zone": "W. Europe Standard Time",
-      "is_primary_location": true,
-      "location_rank": 1,
+      "is_primary_location": false,
+      "location_rank": 3,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 254
+      "evidence_count": 27
+    },
+    {
+      "code": "8777",
+      "city": "Diesbach GL",
+      "country": "CH",
+      "state": "Glarus",
+      "county": "",
+      "time_zone": "W. Europe Standard Time",
+      "is_primary_location": false,
+      "location_rank": 2,
+      "postal_code_rank": 1,
+      "source": "address_fallback",
+      "evidence_count": 226
     },
     {
       "code": "8782",
@@ -56822,7 +56744,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1275
+      "evidence_count": 1342
     },
     {
       "code": "8802",
@@ -56835,7 +56757,7 @@
       "location_rank": 3,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 199
+      "evidence_count": 196
     },
     {
       "code": "8802",
@@ -56848,7 +56770,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 266
+      "evidence_count": 215
     },
     {
       "code": "8802",
@@ -56861,7 +56783,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 411
+      "evidence_count": 626
     },
     {
       "code": "8802",
@@ -56887,7 +56809,7 @@
       "location_rank": 5,
       "postal_code_rank": 2,
       "source": "address_fallback",
-      "evidence_count": 5
+      "evidence_count": 3
     },
     {
       "code": "8803",
@@ -56900,7 +56822,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 889
+      "evidence_count": 1136
     },
     {
       "code": "8804",
@@ -56913,7 +56835,7 @@
       "location_rank": 3,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 11
+      "evidence_count": 8
     },
     {
       "code": "8804",
@@ -56926,7 +56848,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 16
+      "evidence_count": 11
     },
     {
       "code": "8804",
@@ -56939,7 +56861,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 524
+      "evidence_count": 540
     },
     {
       "code": "8805",
@@ -56952,7 +56874,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 252
+      "evidence_count": 249
     },
     {
       "code": "8806",
@@ -56961,11 +56883,11 @@
       "state": "Schwyz",
       "county": "Höfe",
       "time_zone": "W. Europe Standard Time",
-      "is_primary_location": true,
-      "location_rank": 1,
+      "is_primary_location": false,
+      "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 19
+      "evidence_count": 18
     },
     {
       "code": "8806",
@@ -56974,11 +56896,11 @@
       "state": "Schwyz",
       "county": "Höfe",
       "time_zone": "W. Europe Standard Time",
-      "is_primary_location": false,
-      "location_rank": 2,
+      "is_primary_location": true,
+      "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 4
+      "evidence_count": 71
     },
     {
       "code": "8807",
@@ -57069,7 +56991,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 3421
+      "evidence_count": 3420
     },
     {
       "code": "8815",
@@ -57108,7 +57030,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 2370
+      "evidence_count": 2371
     },
     {
       "code": "8820",
@@ -57238,7 +57160,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 349
+      "evidence_count": 363
     },
     {
       "code": "8833",
@@ -57303,20 +57225,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 324
-    },
-    {
-      "code": "8840",
-      "city": "Bennau",
-      "country": "CH",
-      "state": "Schwyz",
-      "county": "Einsiedeln",
-      "time_zone": "W. Europe Standard Time",
-      "is_primary_location": false,
-      "location_rank": 3,
-      "postal_code_rank": 1,
-      "source": "address_fallback",
-      "evidence_count": 15
+      "evidence_count": 354
     },
     {
       "code": "8840",
@@ -57329,7 +57238,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 2012
+      "evidence_count": 2154
     },
     {
       "code": "8840",
@@ -57342,7 +57251,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 186
+      "evidence_count": 219
     },
     {
       "code": "8841",
@@ -57355,7 +57264,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 493
+      "evidence_count": 501
     },
     {
       "code": "8842",
@@ -57394,7 +57303,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 140
+      "evidence_count": 285
     },
     {
       "code": "8845",
@@ -57420,7 +57329,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 237
+      "evidence_count": 359
     },
     {
       "code": "8847",
@@ -57615,7 +57524,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 468
+      "evidence_count": 477
     },
     {
       "code": "8863",
@@ -57641,7 +57550,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 429
+      "evidence_count": 438
     },
     {
       "code": "8864",
@@ -58135,7 +58044,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 551
+      "evidence_count": 553
     },
     {
       "code": "8905",
@@ -58343,7 +58252,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 608
+      "evidence_count": 650
     },
     {
       "code": "8917",
@@ -58356,7 +58265,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 543
+      "evidence_count": 542
     },
     {
       "code": "8918",
@@ -58369,7 +58278,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 371
+      "evidence_count": 372
     },
     {
       "code": "8919",
@@ -58395,7 +58304,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 322
+      "evidence_count": 321
     },
     {
       "code": "8926",
@@ -58464,6 +58373,19 @@
     },
     {
       "code": "8934",
+      "city": "Baaregg",
+      "country": "CH",
+      "state": "Zürich",
+      "county": "Bezirk Affoltern",
+      "time_zone": "W. Europe Standard Time",
+      "is_primary_location": false,
+      "location_rank": 2,
+      "postal_code_rank": 1,
+      "source": "address_fallback",
+      "evidence_count": 24
+    },
+    {
+      "code": "8934",
       "city": "Knonau",
       "country": "CH",
       "state": "Zürich",
@@ -58473,7 +58395,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 478
+      "evidence_count": 621
     },
     {
       "code": "8942",
@@ -58529,19 +58451,6 @@
     },
     {
       "code": "8953",
-      "city": "Berikon",
-      "country": "CH",
-      "state": "Aargau",
-      "county": "Bezirk Bremgarten",
-      "time_zone": "W. Europe Standard Time",
-      "is_primary_location": false,
-      "location_rank": 2,
-      "postal_code_rank": 2,
-      "source": "address_fallback",
-      "evidence_count": 3
-    },
-    {
-      "code": "8953",
       "city": "Dietikon",
       "country": "CH",
       "state": "Zürich",
@@ -58551,7 +58460,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1269
+      "evidence_count": 1272
     },
     {
       "code": "8954",
@@ -58590,7 +58499,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 364
+      "evidence_count": 501
     },
     {
       "code": "8957",
@@ -58603,7 +58512,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 373
+      "evidence_count": 1163
     },
     {
       "code": "8962",
@@ -58616,7 +58525,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 901
+      "evidence_count": 902
     },
     {
       "code": "8964",
@@ -58629,7 +58538,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 782
+      "evidence_count": 944
     },
     {
       "code": "8965",
@@ -58642,7 +58551,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 861
+      "evidence_count": 863
     },
     {
       "code": "8966",
@@ -58655,7 +58564,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 593
+      "evidence_count": 594
     },
     {
       "code": "8967",
@@ -58681,7 +58590,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 5222
+      "evidence_count": 5221
     },
     {
       "code": "9000",
@@ -58694,7 +58603,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 736
+      "evidence_count": 737
     },
     {
       "code": "9001",
@@ -58850,7 +58759,7 @@
       "location_rank": 1,
       "postal_code_rank": 2,
       "source": "address_fallback",
-      "evidence_count": 1300
+      "evidence_count": 1304
     },
     {
       "code": "9014",
@@ -58863,7 +58772,7 @@
       "location_rank": 2,
       "postal_code_rank": 3,
       "source": "address_fallback",
-      "evidence_count": 47
+      "evidence_count": 48
     },
     {
       "code": "9015",
@@ -58876,7 +58785,7 @@
       "location_rank": 1,
       "postal_code_rank": 7,
       "source": "address_fallback",
-      "evidence_count": 637
+      "evidence_count": 638
     },
     {
       "code": "9015",
@@ -59058,7 +58967,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1296
+      "evidence_count": 1297
     },
     {
       "code": "9043",
@@ -59097,7 +59006,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 2951
+      "evidence_count": 2952
     },
     {
       "code": "9050",
@@ -59227,7 +59136,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1158
+      "evidence_count": 1159
     },
     {
       "code": "9057",
@@ -59331,7 +59240,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 3566
+      "evidence_count": 3567
     },
     {
       "code": "9103",
@@ -59448,7 +59357,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1034
+      "evidence_count": 1035
     },
     {
       "code": "9114",
@@ -59760,7 +59669,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1204
+      "evidence_count": 1401
     },
     {
       "code": "9223",
@@ -59773,7 +59682,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 76
+      "evidence_count": 119
     },
     {
       "code": "9223",
@@ -59786,7 +59695,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 88
+      "evidence_count": 125
     },
     {
       "code": "9225",
@@ -59864,7 +59773,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 973
+      "evidence_count": 974
     },
     {
       "code": "9242",
@@ -59903,7 +59812,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1116
+      "evidence_count": 1117
     },
     {
       "code": "9245",
@@ -59916,7 +59825,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 546
+      "evidence_count": 547
     },
     {
       "code": "9245",
@@ -60176,7 +60085,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 2223
+      "evidence_count": 2303
     },
     {
       "code": "9320",
@@ -60189,7 +60098,7 @@
       "location_rank": 2,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 450
+      "evidence_count": 474
     },
     {
       "code": "9320",
@@ -60202,7 +60111,7 @@
       "location_rank": 3,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 208
+      "evidence_count": 219
     },
     {
       "code": "9322",
@@ -60228,7 +60137,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 840
+      "evidence_count": 839
     },
     {
       "code": "9325",
@@ -60293,7 +60202,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 369
+      "evidence_count": 370
     },
     {
       "code": "9400",
@@ -60579,7 +60488,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 1169
+      "evidence_count": 1171
     },
     {
       "code": "9442",
@@ -60605,7 +60514,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 2617
+      "evidence_count": 2616
     },
     {
       "code": "9444",
@@ -60761,7 +60670,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 865
+      "evidence_count": 866
     },
     {
       "code": "9465",
@@ -61034,7 +60943,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 3396
+      "evidence_count": 3397
     },
     {
       "code": "9501",
@@ -61125,7 +61034,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 198
+      "evidence_count": 437
     },
     {
       "code": "9508",
@@ -61350,32 +61259,6 @@
     },
     {
       "code": "9542",
-      "city": "Münchwilen",
-      "country": "CH",
-      "state": "Thurgau",
-      "county": "Bezirk Münchwilen",
-      "time_zone": "W. Europe Standard Time",
-      "is_primary_location": false,
-      "location_rank": 3,
-      "postal_code_rank": 1,
-      "source": "address_fallback",
-      "evidence_count": 8
-    },
-    {
-      "code": "9542",
-      "city": "Münchwilen (TG)",
-      "country": "CH",
-      "state": "Thurgau",
-      "county": "Bezirk Münchwilen",
-      "time_zone": "W. Europe Standard Time",
-      "is_primary_location": false,
-      "location_rank": 2,
-      "postal_code_rank": 1,
-      "source": "address_fallback",
-      "evidence_count": 223
-    },
-    {
-      "code": "9542",
       "city": "Münchwilen TG",
       "country": "CH",
       "state": "Thurgau",
@@ -61385,20 +61268,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 641
-    },
-    {
-      "code": "9543",
-      "city": "St. Margarethen",
-      "country": "CH",
-      "state": "Thurgau",
-      "county": "Bezirk Münchwilen",
-      "time_zone": "W. Europe Standard Time",
-      "is_primary_location": false,
-      "location_rank": 2,
-      "postal_code_rank": 1,
-      "source": "address_fallback",
-      "evidence_count": 57
+      "evidence_count": 1048
     },
     {
       "code": "9543",
@@ -61411,7 +61281,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 277
+      "evidence_count": 344
     },
     {
       "code": "9545",
@@ -61463,7 +61333,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 436
+      "evidence_count": 845
     },
     {
       "code": "9552",
@@ -61645,7 +61515,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 20
+      "evidence_count": 48
     },
     {
       "code": "9601",
@@ -61879,7 +61749,7 @@
       "location_rank": 1,
       "postal_code_rank": 1,
       "source": "address_fallback",
-      "evidence_count": 329
+      "evidence_count": 331
     },
     {
       "code": "9633",
