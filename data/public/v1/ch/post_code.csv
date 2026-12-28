@@ -7,7 +7,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 1001,Lausanne,CH,Vaud,District de Lausanne,W. Europe Standard Time,true,1,13,address_fallback,9
 1002,Lausanne,CH,Vaud,District de Lausanne,W. Europe Standard Time,true,1,12,address_fallback,12
 1003,Lausanne,CH,Vaud,District de Lausanne,W. Europe Standard Time,true,1,8,address_fallback,669
-1004,Lausanne,CH,Vaud,District de Lausanne,W. Europe Standard Time,true,1,1,address_fallback,1237
+1004,Lausanne,CH,Vaud,District de Lausanne,W. Europe Standard Time,true,1,1,address_fallback,1239
 1005,Lausanne,CH,Vaud,District de Lausanne,W. Europe Standard Time,true,1,6,address_fallback,769
 1006,Lausanne,CH,Vaud,District de Lausanne,W. Europe Standard Time,true,1,7,address_fallback,750
 1007,Lausanne,CH,Vaud,District de Lausanne,W. Europe Standard Time,true,1,2,address_fallback,1031
@@ -51,7 +51,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 1034,Boussens,CH,Vaud,District du Gros-de-Vaud,W. Europe Standard Time,true,1,1,address_fallback,298
 1035,Bournens,CH,Vaud,District du Gros-de-Vaud,W. Europe Standard Time,true,1,1,address_fallback,133
 1036,Sullens,CH,Vaud,District du Gros-de-Vaud,W. Europe Standard Time,true,1,1,address_fallback,358
-1037,Etagnières,CH,Vaud,District du Gros-de-Vaud,W. Europe Standard Time,true,1,1,address_fallback,227
+1037,Etagnières,CH,Vaud,District du Gros-de-Vaud,W. Europe Standard Time,true,1,1,address_fallback,228
 1038,Bercher,CH,Vaud,District du Gros-de-Vaud,W. Europe Standard Time,true,1,1,address_fallback,356
 1040,Echallens,CH,Vaud,District du Gros-de-Vaud,W. Europe Standard Time,true,1,1,address_fallback,1462
 1040,St-Barthélemy VD,CH,Vaud,District du Gros-de-Vaud,W. Europe Standard Time,false,3,1,address_fallback,227
@@ -125,7 +125,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 1096,Villette (Lavaux),CH,Vaud,District de Lavaux-Oron,W. Europe Standard Time,false,2,1,address_fallback,76
 1097,Riex,CH,Vaud,District de Lavaux-Oron,W. Europe Standard Time,true,1,1,address_fallback,128
 1098,Epesses,CH,Vaud,District de Lavaux-Oron,W. Europe Standard Time,true,1,1,address_fallback,123
-1110,Morges,CH,Vaud,District de Morges,W. Europe Standard Time,true,1,1,address_fallback,1865
+1110,Morges,CH,Vaud,District de Morges,W. Europe Standard Time,true,1,1,address_fallback,1863
 1112,Echichens,CH,Vaud,District de Morges,W. Europe Standard Time,true,1,1,address_fallback,7
 1113,St-Saphorin-sur Morges,CH,Vaud,District de Morges,W. Europe Standard Time,true,1,1,address_fallback,58
 1113,St-Saphorin-sur-Morges,CH,Vaud,District de Morges,W. Europe Standard Time,false,2,1,address_fallback,12
@@ -171,7 +171,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 1167,Lussy-sur-Morges,CH,Vaud,District de Morges,W. Europe Standard Time,true,1,1,address_fallback,41
 1168,Villars-sous-Yens,CH,Vaud,District de Morges,W. Europe Standard Time,true,1,1,address_fallback,183
 1169,Yens,CH,Vaud,District de Morges,W. Europe Standard Time,true,1,1,address_fallback,88
-1170,Aubonne,CH,Vaud,District de Morges,W. Europe Standard Time,true,1,1,address_fallback,106
+1170,Aubonne,CH,Vaud,District de Morges,W. Europe Standard Time,true,1,1,address_fallback,382
 1172,Bougy-Villars,CH,Vaud,District de Morges,W. Europe Standard Time,true,1,1,address_fallback,10
 1173,Féchy,CH,Vaud,District de Morges,W. Europe Standard Time,true,1,1,address_fallback,114
 1174,Montherod,CH,Vaud,District de Morges,W. Europe Standard Time,true,1,1,address_fallback,157
@@ -196,7 +196,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 1196,Gland,CH,Vaud,District de Nyon,W. Europe Standard Time,true,1,1,address_fallback,1615
 1197,Prangins,CH,Vaud,District de Nyon,W. Europe Standard Time,true,1,1,address_fallback,927
 1201,Genève,CH,Genève,,W. Europe Standard Time,true,1,1,address_fallback,1365
-1202,Genève,CH,Genève,,W. Europe Standard Time,true,1,4,address_fallback,635
+1202,Genève,CH,Genève,,W. Europe Standard Time,true,1,4,address_fallback,636
 1203,Genève,CH,Genève,,W. Europe Standard Time,true,1,6,address_fallback,338
 1204,Genève,CH,Genève,,W. Europe Standard Time,true,1,2,address_fallback,1136
 1205,Genève,CH,Genève,,W. Europe Standard Time,true,1,3,address_fallback,720
@@ -208,7 +208,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 1212,Grand-Lancy,CH,Genève,,W. Europe Standard Time,true,1,1,address_fallback,544
 1213,Grand-Lancy,CH,Genève,,W. Europe Standard Time,false,3,3,address_fallback,3
 1213,Onex,CH,Genève,,W. Europe Standard Time,true,1,1,address_fallback,234
-1213,Petit-Lancy,CH,Genève,,W. Europe Standard Time,false,2,1,address_fallback,140
+1213,Petit-Lancy,CH,Genève,,W. Europe Standard Time,false,2,1,address_fallback,141
 1214,Vernier,CH,Genève,,W. Europe Standard Time,true,1,1,address_fallback,196
 1215,Genève,CH,Genève,,W. Europe Standard Time,true,1,12,address_fallback,6
 1216,Cointrin,CH,Genève,,W. Europe Standard Time,true,1,1,address_fallback,113
@@ -217,7 +217,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 1218,Grand-Saconnex,CH,Genève,,W. Europe Standard Time,false,2,1,address_fallback,7
 1218,Le Grand-Saconnex,CH,Genève,,W. Europe Standard Time,true,1,1,address_fallback,131
 1219,Aïre,CH,Genève,,W. Europe Standard Time,true,1,1,address_fallback,279
-1219,Châtelaine,CH,Genève,,W. Europe Standard Time,false,2,1,address_fallback,222
+1219,Châtelaine,CH,Genève,,W. Europe Standard Time,false,2,1,address_fallback,224
 1219,Genève,CH,Genève,,W. Europe Standard Time,false,4,11,address_fallback,16
 1219,Le Lignon,CH,Genève,,W. Europe Standard Time,false,3,1,address_fallback,68
 1219,Vernier,CH,Genève,,W. Europe Standard Time,false,5,2,address_fallback,12
@@ -244,7 +244,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 1242,Satigny,CH,Genève,,W. Europe Standard Time,true,1,1,address_fallback,76
 1243,Presinge,CH,Genève,,W. Europe Standard Time,true,1,1,address_fallback,71
 1244,Choulex,CH,Genève,,W. Europe Standard Time,true,1,1,address_fallback,53
-1245,Collonge-Bellerive,CH,Genève,,W. Europe Standard Time,true,1,1,address_fallback,107
+1245,Collonge-Bellerive,CH,Genève,,W. Europe Standard Time,true,1,1,address_fallback,108
 1246,Corsier GE,CH,Genève,,W. Europe Standard Time,true,1,1,address_fallback,27
 1247,Anières,CH,Genève,,W. Europe Standard Time,true,1,1,address_fallback,5
 1248,Hermance,CH,Genève,,W. Europe Standard Time,true,1,1,address_fallback,157
@@ -359,7 +359,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 1356,Les Clées,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,true,1,1,address_fallback,45
 1357,Lignerolle,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,true,1,1,address_fallback,136
 1358,Valeyres sous Rances,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,true,1,1,address_fallback,183
-1358,Valeyres-sous-Rances,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,false,2,1,address_fallback,45
+1358,Valeyres-sous-Rances,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,false,2,1,address_fallback,46
 1372,Bavois,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,true,1,1,address_fallback,251
 1373,Chavornay,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,true,1,1,address_fallback,1122
 1374,Corcelles-sur-Chavornay,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,true,1,1,address_fallback,131
@@ -374,7 +374,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 1400,Yverdon,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,false,3,1,address_fallback,13
 1400,Yverdon-les-Bains,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,true,1,1,address_fallback,3832
 1401,Yverdon-les-Bains,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,true,1,2,address_fallback,13
-1404,Cuarny,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,true,1,1,address_fallback,143
+1404,Cuarny,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,true,1,1,address_fallback,144
 1404,Villars Epeney,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,false,3,1,address_fallback,3
 1404,Villars-Epeney,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,false,2,1,address_fallback,29
 1405,Pomy,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,true,1,1,address_fallback,358
@@ -415,9 +415,9 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 1424,Champagne,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,true,1,1,address_fallback,241
 1425,Onnens,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,false,2,1,address_fallback,9
 1425,Onnens VD,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,true,1,1,address_fallback,160
-1426,Concise,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,true,1,1,address_fallback,358
+1426,Concise,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,true,1,1,address_fallback,360
 1426,Corcelles-près-Concise,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,false,2,1,address_fallback,155
-1427,Bonvillars,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,true,1,1,address_fallback,222
+1427,Bonvillars,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,true,1,1,address_fallback,223
 1428,Mutrux,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,false,2,1,address_fallback,43
 1428,Provence,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,true,1,1,address_fallback,206
 1429,Giez,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,true,1,1,address_fallback,149
@@ -442,12 +442,12 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 1443,Essert-sous-Champvent,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,false,2,1,address_fallback,47
 1443,Villars-sous-Champvent,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,false,3,1,address_fallback,26
 1445,Vuiteboeuf,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,true,1,1,address_fallback,151
-1446,Baulmes,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,true,1,1,address_fallback,398
+1446,Baulmes,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,true,1,1,address_fallback,399
 1450,La Sagne,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,false,3,1,address_fallback,94
 1450,La Sagne (Ste-Croix),CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,false,5,1,address_fallback,45
 1450,Le Château-de-Ste-Croix,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,false,4,1,address_fallback,53
-1450,Sainte-Croix,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,true,1,1,address_fallback,914
-1450,Ste-Croix,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,false,2,1,address_fallback,208
+1450,Sainte-Croix,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,true,1,1,address_fallback,924
+1450,Ste-Croix,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,false,2,1,address_fallback,210
 1452,Les Rasses,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,true,1,1,address_fallback,138
 1453,Bullet,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,true,1,1,address_fallback,258
 1453,Mauborget,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,false,2,1,address_fallback,145
@@ -455,7 +455,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 1454,La Vraconnaz,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,false,2,1,address_fallback,37
 1454,Sainte-Croix,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,false,3,2,address_fallback,7
 1462,La Mauguettaz,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,false,2,1,address_fallback,60
-1462,Yvonand,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,true,1,1,address_fallback,1027
+1462,Yvonand,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,true,1,1,address_fallback,1028
 1463,Arrissoules,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,false,2,1,address_fallback,23
 1463,Rovray,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,true,1,1,address_fallback,63
 1464,Chavannes le Chêne,CH,Vaud,District du Jura-Nord vaudois,W. Europe Standard Time,true,1,1,address_fallback,126
@@ -498,7 +498,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 1521,Curtilles,CH,Vaud,District de la Broye-Vully,W. Europe Standard Time,true,1,1,address_fallback,24
 1522,Lucens,CH,Vaud,District de la Broye-Vully,W. Europe Standard Time,true,1,1,address_fallback,718
 1522,Oulens-sur-Lucens,CH,Vaud,District de la Broye-Vully,W. Europe Standard Time,false,2,1,address_fallback,24
-1523,Granges-près-Marnand,CH,Vaud,District de la Broye-Vully,W. Europe Standard Time,true,1,1,address_fallback,19
+1523,Granges-près-Marnand,CH,Vaud,District de la Broye-Vully,W. Europe Standard Time,true,1,1,address_fallback,28
 1524,Marnand,CH,Vaud,District de la Broye-Vully,W. Europe Standard Time,true,1,1,address_fallback,5
 1525,Henniez,CH,Vaud,District de la Broye-Vully,W. Europe Standard Time,true,1,1,address_fallback,107
 1525,Seigneux,CH,Vaud,District de la Broye-Vully,W. Europe Standard Time,false,2,1,address_fallback,7
@@ -856,7 +856,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 1815,Montreux,CH,Vaud,District de la Riviera-Pays-d'Enhaut,W. Europe Standard Time,false,2,2,address_fallback,4
 1816,Chailly-Montreux,CH,Vaud,District de la Riviera-Pays-d'Enhaut,W. Europe Standard Time,true,1,1,address_fallback,21
 1817,Brent,CH,Vaud,District de la Riviera-Pays-d'Enhaut,W. Europe Standard Time,true,1,1,address_fallback,24
-1820,Montreux,CH,Vaud,District de la Riviera-Pays-d'Enhaut,W. Europe Standard Time,true,1,1,address_fallback,334
+1820,Montreux,CH,Vaud,District de la Riviera-Pays-d'Enhaut,W. Europe Standard Time,true,1,1,address_fallback,335
 1820,Territet,CH,Vaud,District de la Riviera-Pays-d'Enhaut,W. Europe Standard Time,false,3,1,address_fallback,8
 1820,Veytaux,CH,Vaud,District de la Riviera-Pays-d'Enhaut,W. Europe Standard Time,false,2,1,address_fallback,119
 1822,Chernex,CH,Vaud,District de la Riviera-Pays-d'Enhaut,W. Europe Standard Time,true,1,1,address_fallback,4
@@ -967,7 +967,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 1927,Chemin,CH,Valais/Wallis,Entremont,W. Europe Standard Time,true,1,1,address_fallback,296
 1928,Ravoire,CH,Valais/Wallis,Martigny,W. Europe Standard Time,true,1,1,address_fallback,565
 1929,Trient,CH,Valais/Wallis,Martigny,W. Europe Standard Time,true,1,1,address_fallback,257
-1932,Bovernier,CH,Valais/Wallis,Martigny,W. Europe Standard Time,true,1,1,address_fallback,256
+1932,Bovernier,CH,Valais/Wallis,Martigny,W. Europe Standard Time,true,1,1,address_fallback,255
 1932,Les Valettes (Bovernier),CH,Valais/Wallis,Martigny,W. Europe Standard Time,false,2,1,address_fallback,217
 1933,Chamoille (Sembrancher),CH,Valais/Wallis,Entremont,W. Europe Standard Time,false,3,1,address_fallback,55
 1933,La Garde (Sembrancher),CH,Valais/Wallis,Entremont,W. Europe Standard Time,false,4,1,address_fallback,4
@@ -1063,7 +1063,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 1985,La Sage,CH,Valais/Wallis,Hérens,W. Europe Standard Time,false,2,1,address_fallback,274
 1985,Villa (Evolène),CH,Valais/Wallis,Hérens,W. Europe Standard Time,false,3,1,address_fallback,262
 1986,Arolla,CH,Valais/Wallis,Hérens,W. Europe Standard Time,true,1,1,address_fallback,106
-1987,Hérémence,CH,Valais/Wallis,Hérens,W. Europe Standard Time,true,1,1,address_fallback,1783
+1987,Hérémence,CH,Valais/Wallis,Hérens,W. Europe Standard Time,true,1,1,address_fallback,1786
 1988,Les Collons,CH,Valais/Wallis,Hérens,W. Europe Standard Time,true,1,1,address_fallback,375
 1988,Thyon,CH,Valais/Wallis,Hérens,W. Europe Standard Time,false,2,1,address_fallback,23
 1991,Arvillard (Salins),CH,Valais/Wallis,Sion,W. Europe Standard Time,false,3,1,address_fallback,102
@@ -1089,13 +1089,13 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 1997,Haute-Nendaz,CH,Valais/Wallis,Conthey,W. Europe Standard Time,true,1,1,address_fallback,2605
 1997,Siviez (Nendaz),CH,Valais/Wallis,Conthey,W. Europe Standard Time,false,3,1,address_fallback,36
 1997,Sornard (Nendaz),CH,Valais/Wallis,Conthey,W. Europe Standard Time,false,2,1,address_fallback,290
-2000,Neuchâtel,CH,Neuchâtel,Région Littoral,W. Europe Standard Time,true,1,1,address_fallback,2698
+2000,Neuchâtel,CH,Neuchâtel,Région Littoral,W. Europe Standard Time,true,1,1,address_fallback,2751
 2001,Neuchâtel,CH,Neuchâtel,Région Littoral,W. Europe Standard Time,true,1,2,address_fallback,4
 2002,Neuchâtel,CH,Neuchâtel,Région Littoral,W. Europe Standard Time,true,1,3,address_fallback,3
 2012,Auvernier,CH,Neuchâtel,Région Littoral,W. Europe Standard Time,true,1,1,address_fallback,412
-2013,Colombier,CH,Neuchâtel,Région Littoral,W. Europe Standard Time,false,2,1,address_fallback,72
-2013,Colombier (NE),CH,Neuchâtel,Région Littoral,W. Europe Standard Time,false,3,1,address_fallback,7
-2013,Colombier NE,CH,Neuchâtel,Région Littoral,W. Europe Standard Time,true,1,1,address_fallback,235
+2013,Colombier,CH,Neuchâtel,Région Littoral,W. Europe Standard Time,false,2,1,address_fallback,71
+2013,Colombier (NE),CH,Neuchâtel,Région Littoral,W. Europe Standard Time,false,3,1,address_fallback,8
+2013,Colombier NE,CH,Neuchâtel,Région Littoral,W. Europe Standard Time,true,1,1,address_fallback,236
 2014,Bôle,CH,Neuchâtel,Région Littoral,W. Europe Standard Time,true,1,1,address_fallback,118
 2015,Areuse,CH,Neuchâtel,Région Littoral,W. Europe Standard Time,true,1,1,address_fallback,137
 2016,Cortaillod,CH,Neuchâtel,Région Littoral,W. Europe Standard Time,true,1,1,address_fallback,171
@@ -1128,7 +1128,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 2054,Chézard-St-Martin,CH,Neuchâtel,Région Val-de-Ruz,W. Europe Standard Time,true,1,1,address_fallback,325
 2054,Chézard-St.-Martin,CH,Neuchâtel,Région Val-de-Ruz,W. Europe Standard Time,false,4,1,address_fallback,8
 2054,Les Vieux-Prés,CH,Neuchâtel,Région Val-de-Ruz,W. Europe Standard Time,false,2,1,address_fallback,79
-2056,Dombresson,CH,Neuchâtel,Région Val-de-Ruz,W. Europe Standard Time,true,1,1,address_fallback,566
+2056,Dombresson,CH,Neuchâtel,Région Val-de-Ruz,W. Europe Standard Time,true,1,1,address_fallback,565
 2057,Villiers,CH,Neuchâtel,Région Val-de-Ruz,W. Europe Standard Time,true,1,1,address_fallback,198
 2058,Le Pâquier NE,CH,Neuchâtel,Région Val-de-Ruz,W. Europe Standard Time,true,1,1,address_fallback,100
 2063,Engollon,CH,Neuchâtel,Région Val-de-Ruz,W. Europe Standard Time,false,4,1,address_fallback,39
@@ -1169,14 +1169,14 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 2206,Les Geneveys-sur-Coffrane,CH,Neuchâtel,Région Val-de-Ruz,W. Europe Standard Time,true,1,1,address_fallback,385
 2207,Coffrane,CH,Neuchâtel,Région Val-de-Ruz,W. Europe Standard Time,true,1,1,address_fallback,231
 2208,Les Hauts-Geneveys,CH,Neuchâtel,Région Val-de-Ruz,W. Europe Standard Time,true,1,1,address_fallback,46
-2300,La Chaux-de-Fonds,CH,Neuchâtel,Région Montagnes,W. Europe Standard Time,true,1,1,address_fallback,4592
+2300,La Chaux-de-Fonds,CH,Neuchâtel,Région Montagnes,W. Europe Standard Time,true,1,1,address_fallback,4593
 2300,La Cibourg,CH,Neuchâtel,Région Montagnes,W. Europe Standard Time,false,2,1,address_fallback,34
 2300,La-Chaux-de-Fonds,CH,Neuchâtel,Région Montagnes,W. Europe Standard Time,false,3,1,address_fallback,7
 2300,Le Locle,CH,Neuchâtel,Région Montagnes,W. Europe Standard Time,false,4,2,address_fallback,7
 2301,La Chaux-de-Fonds,CH,Neuchâtel,Région Montagnes,W. Europe Standard Time,true,1,4,address_fallback,3
 2314,La Sagne,CH,Neuchâtel,Région Montagnes,W. Europe Standard Time,false,2,1,address_fallback,3
 2314,La Sagne NE,CH,Neuchâtel,Région Montagnes,W. Europe Standard Time,true,1,1,address_fallback,301
-2316,Les Ponts-de-Martel,CH,Neuchâtel,Région Montagnes,W. Europe Standard Time,true,1,1,address_fallback,116
+2316,Les Ponts-de-Martel,CH,Neuchâtel,Région Montagnes,W. Europe Standard Time,true,1,1,address_fallback,181
 2316,Petit-Martel,CH,Neuchâtel,Région Montagnes,W. Europe Standard Time,false,2,1,address_fallback,44
 2318,Brot-Plamboz,CH,Neuchâtel,Région Montagnes,W. Europe Standard Time,true,1,1,address_fallback,148
 2322,La Chaux-de-Fonds,CH,Neuchâtel,Région Montagnes,W. Europe Standard Time,false,2,2,address_fallback,8
@@ -1201,7 +1201,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 2362,Montfavergier,CH,Jura,District des Franches-Montagnes,W. Europe Standard Time,false,2,1,address_fallback,11
 2364,St-Brais,CH,Jura,District des Franches-Montagnes,W. Europe Standard Time,true,1,1,address_fallback,196
 2400,La Chaux-de-Fonds,CH,Neuchâtel,Région Montagnes,W. Europe Standard Time,false,3,3,address_fallback,5
-2400,Le Locle,CH,Neuchâtel,Région Montagnes,W. Europe Standard Time,true,1,1,address_fallback,1730
+2400,Le Locle,CH,Neuchâtel,Région Montagnes,W. Europe Standard Time,true,1,1,address_fallback,1732
 2400,Le Prévoux,CH,Neuchâtel,Région Montagnes,W. Europe Standard Time,false,2,1,address_fallback,48
 2405,La Chaux-du-Milieu,CH,Neuchâtel,Région Montagnes,W. Europe Standard Time,true,1,1,address_fallback,151
 2405,Le Chaux-du-Milieu,CH,Neuchâtel,Région Montagnes,W. Europe Standard Time,false,2,1,address_fallback,7
@@ -1225,7 +1225,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 2504,Biel/Bienne,CH,Bern/Berne,Verwaltungskreis Biel/Bienne,W. Europe Standard Time,true,1,3,address_fallback,2307
 2505,Biel/Bienne,CH,Bern/Berne,Verwaltungskreis Biel/Bienne,W. Europe Standard Time,true,1,4,address_fallback,271
 2512,Tüscherz-Alfermée,CH,Bern/Berne,Verwaltungskreis Biel/Bienne,W. Europe Standard Time,true,1,1,address_fallback,191
-2513,Twann,CH,Bern/Berne,Verwaltungskreis Biel/Bienne,W. Europe Standard Time,true,1,1,address_fallback,556
+2513,Twann,CH,Bern/Berne,Verwaltungskreis Biel/Bienne,W. Europe Standard Time,true,1,1,address_fallback,557
 2514,Ligerz,CH,Bern/Berne,Verwaltungskreis Biel/Bienne,W. Europe Standard Time,true,1,1,address_fallback,357
 2515,Prêles,CH,Bern/Berne,Arrondissement administratif du Jura bernois,W. Europe Standard Time,true,1,1,address_fallback,517
 2516,Lamboing,CH,Bern/Berne,Verwaltungskreis Biel/Bienne,W. Europe Standard Time,true,1,1,address_fallback,524
@@ -1245,12 +1245,12 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 2536,Plagne,CH,Bern/Berne,Arrondissement administratif du Jura bernois,W. Europe Standard Time,true,1,1,address_fallback,458
 2537,Vauffelin,CH,Bern/Berne,Arrondissement administratif du Jura bernois,W. Europe Standard Time,true,1,1,address_fallback,113
 2538,Romont BE,CH,Bern/Berne,Arrondissement administratif du Jura bernois,W. Europe Standard Time,true,1,1,address_fallback,161
-2540,Grenchen,CH,Solothurn,Bezirk Lebern,W. Europe Standard Time,true,1,1,address_fallback,4529
+2540,Grenchen,CH,Solothurn,Bezirk Lebern,W. Europe Standard Time,true,1,1,address_fallback,4631
 2542,Pieterlen,CH,Bern/Berne,Verwaltungskreis Biel/Bienne,W. Europe Standard Time,true,1,1,address_fallback,1332
 2543,Lengnau,CH,Bern/Berne,Verwaltungskreis Biel/Bienne,W. Europe Standard Time,false,2,1,address_fallback,12
 2543,Lengnau BE,CH,Bern/Berne,Verwaltungskreis Biel/Bienne,W. Europe Standard Time,true,1,1,address_fallback,1782
-2544,Bettlach,CH,Solothurn,Bezirk Lebern,W. Europe Standard Time,true,1,1,address_fallback,34
-2545,Selzach,CH,Solothurn,Bezirk Lebern,W. Europe Standard Time,true,1,1,address_fallback,346
+2544,Bettlach,CH,Solothurn,Bezirk Lebern,W. Europe Standard Time,true,1,1,address_fallback,1496
+2545,Selzach,CH,Solothurn,Bezirk Lebern,W. Europe Standard Time,true,1,1,address_fallback,1691
 2546,Grenchen,CH,Solothurn,Bezirk Lebern,W. Europe Standard Time,true,1,2,address_fallback,4
 2552,Orpund,CH,Bern/Berne,Verwaltungskreis Biel/Bienne,W. Europe Standard Time,true,1,1,address_fallback,940
 2553,Safnern,CH,Bern/Berne,Verwaltungskreis Biel/Bienne,W. Europe Standard Time,true,1,1,address_fallback,929
@@ -1298,7 +1298,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 2616,Renan,CH,Bern/Berne,Arrondissement administratif du Jura bernois,W. Europe Standard Time,false,3,1,address_fallback,8
 2616,Renan BE,CH,Bern/Berne,Arrondissement administratif du Jura bernois,W. Europe Standard Time,true,1,1,address_fallback,356
 2688,Enges,CH,Neuchâtel,Région Littoral,W. Europe Standard Time,true,1,2,address_fallback,4
-2710,Tavannes,CH,Bern/Berne,Arrondissement administratif du Jura bernois,W. Europe Standard Time,true,1,1,address_fallback,1435
+2710,Tavannes,CH,Bern/Berne,Arrondissement administratif du Jura bernois,W. Europe Standard Time,true,1,1,address_fallback,1434
 2712,Le Fuet,CH,Bern/Berne,Arrondissement administratif du Jura bernois,W. Europe Standard Time,true,1,1,address_fallback,220
 2713,Bellelay,CH,Bern/Berne,Arrondissement administratif du Jura bernois,W. Europe Standard Time,true,1,1,address_fallback,129
 2714,Le Prédame,CH,Jura,District des Franches-Montagnes,W. Europe Standard Time,false,2,1,address_fallback,28
@@ -1315,7 +1315,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 2722,Les Reussilles,CH,Bern/Berne,Arrondissement administratif du Jura bernois,W. Europe Standard Time,true,1,1,address_fallback,337
 2723,Mont-Tramelan,CH,Bern/Berne,Arrondissement administratif du Jura bernois,W. Europe Standard Time,true,1,1,address_fallback,108
 2732,Loveresse,CH,Bern/Berne,Arrondissement administratif du Jura bernois,W. Europe Standard Time,false,2,1,address_fallback,239
-2732,Reconvilier,CH,Bern/Berne,Arrondissement administratif du Jura bernois,W. Europe Standard Time,true,1,1,address_fallback,1191
+2732,Reconvilier,CH,Bern/Berne,Arrondissement administratif du Jura bernois,W. Europe Standard Time,true,1,1,address_fallback,1192
 2732,Saicourt,CH,Bern/Berne,Arrondissement administratif du Jura bernois,W. Europe Standard Time,false,4,1,address_fallback,97
 2732,Saules BE,CH,Bern/Berne,Arrondissement administratif du Jura bernois,W. Europe Standard Time,false,3,1,address_fallback,145
 2733,Pontenet,CH,Bern/Berne,Arrondissement administratif du Jura bernois,W. Europe Standard Time,true,1,1,address_fallback,186
@@ -1336,7 +1336,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 2748,Sornetan,CH,Bern/Berne,Arrondissement administratif du Jura bernois,W. Europe Standard Time,false,3,2,address_fallback,4
 2748,Souboz,CH,Bern/Berne,Arrondissement administratif du Jura bernois,W. Europe Standard Time,true,1,1,address_fallback,87
 2762,Roches BE,CH,Bern/Berne,Arrondissement administratif du Jura bernois,W. Europe Standard Time,true,1,1,address_fallback,127
-2800,Delémont,CH,Jura,District de Delémont,W. Europe Standard Time,true,1,1,address_fallback,1989
+2800,Delémont,CH,Jura,District de Delémont,W. Europe Standard Time,true,1,1,address_fallback,2568
 2802,Develier,CH,Jura,District de Delémont,W. Europe Standard Time,true,1,1,address_fallback,729
 2803,Bourrignon,CH,Jura,District de Delémont,W. Europe Standard Time,true,1,1,address_fallback,29
 2805,Soyhières,CH,Jura,District de Delémont,W. Europe Standard Time,true,1,1,address_fallback,187
@@ -1392,7 +1392,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 2912,Roche-d'Or,CH,Jura,District de Porrentruy,W. Europe Standard Time,true,1,1,address_fallback,13
 2912,Réclère,CH,Jura,District de Porrentruy,W. Europe Standard Time,false,2,1,address_fallback,10
 2914,Damvant,CH,Jura,District de Porrentruy,W. Europe Standard Time,true,1,1,address_fallback,75
-2915,Bure,CH,Jura,District de Porrentruy,W. Europe Standard Time,true,1,1,address_fallback,484
+2915,Bure,CH,Jura,District de Porrentruy,W. Europe Standard Time,true,1,1,address_fallback,486
 2916,Fahy,CH,Jura,District de Porrentruy,W. Europe Standard Time,true,1,1,address_fallback,251
 2922,Courchavon,CH,Jura,District de Porrentruy,W. Europe Standard Time,true,1,1,address_fallback,35
 2923,Courtemaîche,CH,Jura,District de Porrentruy,W. Europe Standard Time,true,1,1,address_fallback,399
@@ -1424,7 +1424,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 3008,Bern,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,7,postal_boundary,1599
 3010,Bern,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,15,postal_boundary,66
 3011,Bern,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,6,postal_boundary,1800
-3012,Bern,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,3,postal_boundary,2303
+3012,Bern,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,3,postal_boundary,2304
 3013,Bern,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,8,postal_boundary,1443
 3014,Bern,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,5,postal_boundary,1970
 3015,Bern,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,14,postal_boundary,90
@@ -1451,7 +1451,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 3053,Deisswil bei Münchenbuchsee,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,false,5,1,address_fallback,53
 3053,Diemerswil,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,false,3,1,address_fallback,114
 3053,Lätti,CH,Bern/Berne,Verwaltungskreis Seeland,W. Europe Standard Time,false,2,1,address_fallback,249
-3053,Münchenbuchsee,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,1,address_fallback,2354
+3053,Münchenbuchsee,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,1,address_fallback,2355
 3053,Wiggiswil,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,false,4,1,address_fallback,61
 3054,Schüpfen,CH,Bern/Berne,Verwaltungskreis Seeland,W. Europe Standard Time,true,1,1,address_fallback,1464
 3063,Ittigen,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,1,postal_boundary,1903
@@ -1460,8 +1460,8 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 3067,Boll,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,1,address_fallback,1415
 3068,Utzigen,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,1,address_fallback,942
 3071,Ostermundigen,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,2,address_fallback,3
-3072,Ostermundigen,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,1,postal_boundary,2808
-3073,Gümligen,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,1,address_fallback,1987
+3072,Ostermundigen,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,1,postal_boundary,2806
+3073,Gümligen,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,1,address_fallback,1988
 3073,Muri bei Bern,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,false,2,2,address_fallback,5
 3074,Muri b. Bern,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,false,2,1,address_fallback,23
 3074,Muri bei Bern,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,1,address_fallback,2039
@@ -1487,15 +1487,15 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 3095,Spiegel bei Bern,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,false,2,1,address_fallback,15
 3096,Oberbalm,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,1,address_fallback,659
 3097,Bern,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,false,2,19,address_fallback,3
-3097,Liebefeld,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,1,address_fallback,1801
-3098,Köniz,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,1,address_fallback,1493
+3097,Liebefeld,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,1,address_fallback,1802
+3098,Köniz,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,1,address_fallback,1494
 3098,Schliern b. Köniz,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,false,2,1,address_fallback,711
 3098,Schliern bei Köniz,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,false,3,1,address_fallback,5
 3099,Rüti bei Riggisberg,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,1,address_fallback,351
 3110,Münsingen,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,1,postal_boundary,3437
 3111,Tägertschi,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,1,address_fallback,247
 3112,Allmendingen bei Bern,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,1,address_fallback,316
-3113,Rubigen,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,1,address_fallback,1160
+3113,Rubigen,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,1,address_fallback,1161
 3114,Wichtrach,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,1,address_fallback,1558
 3115,Gerzensee,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,1,address_fallback,656
 3116,Kirchdorf BE,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,1,address_fallback,523
@@ -1526,7 +1526,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 3158,Guggisberg,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,1,address_fallback,712
 3159,Riedstätt,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,1,address_fallback,197
 3172,Niederwangen,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,false,3,1,address_fallback,4
-3172,Niederwangen b. Bern,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,1,address_fallback,756
+3172,Niederwangen b. Bern,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,1,address_fallback,752
 3172,Niederwangen bei Bern,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,false,2,1,address_fallback,29
 3173,Oberwangen b. Bern,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,1,address_fallback,687
 3174,Thörishaus,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,1,address_fallback,849
@@ -1578,8 +1578,8 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 3251,Wengi bei Büren,CH,Bern/Berne,Verwaltungskreis Seeland,W. Europe Standard Time,true,1,1,address_fallback,391
 3252,Worben,CH,Bern/Berne,Verwaltungskreis Seeland,W. Europe Standard Time,true,1,1,address_fallback,836
 3253,Schnottwil,CH,Solothurn,Bezirk Bucheggberg,W. Europe Standard Time,true,1,1,address_fallback,43
-3254,Balm bei Messen,CH,Solothurn,Bezirk Bucheggberg,W. Europe Standard Time,true,1,1,address_fallback,56
-3254,Messen,CH,Bern/Berne,Verwaltungskreis Seeland,W. Europe Standard Time,false,2,1,address_fallback,44
+3254,Balm bei Messen,CH,Solothurn,Bezirk Bucheggberg,W. Europe Standard Time,false,2,1,address_fallback,56
+3254,Messen,CH,Solothurn,Bezirk Bucheggberg,W. Europe Standard Time,true,1,1,address_fallback,482
 3255,Rapperswil BE,CH,Bern/Berne,Verwaltungskreis Seeland,W. Europe Standard Time,true,1,1,address_fallback,672
 3256,Bangerten b. Dieterswil,CH,Bern/Berne,Verwaltungskreis Seeland,W. Europe Standard Time,false,3,1,address_fallback,100
 3256,Bangerten bei Dieterswil,CH,Bern/Berne,Verwaltungskreis Seeland,W. Europe Standard Time,false,4,1,address_fallback,15
@@ -1618,7 +1618,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 3292,Busswil,CH,Bern/Berne,Verwaltungskreis Seeland,W. Europe Standard Time,false,2,1,address_fallback,14
 3292,Busswil BE,CH,Bern/Berne,Verwaltungskreis Seeland,W. Europe Standard Time,true,1,1,address_fallback,654
 3293,Dotzigen,CH,Bern/Berne,Verwaltungskreis Seeland,W. Europe Standard Time,true,1,1,address_fallback,551
-3294,Büren an der Aare,CH,Bern/Berne,Verwaltungskreis Seeland,W. Europe Standard Time,true,1,1,address_fallback,1407
+3294,Büren an der Aare,CH,Bern/Berne,Verwaltungskreis Seeland,W. Europe Standard Time,true,1,1,address_fallback,1406
 3294,Meienried,CH,Bern/Berne,Verwaltungskreis Seeland,W. Europe Standard Time,false,2,1,address_fallback,48
 3295,Rüti b. Büren,CH,Bern/Berne,Verwaltungskreis Seeland,W. Europe Standard Time,false,2,1,address_fallback,3
 3295,Rüti bei Büren,CH,Bern/Berne,Verwaltungskreis Seeland,W. Europe Standard Time,true,1,1,address_fallback,445
@@ -1634,7 +1634,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 3305,Iffwil,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,1,address_fallback,211
 3305,Scheunen,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,false,2,1,address_fallback,50
 3306,Etzelkofen,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,1,address_fallback,194
-3307,Brunnenthal,CH,Solothurn,Bezirk Bucheggberg,W. Europe Standard Time,true,1,1,address_fallback,7
+3307,Brunnenthal,CH,Solothurn,Bezirk Bucheggberg,W. Europe Standard Time,true,1,1,address_fallback,111
 3308,Grafenried,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,1,address_fallback,488
 3309,Kernenried,CH,Bern/Berne,Verwaltungskreis Emmental,W. Europe Standard Time,true,1,1,address_fallback,247
 3309,Zauggenried,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,false,2,1,address_fallback,195
@@ -1657,7 +1657,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 3360,Herzogenbuchsee,CH,Bern/Berne,Verwaltungskreis Oberaargau,W. Europe Standard Time,true,1,1,address_fallback,2279
 3362,Niederönz,CH,Bern/Berne,Verwaltungskreis Oberaargau,W. Europe Standard Time,true,1,1,address_fallback,602
 3363,Oberönz,CH,Bern/Berne,Verwaltungskreis Oberaargau,W. Europe Standard Time,true,1,1,address_fallback,361
-3365,Grasswil,CH,Bern/Berne,Verwaltungskreis Oberaargau,W. Europe Standard Time,true,1,1,address_fallback,433
+3365,Grasswil,CH,Bern/Berne,Verwaltungskreis Oberaargau,W. Europe Standard Time,true,1,1,address_fallback,434
 3365,Seeberg,CH,Bern/Berne,Verwaltungskreis Oberaargau,W. Europe Standard Time,false,2,1,address_fallback,261
 3366,Bettenhausen,CH,Bern/Berne,Verwaltungskreis Oberaargau,W. Europe Standard Time,true,1,1,address_fallback,256
 3366,Bollodingen,CH,Bern/Berne,Verwaltungskreis Oberaargau,W. Europe Standard Time,false,2,1,address_fallback,127
@@ -1674,11 +1674,11 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 3377,Walliswil bei Wangen,CH,Bern/Berne,Verwaltungskreis Oberaargau,W. Europe Standard Time,true,1,1,address_fallback,335
 3380,Walliswil bei Niederbipp,CH,Bern/Berne,Verwaltungskreis Oberaargau,W. Europe Standard Time,false,2,1,address_fallback,151
 3380,Wangen an der Aare,CH,Bern/Berne,Verwaltungskreis Oberaargau,W. Europe Standard Time,true,1,1,address_fallback,1200
-3400,Burgdorf,CH,Bern/Berne,Verwaltungskreis Emmental,W. Europe Standard Time,true,1,1,address_fallback,4738
+3400,Burgdorf,CH,Bern/Berne,Verwaltungskreis Emmental,W. Europe Standard Time,true,1,1,address_fallback,4739
 3401,Burgdorf,CH,Bern/Berne,Verwaltungskreis Emmental,W. Europe Standard Time,true,1,2,address_fallback,4
 3412,Heimiswil,CH,Bern/Berne,Verwaltungskreis Emmental,W. Europe Standard Time,true,1,1,address_fallback,572
 3413,Kaltacker,CH,Bern/Berne,Verwaltungskreis Emmental,W. Europe Standard Time,true,1,1,address_fallback,430
-3414,Oberburg,CH,Bern/Berne,Verwaltungskreis Emmental,W. Europe Standard Time,true,1,1,address_fallback,1498
+3414,Oberburg,CH,Bern/Berne,Verwaltungskreis Emmental,W. Europe Standard Time,true,1,1,address_fallback,1499
 3415,Hasle bei Burgdorf,CH,Bern/Berne,Verwaltungskreis Emmental,W. Europe Standard Time,false,2,1,address_fallback,714
 3415,Rüegsauschachen,CH,Bern/Berne,Verwaltungskreis Emmental,W. Europe Standard Time,true,1,1,address_fallback,869
 3415,Schafhausen im Emmental,CH,Bern/Berne,Verwaltungskreis Emmental,W. Europe Standard Time,false,3,1,address_fallback,202
@@ -1707,7 +1707,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 3429,Höchstetten,CH,Bern/Berne,Verwaltungskreis Emmental,W. Europe Standard Time,true,1,1,address_fallback,186
 3432,Lützelflüh,CH,Bern/Berne,Verwaltungskreis Emmental,W. Europe Standard Time,false,2,1,address_fallback,3
 3432,Lützelflüh-Goldbach,CH,Bern/Berne,Verwaltungskreis Emmental,W. Europe Standard Time,true,1,1,address_fallback,1473
-3433,Schwanden im Emmental,CH,Bern/Berne,Verwaltungskreis Emmental,W. Europe Standard Time,true,1,1,address_fallback,326
+3433,Schwanden im Emmental,CH,Bern/Berne,Verwaltungskreis Emmental,W. Europe Standard Time,true,1,1,address_fallback,325
 3434,Landiswil,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,1,address_fallback,283
 3434,Obergoldbach,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,false,2,1,address_fallback,213
 3435,Ramsei,CH,Bern/Berne,Verwaltungskreis Emmental,W. Europe Standard Time,true,1,1,address_fallback,141
@@ -1717,7 +1717,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 3439,Ranflüh,CH,Bern/Berne,Verwaltungskreis Emmental,W. Europe Standard Time,true,1,1,address_fallback,343
 3452,Grünenmatt,CH,Bern/Berne,Verwaltungskreis Emmental,W. Europe Standard Time,true,1,1,address_fallback,546
 3453,Heimisbach,CH,Bern/Berne,Verwaltungskreis Emmental,W. Europe Standard Time,true,1,1,address_fallback,718
-3454,Sumiswald,CH,Bern/Berne,Verwaltungskreis Emmental,W. Europe Standard Time,true,1,1,address_fallback,1330
+3454,Sumiswald,CH,Bern/Berne,Verwaltungskreis Emmental,W. Europe Standard Time,true,1,1,address_fallback,1329
 3455,Grünen,CH,Bern/Berne,Verwaltungskreis Emmental,W. Europe Standard Time,true,1,1,address_fallback,308
 3456,Trachselwald,CH,Bern/Berne,Verwaltungskreis Emmental,W. Europe Standard Time,true,1,1,address_fallback,99
 3457,Wasen im Emmental,CH,Bern/Berne,Verwaltungskreis Emmental,W. Europe Standard Time,true,1,1,address_fallback,1353
@@ -1738,7 +1738,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 3504,Niederhünigen,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,1,address_fallback,350
 3504,Oberhünigen,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,false,2,1,address_fallback,193
 3506,Grosshöchstetten,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,1,address_fallback,1232
-3507,Biglen,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,1,address_fallback,795
+3507,Biglen,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,1,address_fallback,791
 3508,Arni BE,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,1,address_fallback,541
 3510,Freimettigen,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,false,3,1,address_fallback,177
 3510,Häutligen,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,false,2,1,address_fallback,220
@@ -1758,7 +1758,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 3543,Emmenmatt,CH,Bern/Berne,Verwaltungskreis Emmental,W. Europe Standard Time,true,1,1,address_fallback,361
 3550,Langnau,CH,Bern/Berne,Verwaltungskreis Emmental,W. Europe Standard Time,false,2,1,address_fallback,13
 3550,Langnau i. E.,CH,Bern/Berne,Verwaltungskreis Emmental,W. Europe Standard Time,false,3,1,address_fallback,5
-3550,Langnau im Emmental,CH,Bern/Berne,Verwaltungskreis Emmental,W. Europe Standard Time,true,1,1,address_fallback,2453
+3550,Langnau im Emmental,CH,Bern/Berne,Verwaltungskreis Emmental,W. Europe Standard Time,true,1,1,address_fallback,2452
 3551,Oberfrittenbach,CH,Bern/Berne,Verwaltungskreis Emmental,W. Europe Standard Time,true,1,1,address_fallback,244
 3552,Bärau,CH,Bern/Berne,Verwaltungskreis Emmental,W. Europe Standard Time,true,1,1,address_fallback,645
 3553,Gohl,CH,Bern/Berne,Verwaltungskreis Emmental,W. Europe Standard Time,true,1,1,address_fallback,486
@@ -1795,7 +1795,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 3625,Heiligenschwendi,CH,Bern/Berne,Verwaltungskreis Thun,W. Europe Standard Time,true,1,1,address_fallback,472
 3626,Hünibach,CH,Bern/Berne,Verwaltungskreis Thun,W. Europe Standard Time,true,1,1,address_fallback,1040
 3627,Heimberg,CH,Bern/Berne,Verwaltungskreis Thun,W. Europe Standard Time,true,1,1,address_fallback,388
-3628,Uttigen,CH,Bern/Berne,Verwaltungskreis Thun,W. Europe Standard Time,true,1,1,address_fallback,828
+3628,Uttigen,CH,Bern/Berne,Verwaltungskreis Thun,W. Europe Standard Time,true,1,1,address_fallback,829
 3629,Kiesen,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,1,postal_boundary,404
 3631,Höfen b. Thun,CH,Bern/Berne,Verwaltungskreis Thun,W. Europe Standard Time,false,2,1,address_fallback,9
 3631,Höfen bei Thun,CH,Bern/Berne,Verwaltungskreis Thun,W. Europe Standard Time,true,1,1,address_fallback,258
@@ -1837,7 +1837,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 3672,Oberdiessbach,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,1,address_fallback,1219
 3673,Linden,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,1,address_fallback,946
 3674,Bleiken bei Oberdiessbach,CH,Bern/Berne,Verwaltungskreis Bern-Mittelland,W. Europe Standard Time,true,1,1,address_fallback,254
-3700,Spiez,CH,Bern/Berne,Verwaltungskreis Frutigen-Niedersimmental,W. Europe Standard Time,true,1,1,address_fallback,3225
+3700,Spiez,CH,Bern/Berne,Verwaltungskreis Frutigen-Niedersimmental,W. Europe Standard Time,true,1,1,address_fallback,3224
 3702,Hondrich,CH,Bern/Berne,Verwaltungskreis Frutigen-Niedersimmental,W. Europe Standard Time,true,1,1,address_fallback,359
 3703,Aeschi,CH,Bern/Berne,Verwaltungskreis Frutigen-Niedersimmental,W. Europe Standard Time,false,3,1,address_fallback,4
 3703,Aeschi bei Spiez,CH,Bern/Berne,Verwaltungskreis Frutigen-Niedersimmental,W. Europe Standard Time,true,1,1,address_fallback,773
@@ -1851,16 +1851,16 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 3713,Faltschen,CH,Bern/Berne,Verwaltungskreis Frutigen-Niedersimmental,W. Europe Standard Time,false,2,1,address_fallback,23
 3713,Reichenbach,CH,Bern/Berne,Verwaltungskreis Frutigen-Niedersimmental,W. Europe Standard Time,false,3,1,address_fallback,4
 3713,Reichenbach im Kandertal,CH,Bern/Berne,Verwaltungskreis Frutigen-Niedersimmental,W. Europe Standard Time,true,1,1,address_fallback,1535
-3714,Frutigen,CH,Bern/Berne,Verwaltungskreis Frutigen-Niedersimmental,W. Europe Standard Time,true,1,1,postal_boundary,3227
+3714,Frutigen,CH,Bern/Berne,Verwaltungskreis Frutigen-Niedersimmental,W. Europe Standard Time,true,1,1,postal_boundary,3229
 3715,Adelboden,CH,Bern/Berne,Verwaltungskreis Frutigen-Niedersimmental,W. Europe Standard Time,true,1,1,address_fallback,2890
 3716,Kandergrund,CH,Bern/Berne,Verwaltungskreis Frutigen-Niedersimmental,W. Europe Standard Time,true,1,1,postal_boundary,568
 3717,Blausee-Mitholz,CH,Bern/Berne,Verwaltungskreis Frutigen-Niedersimmental,W. Europe Standard Time,true,1,1,address_fallback,258
-3718,Kandersteg,CH,Bern/Berne,Verwaltungskreis Frutigen-Niedersimmental,W. Europe Standard Time,true,1,1,address_fallback,1269
+3718,Kandersteg,CH,Bern/Berne,Verwaltungskreis Frutigen-Niedersimmental,W. Europe Standard Time,true,1,1,address_fallback,1270
 3722,Scharnachtal,CH,Bern/Berne,Verwaltungskreis Frutigen-Niedersimmental,W. Europe Standard Time,true,1,1,address_fallback,367
 3723,Kiental,CH,Bern/Berne,Verwaltungskreis Frutigen-Niedersimmental,W. Europe Standard Time,true,1,1,address_fallback,396
 3724,Ried,CH,Bern/Berne,Verwaltungskreis Frutigen-Niedersimmental,W. Europe Standard Time,true,1,1,postal_boundary,0
 3725,Achseten,CH,Bern/Berne,Verwaltungskreis Frutigen-Niedersimmental,W. Europe Standard Time,true,1,1,postal_boundary,807
-3752,Wimmis,CH,Bern/Berne,Verwaltungskreis Frutigen-Niedersimmental,W. Europe Standard Time,true,1,1,address_fallback,1627
+3752,Wimmis,CH,Bern/Berne,Verwaltungskreis Frutigen-Niedersimmental,W. Europe Standard Time,true,1,1,address_fallback,1628
 3753,Oey,CH,Bern/Berne,Verwaltungskreis Frutigen-Niedersimmental,W. Europe Standard Time,true,1,1,address_fallback,581
 3754,Diemtigen,CH,Bern/Berne,Verwaltungskreis Frutigen-Niedersimmental,W. Europe Standard Time,true,1,1,address_fallback,293
 3754,Horboden,CH,Bern/Berne,Verwaltungskreis Frutigen-Niedersimmental,W. Europe Standard Time,false,2,2,address_fallback,12
@@ -1913,7 +1913,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 3815,Zweilütschinen,CH,Bern/Berne,Verwaltungskreis Interlaken-Oberhasli,W. Europe Standard Time,false,2,1,address_fallback,102
 3816,Burglauenen,CH,Bern/Berne,Verwaltungskreis Interlaken-Oberhasli,W. Europe Standard Time,false,2,1,address_fallback,258
 3816,Lütschental,CH,Bern/Berne,Verwaltungskreis Interlaken-Oberhasli,W. Europe Standard Time,true,1,1,address_fallback,282
-3818,Grindelwald,CH,Bern/Berne,Verwaltungskreis Interlaken-Oberhasli,W. Europe Standard Time,true,1,1,address_fallback,3891
+3818,Grindelwald,CH,Bern/Berne,Verwaltungskreis Interlaken-Oberhasli,W. Europe Standard Time,true,1,1,address_fallback,3893
 3822,Isenfluh,CH,Bern/Berne,Verwaltungskreis Interlaken-Oberhasli,W. Europe Standard Time,false,2,1,address_fallback,233
 3822,Lauterbrunnen,CH,Bern/Berne,Verwaltungskreis Interlaken-Oberhasli,W. Europe Standard Time,true,1,1,address_fallback,765
 3823,Eigergletscher,CH,Bern/Berne,Verwaltungskreis Interlaken-Oberhasli,W. Europe Standard Time,false,3,1,address_fallback,8
@@ -1924,14 +1924,14 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 3824,Lauterbrunnen,CH,Bern/Berne,Verwaltungskreis Interlaken-Oberhasli,W. Europe Standard Time,false,2,2,address_fallback,20
 3824,Stechelberg,CH,Bern/Berne,Verwaltungskreis Interlaken-Oberhasli,W. Europe Standard Time,true,1,1,address_fallback,386
 3825,Mürren,CH,Bern/Berne,Verwaltungskreis Interlaken-Oberhasli,W. Europe Standard Time,true,1,1,address_fallback,608
-3826,Gimmelwald,CH,Bern/Berne,Verwaltungskreis Interlaken-Oberhasli,W. Europe Standard Time,true,1,1,address_fallback,258
+3826,Gimmelwald,CH,Bern/Berne,Verwaltungskreis Interlaken-Oberhasli,W. Europe Standard Time,true,1,1,address_fallback,259
 3826,Mürren,CH,Bern/Berne,Verwaltungskreis Interlaken-Oberhasli,W. Europe Standard Time,false,2,2,address_fallback,10
 3852,Ringgenberg,CH,Bern/Berne,Verwaltungskreis Interlaken-Oberhasli,W. Europe Standard Time,false,2,1,address_fallback,8
 3852,Ringgenberg BE,CH,Bern/Berne,Verwaltungskreis Interlaken-Oberhasli,W. Europe Standard Time,true,1,1,address_fallback,1209
 3853,Niederried bei Interlaken,CH,Bern/Berne,Verwaltungskreis Interlaken-Oberhasli,W. Europe Standard Time,true,1,1,address_fallback,403
 3854,Oberried am Brienzersee,CH,Bern/Berne,Verwaltungskreis Interlaken-Oberhasli,W. Europe Standard Time,true,1,1,address_fallback,584
 3855,Axalp,CH,Bern/Berne,Verwaltungskreis Interlaken-Oberhasli,W. Europe Standard Time,false,3,1,address_fallback,287
-3855,Brienz,CH,Bern/Berne,Verwaltungskreis Interlaken-Oberhasli,W. Europe Standard Time,false,4,1,address_fallback,27
+3855,Brienz,CH,Bern/Berne,Verwaltungskreis Interlaken-Oberhasli,W. Europe Standard Time,false,4,1,address_fallback,28
 3855,Brienz BE,CH,Bern/Berne,Verwaltungskreis Interlaken-Oberhasli,W. Europe Standard Time,true,1,1,address_fallback,2705
 3855,Schwanden bei Brienz,CH,Bern/Berne,Verwaltungskreis Interlaken-Oberhasli,W. Europe Standard Time,false,2,1,address_fallback,528
 3856,Brienzwiler,CH,Bern/Berne,Verwaltungskreis Interlaken-Oberhasli,W. Europe Standard Time,true,1,1,address_fallback,688
@@ -2114,9 +2114,9 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 4005,Basel,CH,Basel-Stadt,,W. Europe Standard Time,true,1,14,address_fallback,5
 4010,Basel,CH,Basel-Stadt,,W. Europe Standard Time,true,1,15,address_fallback,5
 4031,Basel,CH,Basel-Stadt,,W. Europe Standard Time,true,1,13,address_fallback,6
-4051,Basel,CH,Basel-Stadt,,W. Europe Standard Time,true,1,4,address_fallback,2626
+4051,Basel,CH,Basel-Stadt,,W. Europe Standard Time,true,1,4,address_fallback,2627
 4052,Basel,CH,Basel-Stadt,,W. Europe Standard Time,true,1,3,address_fallback,2703
-4053,Basel,CH,Basel-Stadt,,W. Europe Standard Time,true,1,7,address_fallback,2318
+4053,Basel,CH,Basel-Stadt,,W. Europe Standard Time,true,1,7,address_fallback,2317
 4054,Basel,CH,Basel-Stadt,,W. Europe Standard Time,true,1,2,address_fallback,3592
 4055,Basel,CH,Basel-Stadt,,W. Europe Standard Time,true,1,8,address_fallback,2219
 4056,Basel,CH,Basel-Stadt,,W. Europe Standard Time,true,1,5,address_fallback,2558
@@ -2131,12 +2131,10 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 4105,Biel-Benken BL,CH,Basel-Landschaft,Bezirk Arlesheim,W. Europe Standard Time,true,1,1,address_fallback,1485
 4106,Therwil,CH,Basel-Landschaft,Bezirk Arlesheim,W. Europe Standard Time,true,1,1,address_fallback,3219
 4107,Ettingen,CH,Basel-Landschaft,Bezirk Arlesheim,W. Europe Standard Time,true,1,1,address_fallback,1656
-4108,Witterswil,CH,Solothurn,Bezirk Dorneck,W. Europe Standard Time,true,1,1,address_fallback,28
+4108,Witterswil,CH,Solothurn,Bezirk Dorneck,W. Europe Standard Time,true,1,1,address_fallback,681
 4112,Bättwil,CH,Solothurn,Bezirk Dorneck,W. Europe Standard Time,false,2,1,address_fallback,15
-4112,Flüh,CH,Solothurn,Bezirk Dorneck,W. Europe Standard Time,true,1,1,address_fallback,132
-4112,Hofstetten-Flüh,CH,Solothurn,Bezirk Dorneck,W. Europe Standard Time,false,3,2,address_fallback,3
-4114,Hofstetten,CH,Solothurn,Bezirk Dorneck,W. Europe Standard Time,false,3,1,address_fallback,3
-4114,Hofstetten SO,CH,Solothurn,Bezirk Dorneck,W. Europe Standard Time,true,1,1,address_fallback,98
+4112,Flüh,CH,Solothurn,Bezirk Dorneck,W. Europe Standard Time,true,1,1,address_fallback,526
+4114,Hofstetten SO,CH,Solothurn,Bezirk Dorneck,W. Europe Standard Time,true,1,1,address_fallback,1044
 4114,Hofstetten-Flüh,CH,Solothurn,Bezirk Dorneck,W. Europe Standard Time,false,2,1,address_fallback,19
 4115,Mariastein,CH,Solothurn,Bezirk Dorneck,W. Europe Standard Time,true,1,1,address_fallback,101
 4116,Metzerlen,CH,Solothurn,Bezirk Dorneck,W. Europe Standard Time,true,1,1,address_fallback,105
@@ -2150,7 +2148,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 4127,Birsfelden,CH,Basel-Landschaft,Bezirk Arlesheim,W. Europe Standard Time,true,1,1,address_fallback,2156
 4127,Muttenz,CH,Basel-Landschaft,Bezirk Arlesheim,W. Europe Standard Time,false,2,2,address_fallback,4
 4132,Muttenz,CH,Basel-Landschaft,Bezirk Arlesheim,W. Europe Standard Time,true,1,1,address_fallback,5780
-4133,Pratteln,CH,Basel-Landschaft,Bezirk Liestal,W. Europe Standard Time,true,1,1,address_fallback,4435
+4133,Pratteln,CH,Basel-Landschaft,Bezirk Liestal,W. Europe Standard Time,true,1,1,address_fallback,4436
 4142,Münchenstein,CH,Basel-Landschaft,Bezirk Arlesheim,W. Europe Standard Time,true,1,1,address_fallback,4071
 4143,Dornach,CH,Solothurn,Bezirk Dorneck,W. Europe Standard Time,true,1,1,address_fallback,2391
 4144,Arlesheim,CH,Basel-Landschaft,Bezirk Arlesheim,W. Europe Standard Time,true,1,1,address_fallback,2732
@@ -2174,11 +2172,11 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 4223,Blauen,CH,Basel-Landschaft,Bezirk Laufen,W. Europe Standard Time,true,1,1,address_fallback,470
 4224,Nenzlingen,CH,Basel-Landschaft,Bezirk Laufen,W. Europe Standard Time,true,1,1,address_fallback,259
 4225,Brislach,CH,Basel-Landschaft,Bezirk Laufen,W. Europe Standard Time,true,1,1,address_fallback,871
-4226,Breitenbach,CH,Solothurn,Bezirk Thierstein,W. Europe Standard Time,true,1,1,address_fallback,273
-4227,Büsserach,CH,Solothurn,Bezirk Thierstein,W. Europe Standard Time,true,1,1,address_fallback,3
+4226,Breitenbach,CH,Solothurn,Bezirk Thierstein,W. Europe Standard Time,true,1,1,address_fallback,1391
+4227,Büsserach,CH,Solothurn,Bezirk Thierstein,W. Europe Standard Time,true,1,1,address_fallback,995
 4228,Erschwil,CH,Solothurn,Bezirk Thierstein,W. Europe Standard Time,true,1,1,address_fallback,529
 4229,Beinwil SO,CH,Solothurn,Bezirk Thierstein,W. Europe Standard Time,true,1,1,address_fallback,159
-4232,Fehren,CH,Solothurn,Bezirk Thierstein,W. Europe Standard Time,true,1,1,address_fallback,302
+4232,Fehren,CH,Solothurn,Bezirk Thierstein,W. Europe Standard Time,true,1,1,address_fallback,304
 4233,Meltingen,CH,Solothurn,Bezirk Thierstein,W. Europe Standard Time,true,1,1,address_fallback,35
 4234,Zullwil,CH,Solothurn,Bezirk Thierstein,W. Europe Standard Time,true,1,1,address_fallback,30
 4242,Laufen,CH,Basel-Landschaft,Bezirk Laufen,W. Europe Standard Time,true,1,1,address_fallback,2082
@@ -2187,8 +2185,8 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 4245,Kleinlützel,CH,Solothurn,Bezirk Thierstein,W. Europe Standard Time,true,1,1,address_fallback,419
 4246,Wahlen b. Laufen,CH,Basel-Landschaft,Bezirk Laufen,W. Europe Standard Time,true,1,1,address_fallback,753
 4247,Grindel,CH,Solothurn,Bezirk Thierstein,W. Europe Standard Time,true,1,1,address_fallback,233
-4252,Bärschwil,CH,Solothurn,Bezirk Thierstein,W. Europe Standard Time,true,1,1,address_fallback,40
-4253,Liesberg,CH,Basel-Landschaft,Bezirk Laufen,W. Europe Standard Time,true,1,1,address_fallback,336
+4252,Bärschwil,CH,Solothurn,Bezirk Thierstein,W. Europe Standard Time,true,1,1,address_fallback,525
+4253,Liesberg,CH,Basel-Landschaft,Bezirk Laufen,W. Europe Standard Time,true,1,1,address_fallback,345
 4254,Liesberg Dorf,CH,Basel-Landschaft,Bezirk Laufen,W. Europe Standard Time,true,1,1,address_fallback,488
 4302,Augst,CH,Basel-Landschaft,Bezirk Liestal,W. Europe Standard Time,false,2,1,address_fallback,4
 4302,Augst BL,CH,Basel-Landschaft,Bezirk Liestal,W. Europe Standard Time,true,1,1,address_fallback,428
@@ -2271,18 +2269,18 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 4496,Kilchberg BL,CH,Basel-Landschaft,Bezirk Sissach,W. Europe Standard Time,true,1,1,address_fallback,102
 4497,Rünenberg,CH,Basel-Landschaft,Bezirk Sissach,W. Europe Standard Time,true,1,1,address_fallback,408
 4500,Solothurn,CH,Solothurn,Bezirk Solothurn,W. Europe Standard Time,true,1,1,address_fallback,5221
-4512,Bellach,CH,Solothurn,Bezirk Lebern,W. Europe Standard Time,true,1,1,address_fallback,1639
-4513,Langendorf,CH,Solothurn,Bezirk Lebern,W. Europe Standard Time,true,1,1,address_fallback,38
-4514,Lommiswil,CH,Solothurn,Bezirk Lebern,W. Europe Standard Time,true,1,1,address_fallback,28
-4515,Oberdorf,CH,Solothurn,Bezirk Lebern,W. Europe Standard Time,false,2,1,address_fallback,185
-4515,Oberdorf SO,CH,Solothurn,Bezirk Lebern,W. Europe Standard Time,true,1,1,address_fallback,612
-4522,Rüttenen,CH,Solothurn,Bezirk Lebern,W. Europe Standard Time,true,1,1,address_fallback,672
+4512,Bellach,CH,Solothurn,Bezirk Lebern,W. Europe Standard Time,true,1,1,address_fallback,1645
+4513,Langendorf,CH,Solothurn,Bezirk Lebern,W. Europe Standard Time,true,1,1,address_fallback,1248
+4514,Lommiswil,CH,Solothurn,Bezirk Lebern,W. Europe Standard Time,true,1,1,address_fallback,728
+4515,Oberdorf,CH,Solothurn,Bezirk Lebern,W. Europe Standard Time,true,1,1,address_fallback,741
+4515,Oberdorf SO,CH,Solothurn,Bezirk Lebern,W. Europe Standard Time,false,2,1,address_fallback,66
+4522,Rüttenen,CH,Solothurn,Bezirk Lebern,W. Europe Standard Time,true,1,1,address_fallback,671
 4523,Niederwil SO,CH,Solothurn,Bezirk Lebern,W. Europe Standard Time,true,1,1,address_fallback,167
 4524,Balmberg,CH,Solothurn,Bezirk Lebern,W. Europe Standard Time,false,2,1,address_fallback,14
 4524,Günsberg,CH,Solothurn,Bezirk Lebern,W. Europe Standard Time,true,1,1,address_fallback,604
 4524,Oberbalmberg,CH,Solothurn,Bezirk Lebern,W. Europe Standard Time,false,3,1,address_fallback,6
 4525,Balm b. Günsberg,CH,Solothurn,Bezirk Lebern,W. Europe Standard Time,true,1,1,address_fallback,113
-4528,Zuchwil,CH,Solothurn,Bezirk Wasseramt,W. Europe Standard Time,true,1,1,address_fallback,2136
+4528,Zuchwil,CH,Solothurn,Bezirk Wasseramt,W. Europe Standard Time,true,1,1,address_fallback,2126
 4532,Feldbrunnen,CH,Solothurn,Bezirk Lebern,W. Europe Standard Time,true,1,1,address_fallback,334
 4532,Feldbrunnen-St. Niklaus,CH,Solothurn,Bezirk Lebern,W. Europe Standard Time,false,2,1,address_fallback,3
 4533,Riedholz,CH,Solothurn,Bezirk Lebern,W. Europe Standard Time,true,1,1,address_fallback,887
@@ -2294,30 +2292,30 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 4538,Oberbipp,CH,Bern/Berne,Verwaltungskreis Oberaargau,W. Europe Standard Time,true,1,1,address_fallback,974
 4539,Farnern,CH,Bern/Berne,Verwaltungskreis Oberaargau,W. Europe Standard Time,false,2,1,address_fallback,184
 4539,Rumisberg,CH,Bern/Berne,Verwaltungskreis Oberaargau,W. Europe Standard Time,true,1,1,address_fallback,325
-4542,Luterbach,CH,Solothurn,Bezirk Wasseramt,W. Europe Standard Time,true,1,1,address_fallback,63
+4542,Luterbach,CH,Solothurn,Bezirk Wasseramt,W. Europe Standard Time,true,1,1,address_fallback,1382
 4543,Deitingen,CH,Solothurn,Bezirk Lebern,W. Europe Standard Time,true,1,1,address_fallback,1147
-4552,Derendingen,CH,Solothurn,Bezirk Wasseramt,W. Europe Standard Time,true,1,1,address_fallback,2168
-4553,Subingen,CH,Solothurn,Bezirk Wasseramt,W. Europe Standard Time,true,1,1,address_fallback,12
+4552,Derendingen,CH,Solothurn,Bezirk Wasseramt,W. Europe Standard Time,true,1,1,address_fallback,2221
+4553,Subingen,CH,Solothurn,Bezirk Wasseramt,W. Europe Standard Time,true,1,1,address_fallback,1225
 4554,Hüniken,CH,Solothurn,Bezirk Wasseramt,W. Europe Standard Time,true,1,1,address_fallback,6
-4556,Aeschi (SO),CH,Solothurn,Bezirk Wasseramt,W. Europe Standard Time,false,3,1,address_fallback,6
-4556,Aeschi SO,CH,Solothurn,Bezirk Wasseramt,W. Europe Standard Time,false,2,1,address_fallback,46
-4556,Bolken,CH,Solothurn,Bezirk Wasseramt,W. Europe Standard Time,true,1,1,address_fallback,284
-4556,Steinhof SO,CH,Solothurn,Bezirk Wasseramt,W. Europe Standard Time,false,4,1,address_fallback,3
+4556,Aeschi SO,CH,Solothurn,Bezirk Wasseramt,W. Europe Standard Time,true,1,1,address_fallback,465
+4556,Bolken,CH,Solothurn,Bezirk Wasseramt,W. Europe Standard Time,false,2,1,address_fallback,284
+4556,Burgäschi,CH,Solothurn,Bezirk Wasseramt,W. Europe Standard Time,false,4,1,address_fallback,67
+4556,Steinhof SO,CH,Solothurn,Bezirk Wasseramt,W. Europe Standard Time,false,3,1,address_fallback,129
 4557,Horriwil,CH,Solothurn,Bezirk Wasseramt,W. Europe Standard Time,true,1,1,address_fallback,6
 4558,Hersiwil,CH,Solothurn,Bezirk Wasseramt,W. Europe Standard Time,false,2,1,address_fallback,4
 4558,Winistorf,CH,Solothurn,Bezirk Wasseramt,W. Europe Standard Time,true,1,1,address_fallback,95
 4562,Biberist,CH,Solothurn,Bezirk Wasseramt,W. Europe Standard Time,true,1,1,address_fallback,2849
-4563,Gerlafingen,CH,Solothurn,Bezirk Wasseramt,W. Europe Standard Time,true,1,1,address_fallback,1658
+4563,Gerlafingen,CH,Solothurn,Bezirk Wasseramt,W. Europe Standard Time,true,1,1,address_fallback,1660
 4564,Obergerlafingen,CH,Solothurn,Bezirk Wasseramt,W. Europe Standard Time,true,1,1,address_fallback,622
 4564,Zielebach,CH,Bern/Berne,Verwaltungskreis Emmental,W. Europe Standard Time,false,2,1,address_fallback,195
-4565,Recherswil,CH,Solothurn,Bezirk Wasseramt,W. Europe Standard Time,true,1,1,address_fallback,30
-4566,Halten,CH,Solothurn,Bezirk Wasseramt,W. Europe Standard Time,false,2,1,address_fallback,4
-4566,Kriegstetten,CH,Solothurn,Bezirk Wasseramt,W. Europe Standard Time,false,3,1,address_fallback,4
-4566,Oekingen,CH,Solothurn,Bezirk Wasseramt,W. Europe Standard Time,true,1,1,address_fallback,9
+4565,Recherswil,CH,Solothurn,Bezirk Wasseramt,W. Europe Standard Time,true,1,1,address_fallback,915
+4566,Halten,CH,Solothurn,Bezirk Wasseramt,W. Europe Standard Time,false,2,1,address_fallback,392
+4566,Kriegstetten,CH,Solothurn,Bezirk Wasseramt,W. Europe Standard Time,true,1,1,address_fallback,578
+4566,Oekingen,CH,Solothurn,Bezirk Wasseramt,W. Europe Standard Time,false,3,1,address_fallback,379
 4571,Ichertswil,CH,Solothurn,Bezirk Bucheggberg,W. Europe Standard Time,true,1,1,address_fallback,17
 4573,Lohn-Ammannsegg,CH,Solothurn,Bezirk Wasseramt,W. Europe Standard Time,true,1,1,address_fallback,1062
-4574,Lüsslingen,CH,Solothurn,Bezirk Wasseramt,W. Europe Standard Time,true,1,1,address_fallback,12
-4574,Nennigkofen,CH,Solothurn,Bezirk Bucheggberg,W. Europe Standard Time,false,2,1,address_fallback,3
+4574,Lüsslingen,CH,Solothurn,Bezirk Bucheggberg,W. Europe Standard Time,true,1,1,address_fallback,312
+4574,Nennigkofen,CH,Solothurn,Bezirk Bucheggberg,W. Europe Standard Time,false,2,1,address_fallback,285
 4576,Tscheppach,CH,Solothurn,Bezirk Bucheggberg,W. Europe Standard Time,true,1,1,address_fallback,87
 4577,Hessigkofen,CH,Solothurn,Bezirk Bucheggberg,W. Europe Standard Time,true,1,1,address_fallback,132
 4578,Bibern SO,CH,Solothurn,Bezirk Bucheggberg,W. Europe Standard Time,true,1,1,address_fallback,113
@@ -2334,8 +2332,9 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 4586,Buchegg,CH,Solothurn,Bezirk Bucheggberg,W. Europe Standard Time,false,2,1,address_fallback,9
 4586,Kyburg-Buchegg,CH,Solothurn,Bezirk Bucheggberg,W. Europe Standard Time,true,1,1,address_fallback,79
 4587,Aetingen,CH,Solothurn,Bezirk Bucheggberg,W. Europe Standard Time,true,1,1,address_fallback,100
-4588,Brittern,CH,Solothurn,Bezirk Bucheggberg,W. Europe Standard Time,false,2,1,address_fallback,19
-4588,Unterramsern,CH,Solothurn,Bezirk Bucheggberg,W. Europe Standard Time,true,1,1,address_fallback,46
+4588,Brittern,CH,Solothurn,Bezirk Bucheggberg,W. Europe Standard Time,false,3,1,address_fallback,19
+4588,Oberramsern,CH,Solothurn,Bezirk Bucheggberg,W. Europe Standard Time,true,1,1,address_fallback,74
+4588,Unterramsern,CH,Solothurn,Bezirk Bucheggberg,W. Europe Standard Time,false,2,1,address_fallback,46
 4600,Olten,CH,Solothurn,Bezirk Olten,W. Europe Standard Time,true,1,1,address_fallback,4517
 4612,Wangen b. Olten,CH,Solothurn,Bezirk Olten,W. Europe Standard Time,true,1,1,address_fallback,1828
 4613,Rickenbach SO,CH,Solothurn,Bezirk Olten,W. Europe Standard Time,true,1,1,address_fallback,432
@@ -2371,17 +2370,17 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 4703,Kestenholz,CH,Solothurn,Bezirk Gäu,W. Europe Standard Time,true,1,1,address_fallback,844
 4704,Niederbipp,CH,Bern/Berne,Verwaltungskreis Oberaargau,W. Europe Standard Time,true,1,1,address_fallback,2150
 4704,Wolfisberg,CH,Bern/Berne,Verwaltungskreis Oberaargau,W. Europe Standard Time,false,2,1,address_fallback,152
-4710,Balsthal,CH,Solothurn,Bezirk Thal,W. Europe Standard Time,true,1,1,address_fallback,2628
+4710,Balsthal,CH,Solothurn,Bezirk Thal,W. Europe Standard Time,true,1,1,address_fallback,2627
 4712,Laupersdorf,CH,Solothurn,Bezirk Thal,W. Europe Standard Time,true,1,1,address_fallback,831
-4713,Matzendorf,CH,Solothurn,Bezirk Thal,W. Europe Standard Time,true,1,1,address_fallback,40
+4713,Matzendorf,CH,Solothurn,Bezirk Thal,W. Europe Standard Time,true,1,1,address_fallback,760
 4714,Aedermannsdorf,CH,Solothurn,Bezirk Thal,W. Europe Standard Time,true,1,1,address_fallback,296
 4715,Herbetswil,CH,Solothurn,Bezirk Thal,W. Europe Standard Time,true,1,1,address_fallback,330
 4716,Gänsbrunnen,CH,Solothurn,Bezirk Thal,W. Europe Standard Time,false,2,1,address_fallback,44
 4716,Welschenrohr,CH,Solothurn,Bezirk Thal,W. Europe Standard Time,true,1,1,address_fallback,686
-4717,Mümliswil,CH,Solothurn,Bezirk Thal,W. Europe Standard Time,true,1,1,address_fallback,1122
+4717,Mümliswil,CH,Solothurn,Bezirk Thal,W. Europe Standard Time,true,1,1,address_fallback,1144
 4718,Holderbank SO,CH,Solothurn,Bezirk Thal,W. Europe Standard Time,true,1,1,address_fallback,349
 4719,Ramiswil,CH,Solothurn,Bezirk Thierstein,W. Europe Standard Time,true,1,1,address_fallback,230
-4800,Zofingen,CH,Aargau,Bezirk Zofingen,W. Europe Standard Time,true,1,1,address_fallback,2667
+4800,Zofingen,CH,Aargau,Bezirk Zofingen,W. Europe Standard Time,true,1,1,address_fallback,2670
 4802,Strengelbach,CH,Aargau,Bezirk Zofingen,W. Europe Standard Time,true,1,1,address_fallback,1402
 4803,Vordemwald,CH,Aargau,Bezirk Zofingen,W. Europe Standard Time,true,1,1,address_fallback,623
 4805,Brittnau,CH,Aargau,Bezirk Zofingen,W. Europe Standard Time,true,1,1,address_fallback,1304
@@ -2437,7 +2436,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 4953,Schwarzenbach (Huttwil),CH,Bern/Berne,Verwaltungskreis Oberaargau,W. Europe Standard Time,true,1,1,address_fallback,268
 4954,Wyssachen,CH,Bern/Berne,Verwaltungskreis Oberaargau,W. Europe Standard Time,true,1,1,address_fallback,721
 4955,Gondiswil,CH,Bern/Berne,Verwaltungskreis Oberaargau,W. Europe Standard Time,true,1,1,address_fallback,534
-5000,Aarau,CH,Aargau,Bezirk Aarau,W. Europe Standard Time,true,1,1,address_fallback,3995
+5000,Aarau,CH,Aargau,Bezirk Aarau,W. Europe Standard Time,true,1,1,address_fallback,3996
 5001,Aarau,CH,Aargau,Bezirk Aarau,W. Europe Standard Time,true,1,3,address_fallback,7
 5004,Aarau,CH,Aargau,Bezirk Aarau,W. Europe Standard Time,true,1,2,address_fallback,59
 5012,Eppenberg,CH,Solothurn,Bezirk Olten,W. Europe Standard Time,false,3,1,address_fallback,73
@@ -2465,8 +2464,8 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 5033,Buchs (AG),CH,Aargau,Bezirk Aarau,W. Europe Standard Time,false,3,1,address_fallback,28
 5033,Buchs AG,CH,Aargau,Bezirk Aarau,W. Europe Standard Time,true,1,1,address_fallback,1514
 5034,Suhr,CH,Aargau,Bezirk Aarau,W. Europe Standard Time,true,1,1,address_fallback,2081
-5035,Unterentfelden,CH,Aargau,Bezirk Aarau,W. Europe Standard Time,true,1,1,address_fallback,1078
-5036,Oberentfelden,CH,Aargau,Bezirk Aarau,W. Europe Standard Time,true,1,1,address_fallback,1809
+5035,Unterentfelden,CH,Aargau,Bezirk Aarau,W. Europe Standard Time,true,1,1,address_fallback,1079
+5036,Oberentfelden,CH,Aargau,Bezirk Aarau,W. Europe Standard Time,true,1,1,address_fallback,1812
 5037,Muhen,CH,Aargau,Bezirk Aarau,W. Europe Standard Time,true,1,1,address_fallback,1640
 5040,Schöftland,CH,Aargau,Bezirk Kulm,W. Europe Standard Time,true,1,1,address_fallback,1537
 5042,Hirschthal,CH,Aargau,Bezirk Aarau,W. Europe Standard Time,true,1,1,address_fallback,574
@@ -2526,7 +2525,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 5116,Schinznach-Bad,CH,Aargau,Bezirk Brugg,W. Europe Standard Time,false,2,1,address_fallback,3
 5200,Brugg,CH,Aargau,Bezirk Brugg,W. Europe Standard Time,false,2,1,address_fallback,15
 5200,Brugg AG,CH,Aargau,Bezirk Brugg,W. Europe Standard Time,true,1,1,address_fallback,2318
-5210,Windisch,CH,Aargau,Bezirk Brugg,W. Europe Standard Time,true,1,1,address_fallback,1539
+5210,Windisch,CH,Aargau,Bezirk Brugg,W. Europe Standard Time,true,1,1,address_fallback,1540
 5212,Hausen,CH,Aargau,Bezirk Brugg,W. Europe Standard Time,false,3,1,address_fallback,18
 5212,Hausen (AG),CH,Aargau,Bezirk Brugg,W. Europe Standard Time,false,2,1,address_fallback,101
 5212,Hausen AG,CH,Aargau,Bezirk Brugg,W. Europe Standard Time,true,1,1,address_fallback,652
@@ -2610,7 +2609,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 5432,Neuenhof,CH,Aargau,Bezirk Baden,W. Europe Standard Time,true,1,1,address_fallback,561
 5436,Würenlos,CH,Aargau,Bezirk Baden,W. Europe Standard Time,true,1,1,address_fallback,1364
 5442,Fislisbach,CH,Aargau,Bezirk Baden,W. Europe Standard Time,true,1,1,address_fallback,542
-5443,Niederrohrdorf,CH,Aargau,Bezirk Baden,W. Europe Standard Time,true,1,1,address_fallback,251
+5443,Niederrohrdorf,CH,Aargau,Bezirk Baden,W. Europe Standard Time,true,1,1,address_fallback,249
 5444,Künten,CH,Aargau,Bezirk Baden,W. Europe Standard Time,true,1,1,address_fallback,514
 5445,Eggenwil,CH,Aargau,Bezirk Bremgarten,W. Europe Standard Time,true,1,1,address_fallback,371
 5452,Oberrohrdorf,CH,Aargau,Bezirk Baden,W. Europe Standard Time,true,1,1,address_fallback,531
@@ -2627,7 +2626,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 5504,Othmarsingen,CH,Aargau,Bezirk Lenzburg,W. Europe Standard Time,true,1,1,address_fallback,939
 5505,Brunegg,CH,Aargau,Bezirk Lenzburg,W. Europe Standard Time,true,1,1,address_fallback,231
 5506,Mägenwil,CH,Aargau,Bezirk Baden,W. Europe Standard Time,true,1,1,address_fallback,402
-5507,Mellingen,CH,Aargau,Bezirk Baden,W. Europe Standard Time,true,1,1,address_fallback,636
+5507,Mellingen,CH,Aargau,Bezirk Baden,W. Europe Standard Time,true,1,1,address_fallback,1164
 5512,Wohlenschwil,CH,Aargau,Bezirk Baden,W. Europe Standard Time,true,1,1,address_fallback,278
 5512,Wohlenschwil-Büblikon,CH,Aargau,Bezirk Baden,W. Europe Standard Time,false,2,1,address_fallback,9
 5522,Tägerig,CH,Aargau,Bezirk Bremgarten,W. Europe Standard Time,true,1,1,address_fallback,274
@@ -2637,7 +2636,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 5525,Fischbach-Göslikon,CH,Aargau,Bezirk Bremgarten,W. Europe Standard Time,true,1,1,address_fallback,481
 5600,Ammerswil,CH,Aargau,Bezirk Lenzburg,W. Europe Standard Time,false,3,1,address_fallback,14
 5600,Ammerswil AG,CH,Aargau,Bezirk Lenzburg,W. Europe Standard Time,false,2,1,address_fallback,244
-5600,Lenzburg,CH,Aargau,Bezirk Lenzburg,W. Europe Standard Time,true,1,1,address_fallback,2231
+5600,Lenzburg,CH,Aargau,Bezirk Lenzburg,W. Europe Standard Time,true,1,1,address_fallback,2232
 5603,Staufen,CH,Aargau,Bezirk Lenzburg,W. Europe Standard Time,true,1,1,address_fallback,879
 5604,Hendschicken,CH,Aargau,Bezirk Lenzburg,W. Europe Standard Time,false,2,1,address_fallback,3
 5604,Hendschiken,CH,Aargau,Bezirk Lenzburg,W. Europe Standard Time,true,1,1,address_fallback,408
@@ -2670,15 +2669,14 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 5626,Hermetschwil-Staffeln,CH,Aargau,Bezirk Bremgarten,W. Europe Standard Time,true,1,1,address_fallback,412
 5627,Besenbüren,CH,Aargau,Bezirk Muri,W. Europe Standard Time,true,1,1,address_fallback,201
 5628,Aristau,CH,Aargau,Bezirk Muri,W. Europe Standard Time,true,1,1,address_fallback,436
-5630,Muri,CH,Aargau,Bezirk Muri,W. Europe Standard Time,false,3,1,address_fallback,18
-5630,Muri (AG),CH,Aargau,Bezirk Muri,W. Europe Standard Time,false,2,1,address_fallback,454
-5630,Muri AG,CH,Aargau,Bezirk Muri,W. Europe Standard Time,true,1,1,address_fallback,1060
+5630,Muri,CH,Aargau,Bezirk Muri,W. Europe Standard Time,false,3,1,address_fallback,12
+5630,Muri (AG),CH,Aargau,Bezirk Muri,W. Europe Standard Time,false,2,1,address_fallback,257
+5630,Muri AG,CH,Aargau,Bezirk Muri,W. Europe Standard Time,true,1,1,address_fallback,1451
 5632,Buttwil,CH,Aargau,Bezirk Muri,W. Europe Standard Time,false,2,1,address_fallback,404
 5632,Buttwil/AG,CH,Aargau,Bezirk Muri,W. Europe Standard Time,true,1,1,address_fallback,416
 5634,Merenschwand,CH,Aargau,Bezirk Muri,W. Europe Standard Time,true,1,1,address_fallback,752
 5636,Benzenschwil,CH,Aargau,Bezirk Muri,W. Europe Standard Time,true,1,1,address_fallback,205
-5637,Beinwil,CH,Aargau,Bezirk Muri,W. Europe Standard Time,false,4,1,address_fallback,3
-5637,Beinwil (Freiamt),CH,Aargau,Bezirk Muri,W. Europe Standard Time,true,1,1,address_fallback,338
+5637,Beinwil (Freiamt),CH,Aargau,Bezirk Muri,W. Europe Standard Time,true,1,1,address_fallback,346
 5637,Geltwil,CH,Aargau,Bezirk Muri,W. Europe Standard Time,false,2,1,address_fallback,69
 5637,Geltwil/AG,CH,Aargau,Bezirk Muri,W. Europe Standard Time,false,3,1,address_fallback,28
 5642,Mühlau,CH,Aargau,Bezirk Muri,W. Europe Standard Time,true,1,1,address_fallback,310
@@ -2891,7 +2889,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 6262,Langnau bei Reiden,CH,Luzern,,W. Europe Standard Time,false,2,1,address_fallback,11
 6263,Richenthal,CH,Luzern,,W. Europe Standard Time,true,1,1,address_fallback,190
 6264,Pfaffnau,CH,Luzern,,W. Europe Standard Time,true,1,1,address_fallback,494
-6265,Roggliswil,CH,Luzern,,W. Europe Standard Time,true,1,1,address_fallback,222
+6265,Roggliswil,CH,Luzern,,W. Europe Standard Time,true,1,1,address_fallback,230
 6274,Eschenbach (LU),CH,Luzern,,W. Europe Standard Time,false,2,1,address_fallback,7
 6274,Eschenbach LU,CH,Luzern,,W. Europe Standard Time,true,1,1,address_fallback,631
 6275,Ballwil,CH,Luzern,,W. Europe Standard Time,true,1,1,address_fallback,675
@@ -2913,7 +2911,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 6289,Müswangen,CH,Luzern,,W. Europe Standard Time,false,2,1,address_fallback,154
 6294,Ermensee,CH,Luzern,,W. Europe Standard Time,true,1,1,address_fallback,308
 6295,Mosen,CH,Luzern,,W. Europe Standard Time,true,1,1,address_fallback,160
-6300,Zug,CH,Zug,,W. Europe Standard Time,true,1,1,address_fallback,3654
+6300,Zug,CH,Zug,,W. Europe Standard Time,true,1,1,address_fallback,3655
 6300,Zugerberg,CH,Zug,,W. Europe Standard Time,false,2,1,address_fallback,60
 6302,Zug,CH,Zug,,W. Europe Standard Time,true,1,2,address_fallback,4
 6312,Steinhausen,CH,Zug,,W. Europe Standard Time,true,1,1,address_fallback,985
@@ -3015,8 +3013,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 6452,Riemenstalden,CH,Uri,,W. Europe Standard Time,false,2,1,address_fallback,50
 6452,Sisikon,CH,Uri,,W. Europe Standard Time,true,1,1,address_fallback,134
 6454,Flüelen,CH,Uri,,W. Europe Standard Time,true,1,1,address_fallback,498
-6460,Altdorf (UR),CH,Uri,,W. Europe Standard Time,false,2,1,address_fallback,5
-6460,Altdorf UR,CH,Uri,,W. Europe Standard Time,true,1,1,address_fallback,2393
+6460,Altdorf UR,CH,Uri,,W. Europe Standard Time,true,1,1,address_fallback,2290
 6461,Isenthal,CH,Uri,,W. Europe Standard Time,true,1,1,address_fallback,262
 6462,Seedorf UR,CH,Uri,,W. Europe Standard Time,true,1,1,address_fallback,532
 6463,Bürglen UR,CH,Uri,,W. Europe Standard Time,true,1,1,address_fallback,817
@@ -3129,8 +3126,8 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 6647,Mergoscia,CH,Ticino,Distretto di Locarno,W. Europe Standard Time,true,1,1,address_fallback,767
 6648,Minusio,CH,Ticino,Distretto di Locarno,W. Europe Standard Time,true,1,1,address_fallback,1614
 6648,Mondacce,CH,Ticino,Distretto di Locarno,W. Europe Standard Time,false,2,1,address_fallback,4
-6652,Tegna,CH,Ticino,Distretto di Locarno,W. Europe Standard Time,true,1,1,address_fallback,484
-6653,Verscio,CH,Ticino,Distretto di Locarno,W. Europe Standard Time,true,1,1,address_fallback,573
+6652,Tegna,CH,Ticino,Distretto di Locarno,W. Europe Standard Time,true,1,1,address_fallback,486
+6653,Verscio,CH,Ticino,Distretto di Locarno,W. Europe Standard Time,true,1,1,address_fallback,574
 6654,Cavigliano,CH,Ticino,Distretto di Locarno,W. Europe Standard Time,true,1,1,address_fallback,470
 6655,Intragna,CH,Ticino,Distretto di Locarno,W. Europe Standard Time,true,1,1,address_fallback,908
 6655,Rasa,CH,Ticino,Distretto di Locarno,W. Europe Standard Time,false,3,1,address_fallback,128
@@ -3152,14 +3149,14 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 6661,Vergeletto,CH,Ticino,Distretto di Locarno,W. Europe Standard Time,true,1,1,address_fallback,248
 6670,Avegno,CH,Ticino,Distretto di Vallemaggia,W. Europe Standard Time,true,1,1,address_fallback,479
 6672,Gordevio,CH,Ticino,Distretto di Vallemaggia,W. Europe Standard Time,true,1,1,address_fallback,699
-6673,Maggia,CH,Ticino,Distretto di Vallemaggia,W. Europe Standard Time,true,1,1,address_fallback,722
+6673,Maggia,CH,Ticino,Distretto di Vallemaggia,W. Europe Standard Time,true,1,1,address_fallback,727
 6674,Riveo,CH,Ticino,Distretto di Vallemaggia,W. Europe Standard Time,false,2,1,address_fallback,139
 6674,Someo,CH,Ticino,Distretto di Vallemaggia,W. Europe Standard Time,true,1,1,address_fallback,436
 6675,Cevio,CH,Ticino,Distretto di Vallemaggia,W. Europe Standard Time,true,1,1,address_fallback,425
 6676,Bignasco,CH,Ticino,Distretto di Vallemaggia,W. Europe Standard Time,true,1,1,address_fallback,162
 6676,Gerra (Gambarogno),CH,Ticino,Distretto di Locarno,W. Europe Standard Time,false,2,2,address_fallback,4
 6677,Aurigeno,CH,Ticino,Distretto di Vallemaggia,W. Europe Standard Time,true,1,1,address_fallback,668
-6677,Moghegno,CH,Ticino,Distretto di Vallemaggia,W. Europe Standard Time,false,2,1,address_fallback,552
+6677,Moghegno,CH,Ticino,Distretto di Vallemaggia,W. Europe Standard Time,false,2,1,address_fallback,553
 6678,Coglio,CH,Ticino,Distretto di Vallemaggia,W. Europe Standard Time,false,3,1,address_fallback,165
 6678,Giumaglio,CH,Ticino,Distretto di Vallemaggia,W. Europe Standard Time,true,1,1,address_fallback,417
 6678,Lodano,CH,Ticino,Distretto di Vallemaggia,W. Europe Standard Time,false,2,1,address_fallback,364
@@ -3715,7 +3712,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 8002,Zürich,CH,Zürich,Bezirk Zürich,W. Europe Standard Time,true,1,14,address_fallback,1572
 8003,Zürich,CH,Zürich,Bezirk Zürich,W. Europe Standard Time,true,1,10,address_fallback,1856
 8004,Zürich,CH,Zürich,Bezirk Zürich,W. Europe Standard Time,true,1,2,address_fallback,3002
-8005,Zürich,CH,Zürich,Bezirk Zürich,W. Europe Standard Time,true,1,16,address_fallback,1500
+8005,Zürich,CH,Zürich,Bezirk Zürich,W. Europe Standard Time,true,1,16,address_fallback,1503
 8006,Zürich,CH,Zürich,Bezirk Zürich,W. Europe Standard Time,true,1,5,address_fallback,2571
 8008,Zürich,CH,Zürich,Bezirk Zürich,W. Europe Standard Time,true,1,4,address_fallback,2763
 8010,Zürich,CH,Zürich,Bezirk Zürich,W. Europe Standard Time,true,1,33,address_fallback,3
@@ -3729,13 +3726,13 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 8039,Zürich,CH,Zürich,Bezirk Zürich,W. Europe Standard Time,true,1,30,address_fallback,6
 8041,Zürich,CH,Zürich,Bezirk Zürich,W. Europe Standard Time,true,1,24,address_fallback,184
 8044,Gockhausen,CH,Zürich,Bezirk Uster,W. Europe Standard Time,false,2,1,address_fallback,216
-8044,Zürich,CH,Zürich,Bezirk Zürich,W. Europe Standard Time,true,1,13,address_fallback,1585
+8044,Zürich,CH,Zürich,Bezirk Zürich,W. Europe Standard Time,true,1,13,address_fallback,1584
 8045,Zürich,CH,Zürich,Bezirk Zürich,W. Europe Standard Time,true,1,9,address_fallback,1931
 8046,Zürich,CH,Zürich,Bezirk Zürich,W. Europe Standard Time,true,1,19,address_fallback,856
 8047,Zürich,CH,Zürich,Bezirk Zürich,W. Europe Standard Time,true,1,18,address_fallback,862
 8048,Zürich,CH,Zürich,Bezirk Zürich,W. Europe Standard Time,true,1,6,address_fallback,2472
 8049,Zürich,CH,Zürich,Bezirk Zürich,W. Europe Standard Time,true,1,22,address_fallback,410
-8050,Zürich,CH,Zürich,Bezirk Zürich,W. Europe Standard Time,true,1,8,address_fallback,2044
+8050,Zürich,CH,Zürich,Bezirk Zürich,W. Europe Standard Time,true,1,8,address_fallback,2045
 8051,Zürich,CH,Zürich,Bezirk Zürich,W. Europe Standard Time,true,1,20,address_fallback,595
 8052,Zürich,CH,Zürich,Bezirk Zürich,W. Europe Standard Time,true,1,17,address_fallback,1215
 8053,Zürich,CH,Zürich,Bezirk Zürich,W. Europe Standard Time,true,1,15,address_fallback,1563
@@ -3791,7 +3788,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 8132,Egg bei Zürich,CH,Zürich,Bezirk Meilen,W. Europe Standard Time,false,4,1,address_fallback,47
 8132,Hinteregg,CH,Zürich,Bezirk Uster,W. Europe Standard Time,false,2,1,address_fallback,356
 8133,Esslingen,CH,Zürich,Bezirk Uster,W. Europe Standard Time,true,1,1,address_fallback,464
-8134,Adliswil,CH,Zürich,Bezirk Horgen,W. Europe Standard Time,true,1,1,address_fallback,1670
+8134,Adliswil,CH,Zürich,Bezirk Horgen,W. Europe Standard Time,true,1,1,address_fallback,1671
 8135,Langnau am Albis,CH,Zürich,Bezirk Horgen,W. Europe Standard Time,true,1,1,address_fallback,1411
 8135,Sihlbrugg Station,CH,Zürich,Bezirk Horgen,W. Europe Standard Time,false,2,1,address_fallback,15
 8136,Gattikon,CH,Zürich,Bezirk Horgen,W. Europe Standard Time,true,1,1,address_fallback,95
@@ -3915,11 +3912,11 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 8274,Tägerwilen,CH,Thurgau,Bezirk Kreuzlingen,W. Europe Standard Time,true,1,1,address_fallback,1256
 8280,Konstanz,CH,Thurgau,Bezirk Kreuzlingen,W. Europe Standard Time,false,2,1,address_fallback,3
 8280,Kreuzlingen,CH,Thurgau,Bezirk Kreuzlingen,W. Europe Standard Time,true,1,1,address_fallback,3858
-8301,Wallisellen,CH,Zürich,Bezirk Bülach,W. Europe Standard Time,true,1,2,address_fallback,36
+8301,Wallisellen,CH,Zürich,Bezirk Bülach,W. Europe Standard Time,true,1,2,address_fallback,41
 8302,Kloten,CH,Zürich,Bezirk Bülach,W. Europe Standard Time,true,1,1,address_fallback,1366
 8303,Baltenswil,CH,Zürich,Bezirk Bülach,W. Europe Standard Time,false,2,1,address_fallback,3
 8303,Bassersdorf,CH,Zürich,Bezirk Bülach,W. Europe Standard Time,true,1,1,address_fallback,941
-8304,Wallisellen,CH,Zürich,Bezirk Bülach,W. Europe Standard Time,true,1,1,address_fallback,617
+8304,Wallisellen,CH,Zürich,Bezirk Bülach,W. Europe Standard Time,true,1,1,address_fallback,619
 8305,Dietlikon,CH,Zürich,Bezirk Bülach,W. Europe Standard Time,true,1,1,address_fallback,1227
 8306,Brüttisellen,CH,Zürich,Bezirk Uster,W. Europe Standard Time,true,1,1,address_fallback,365
 8306,Wangen-Brüttisellen,CH,Zürich,Bezirk Uster,W. Europe Standard Time,false,2,1,address_fallback,6
@@ -3952,7 +3949,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 8330,Pfäffikon ZH,CH,Zürich,Bezirk Pfäffikon,W. Europe Standard Time,true,1,1,address_fallback,1471
 8331,Auslikon,CH,Zürich,Bezirk Pfäffikon,W. Europe Standard Time,true,1,1,address_fallback,80
 8332,Rumlikon,CH,Zürich,Bezirk Pfäffikon,W. Europe Standard Time,false,2,1,address_fallback,10
-8332,Russikon,CH,Zürich,Bezirk Pfäffikon,W. Europe Standard Time,true,1,1,address_fallback,231
+8332,Russikon,CH,Zürich,Bezirk Pfäffikon,W. Europe Standard Time,true,1,1,address_fallback,233
 8335,Bäretswil,CH,Zürich,Bezirk Hinwil,W. Europe Standard Time,false,2,2,address_fallback,8
 8335,Hittnau,CH,Zürich,Bezirk Pfäffikon,W. Europe Standard Time,true,1,1,address_fallback,423
 8335,Isikon,CH,Zürich,Bezirk Pfäffikon,W. Europe Standard Time,false,3,1,address_fallback,3
@@ -4114,7 +4111,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 8532,Warth,CH,Thurgau,Bezirk Frauenfeld,W. Europe Standard Time,true,1,1,address_fallback,250
 8532,Weiningen TG,CH,Thurgau,Bezirk Frauenfeld,W. Europe Standard Time,false,2,1,address_fallback,222
 8535,Herdern,CH,Thurgau,Bezirk Frauenfeld,W. Europe Standard Time,true,1,1,address_fallback,248
-8536,Hüttwilen,CH,Thurgau,Bezirk Frauenfeld,W. Europe Standard Time,true,1,1,address_fallback,405
+8536,Hüttwilen,CH,Thurgau,Bezirk Frauenfeld,W. Europe Standard Time,true,1,1,address_fallback,406
 8537,Nussbaumen TG,CH,Thurgau,Bezirk Frauenfeld,W. Europe Standard Time,true,1,1,address_fallback,225
 8537,Uerschhausen,CH,Thurgau,Bezirk Frauenfeld,W. Europe Standard Time,false,2,1,address_fallback,39
 8542,Wiesendangen,CH,Zürich,Bezirk Winterthur,W. Europe Standard Time,true,1,1,address_fallback,1374
@@ -4175,7 +4172,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 8575,Istighofen,CH,Thurgau,Bezirk Weinfelden,W. Europe Standard Time,false,2,1,address_fallback,169
 8576,Mauren TG,CH,Thurgau,Bezirk Weinfelden,W. Europe Standard Time,true,1,1,address_fallback,179
 8577,Schönholzerswilen,CH,Thurgau,Bezirk Weinfelden,W. Europe Standard Time,true,1,1,address_fallback,292
-8580,Amriswil,CH,Thurgau,Bezirk Arbon,W. Europe Standard Time,true,1,1,address_fallback,2492
+8580,Amriswil,CH,Thurgau,Bezirk Arbon,W. Europe Standard Time,true,1,1,address_fallback,2493
 8580,Biessenhofen,CH,Thurgau,Bezirk Arbon,W. Europe Standard Time,false,4,1,address_fallback,57
 8580,Hagenwil b. Amriswil,CH,Thurgau,Bezirk Arbon,W. Europe Standard Time,false,5,1,address_fallback,49
 8580,Hefenhofen,CH,Thurgau,Bezirk Arbon,W. Europe Standard Time,false,2,1,address_fallback,461
@@ -4214,18 +4211,18 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 8596,Münsterlingen,CH,Thurgau,Bezirk Kreuzlingen,W. Europe Standard Time,false,2,1,address_fallback,42
 8596,Scherzingen,CH,Thurgau,Bezirk Kreuzlingen,W. Europe Standard Time,true,1,1,address_fallback,404
 8597,Landschlacht,CH,Thurgau,Bezirk Kreuzlingen,W. Europe Standard Time,true,1,1,address_fallback,367
-8598,Bottighofen,CH,Thurgau,Bezirk Kreuzlingen,W. Europe Standard Time,true,1,1,address_fallback,594
+8598,Bottighofen,CH,Thurgau,Bezirk Kreuzlingen,W. Europe Standard Time,true,1,1,address_fallback,595
 8599,Salmsach,CH,Thurgau,Bezirk Arbon,W. Europe Standard Time,true,1,1,address_fallback,408
-8600,Dübendorf,CH,Zürich,Bezirk Uster,W. Europe Standard Time,true,1,1,address_fallback,2236
+8600,Dübendorf,CH,Zürich,Bezirk Uster,W. Europe Standard Time,true,1,1,address_fallback,2237
 8600,Volketswil,CH,Zürich,Bezirk Uster,W. Europe Standard Time,false,2,2,address_fallback,20
 8602,Wangen,CH,Zürich,Bezirk Uster,W. Europe Standard Time,false,3,1,address_fallback,27
 8602,Wangen b. Dübendorf,CH,Zürich,Bezirk Uster,W. Europe Standard Time,false,2,1,address_fallback,48
 8602,Wangen bei Dübendorf,CH,Zürich,Bezirk Uster,W. Europe Standard Time,true,1,1,address_fallback,317
 8602,Wangen-Brüttisellen,CH,Zürich,Bezirk Uster,W. Europe Standard Time,false,4,2,address_fallback,5
 8603,Brüttisellen,CH,Zürich,Bezirk Uster,W. Europe Standard Time,false,2,2,address_fallback,10
-8603,Schwerzenbach,CH,Zürich,Bezirk Uster,W. Europe Standard Time,true,1,1,address_fallback,749
+8603,Schwerzenbach,CH,Zürich,Bezirk Uster,W. Europe Standard Time,true,1,1,address_fallback,750
 8604,Kindhausen,CH,Zürich,Bezirk Uster,W. Europe Standard Time,false,2,1,address_fallback,400
-8604,Volketswil,CH,Zürich,Bezirk Uster,W. Europe Standard Time,true,1,1,address_fallback,1859
+8604,Volketswil,CH,Zürich,Bezirk Uster,W. Europe Standard Time,true,1,1,address_fallback,1860
 8605,Gutenswil,CH,Zürich,Bezirk Uster,W. Europe Standard Time,true,1,1,address_fallback,452
 8606,Greifensee,CH,Zürich,Bezirk Uster,W. Europe Standard Time,true,1,1,address_fallback,624
 8606,Nänikon,CH,Zürich,Bezirk Uster,W. Europe Standard Time,false,2,1,address_fallback,591
@@ -4268,7 +4265,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 8635,Dürnten,CH,Zürich,Bezirk Hinwil,W. Europe Standard Time,true,1,1,address_fallback,1301
 8636,Wald,CH,Zürich,Bezirk Hinwil,W. Europe Standard Time,false,2,1,address_fallback,156
 8636,Wald (ZH),CH,Zürich,Bezirk Hinwil,W. Europe Standard Time,false,3,1,address_fallback,146
-8636,Wald ZH,CH,St. Gallen,Wahlkreis See-Gaster,W. Europe Standard Time,true,1,1,address_fallback,2206
+8636,Wald ZH,CH,St. Gallen,Wahlkreis See-Gaster,W. Europe Standard Time,true,1,1,address_fallback,2207
 8637,Laupen,CH,Zürich,Bezirk Hinwil,W. Europe Standard Time,false,3,1,address_fallback,44
 8637,Laupen (ZH),CH,Zürich,Bezirk Hinwil,W. Europe Standard Time,false,2,1,address_fallback,52
 8637,Laupen ZH,CH,Zürich,Bezirk Hinwil,W. Europe Standard Time,true,1,1,address_fallback,526
@@ -4326,8 +4323,8 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 8756,Mitlödi,CH,Glarus,,W. Europe Standard Time,true,1,1,address_fallback,431
 8757,Filzbach,CH,Glarus,,W. Europe Standard Time,true,1,1,address_fallback,446
 8758,Obstalden,CH,Glarus,,W. Europe Standard Time,true,1,1,address_fallback,434
-8762,Schwanden,CH,Glarus,,W. Europe Standard Time,false,4,1,address_fallback,98
-8762,Schwanden GL,CH,Glarus,,W. Europe Standard Time,true,1,1,address_fallback,1127
+8762,Schwanden,CH,Glarus,,W. Europe Standard Time,false,4,1,address_fallback,94
+8762,Schwanden GL,CH,Glarus,,W. Europe Standard Time,true,1,1,address_fallback,1131
 8762,Schwändi,CH,Glarus,,W. Europe Standard Time,false,5,1,address_fallback,19
 8762,Schwändi b. Schwanden,CH,Glarus,,W. Europe Standard Time,false,2,1,address_fallback,308
 8762,Sool,CH,Glarus,,W. Europe Standard Time,false,3,1,address_fallback,224
@@ -4363,8 +4360,8 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 8806,Bäch SZ,CH,Schwyz,Höfe,W. Europe Standard Time,true,1,1,address_fallback,71
 8807,Freienbach,CH,Schwyz,Höfe,W. Europe Standard Time,true,1,1,address_fallback,172
 8808,Pfäffikon,CH,Schwyz,Höfe,W. Europe Standard Time,false,3,1,address_fallback,4
-8808,Pfäffikon (SZ),CH,Schwyz,Höfe,W. Europe Standard Time,false,2,1,address_fallback,61
-8808,Pfäffikon SZ,CH,Schwyz,Höfe,W. Europe Standard Time,true,1,1,address_fallback,674
+8808,Pfäffikon (SZ),CH,Schwyz,Höfe,W. Europe Standard Time,false,2,1,address_fallback,31
+8808,Pfäffikon SZ,CH,Schwyz,Höfe,W. Europe Standard Time,true,1,1,address_fallback,801
 8810,8810,CH,Zürich,Bezirk Horgen,W. Europe Standard Time,false,2,1,address_fallback,6
 8810,Horgen,CH,Zürich,Bezirk Horgen,W. Europe Standard Time,true,1,1,address_fallback,3421
 8815,Horgenberg,CH,Zürich,Bezirk Horgen,W. Europe Standard Time,true,1,1,address_fallback,201
@@ -4411,7 +4408,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 8863,Buttikon,CH,Schwyz,March,W. Europe Standard Time,false,2,1,address_fallback,54
 8863,Buttikon SZ,CH,Schwyz,March,W. Europe Standard Time,true,1,1,address_fallback,438
 8864,Reichenburg,CH,Schwyz,March,W. Europe Standard Time,true,1,1,address_fallback,937
-8865,Bilten,CH,Glarus,,W. Europe Standard Time,true,1,1,address_fallback,781
+8865,Bilten,CH,Glarus,,W. Europe Standard Time,true,1,1,address_fallback,783
 8866,Ziegelbrücke,CH,St. Gallen,Wahlkreis See-Gaster,W. Europe Standard Time,true,1,1,address_fallback,145
 8867,Niederurnen,CH,Glarus,,W. Europe Standard Time,true,1,1,address_fallback,1292
 8868,Oberurnen,CH,Glarus,,W. Europe Standard Time,true,1,1,address_fallback,632
@@ -4431,7 +4428,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 8887,Mels,CH,St. Gallen,Wahlkreis Sarganserland,W. Europe Standard Time,true,1,1,address_fallback,1590
 8888,Heiligkreuz (Mels),CH,St. Gallen,Wahlkreis Sarganserland,W. Europe Standard Time,true,1,1,address_fallback,500
 8889,Plons,CH,St. Gallen,Wahlkreis Sarganserland,W. Europe Standard Time,true,1,1,address_fallback,235
-8890,Flums,CH,St. Gallen,Wahlkreis Sarganserland,W. Europe Standard Time,true,1,1,address_fallback,992
+8890,Flums,CH,St. Gallen,Wahlkreis Sarganserland,W. Europe Standard Time,true,1,1,address_fallback,993
 8892,Berschis,CH,St. Gallen,Wahlkreis Sarganserland,W. Europe Standard Time,true,1,1,address_fallback,265
 8893,Flums Hochwiese,CH,St. Gallen,Wahlkreis Sarganserland,W. Europe Standard Time,true,1,1,address_fallback,158
 8894,Flumserberg Saxli,CH,St. Gallen,Wahlkreis Sarganserland,W. Europe Standard Time,true,1,1,address_fallback,121
@@ -4489,8 +4486,8 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 8965,Berikon,CH,Aargau,Bezirk Bremgarten,W. Europe Standard Time,true,1,1,address_fallback,863
 8966,Oberwil-Lieli,CH,Aargau,Bezirk Bremgarten,W. Europe Standard Time,true,1,1,address_fallback,594
 8967,Widen,CH,Aargau,Bezirk Bremgarten,W. Europe Standard Time,true,1,1,address_fallback,824
-9000,St. Gallen,CH,St. Gallen,Wahlkreis St. Gallen,W. Europe Standard Time,true,1,1,address_fallback,5222
-9000,St.Gallen,CH,St. Gallen,Wahlkreis St. Gallen,W. Europe Standard Time,false,2,1,address_fallback,737
+9000,St. Gallen,CH,St. Gallen,Wahlkreis St. Gallen,W. Europe Standard Time,true,1,1,address_fallback,5223
+9000,St.Gallen,CH,St. Gallen,Wahlkreis St. Gallen,W. Europe Standard Time,false,2,1,address_fallback,738
 9001,St. Gallen,CH,St. Gallen,Wahlkreis St. Gallen,W. Europe Standard Time,true,1,9,address_fallback,15
 9001,St.Gallen,CH,St. Gallen,Wahlkreis St. Gallen,W. Europe Standard Time,false,2,8,address_fallback,12
 9004,St. Gallen,CH,St. Gallen,Wahlkreis St. Gallen,W. Europe Standard Time,true,1,10,address_fallback,4
@@ -4526,7 +4523,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 9050,Appenzell Enggenhütten,CH,Appenzell Innerrhoden,,W. Europe Standard Time,false,6,1,address_fallback,107
 9050,Appenzell Meistersrüte,CH,Appenzell Innerrhoden,,W. Europe Standard Time,false,3,1,address_fallback,442
 9050,Appenzell Schlatt,CH,Appenzell Innerrhoden,,W. Europe Standard Time,false,5,1,address_fallback,178
-9050,Appenzell Steinegg,CH,Appenzell Innerrhoden,,W. Europe Standard Time,false,2,1,address_fallback,463
+9050,Appenzell Steinegg,CH,Appenzell Innerrhoden,,W. Europe Standard Time,false,2,1,address_fallback,466
 9052,Niederteufen,CH,Appenzell Ausserrhoden,Mittelland,W. Europe Standard Time,true,1,1,address_fallback,498
 9053,Teufen AR,CH,Appenzell Ausserrhoden,Mittelland,W. Europe Standard Time,true,1,1,address_fallback,1227
 9054,Haslen AI,CH,Appenzell Innerrhoden,,W. Europe Standard Time,true,1,1,address_fallback,454
@@ -4649,7 +4646,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 9463,Oberriet,CH,St. Gallen,Wahlkreis Rheintal,W. Europe Standard Time,false,2,1,address_fallback,6
 9463,Oberriet SG,CH,St. Gallen,Wahlkreis Rheintal,W. Europe Standard Time,true,1,1,address_fallback,1636
 9464,Lienz,CH,St. Gallen,Wahlkreis Rheintal,W. Europe Standard Time,false,2,1,address_fallback,168
-9464,Rüthi (Rheintal),CH,St. Gallen,Wahlkreis Rheintal,W. Europe Standard Time,true,1,1,address_fallback,866
+9464,Rüthi (Rheintal),CH,St. Gallen,Wahlkreis Rheintal,W. Europe Standard Time,true,1,1,address_fallback,867
 9465,Salez,CH,St. Gallen,Wahlkreis Werdenberg,W. Europe Standard Time,true,1,1,address_fallback,296
 9466,Sennwald,CH,St. Gallen,Wahlkreis Werdenberg,W. Europe Standard Time,true,1,1,address_fallback,545
 9467,Frümsen,CH,St. Gallen,Wahlkreis Werdenberg,W. Europe Standard Time,true,1,1,address_fallback,294
@@ -4662,7 +4659,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 9473,Gams,CH,St. Gallen,Wahlkreis Werdenberg,W. Europe Standard Time,true,1,1,address_fallback,1192
 9475,Sevelen,CH,St. Gallen,Wahlkreis Werdenberg,W. Europe Standard Time,true,1,1,address_fallback,1476
 9476,Fontnas,CH,St. Gallen,Wahlkreis Werdenberg,W. Europe Standard Time,false,2,1,address_fallback,80
-9476,Weite,CH,St. Gallen,Wahlkreis Werdenberg,W. Europe Standard Time,true,1,1,address_fallback,416
+9476,Weite,CH,St. Gallen,Wahlkreis Werdenberg,W. Europe Standard Time,true,1,1,address_fallback,417
 9477,Trübbach,CH,St. Gallen,Wahlkreis Werdenberg,W. Europe Standard Time,true,1,1,address_fallback,443
 9478,Azmoos,CH,St. Gallen,Wahlkreis Werdenberg,W. Europe Standard Time,true,1,1,address_fallback,627
 9479,Gretschins,CH,St. Gallen,Wahlkreis Werdenberg,W. Europe Standard Time,false,3,1,address_fallback,42
