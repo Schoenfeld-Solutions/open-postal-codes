@@ -1,28 +1,28 @@
 code,city,country,state,county,time_zone,is_primary_location,location_rank,postal_code_rank,source,evidence_count
-1010,Wien,AT,Wien,,W. Europe Standard Time,true,1,15,postal_boundary,3870
-1020,Wien,AT,Wien,,W. Europe Standard Time,true,1,11,postal_boundary,6858
-1030,Wien,AT,Wien,,W. Europe Standard Time,true,1,13,postal_boundary,5385
-1040,Wien,AT,Wien,,W. Europe Standard Time,true,1,21,postal_boundary,2294
-1050,Wien,AT,Wien,,W. Europe Standard Time,true,1,18,postal_boundary,2992
-1060,Wien,AT,Wien,,W. Europe Standard Time,true,1,20,postal_boundary,2345
-1070,Wien,AT,Wien,,W. Europe Standard Time,true,1,19,postal_boundary,2688
+1010,Wien,AT,Wien,,W. Europe Standard Time,true,1,15,postal_boundary,3871
+1020,Wien,AT,Wien,,W. Europe Standard Time,true,1,11,postal_boundary,6857
+1030,Wien,AT,Wien,,W. Europe Standard Time,true,1,13,postal_boundary,5386
+1040,Wien,AT,Wien,,W. Europe Standard Time,true,1,21,postal_boundary,2295
+1050,Wien,AT,Wien,,W. Europe Standard Time,true,1,18,postal_boundary,2990
+1060,Wien,AT,Wien,,W. Europe Standard Time,true,1,20,postal_boundary,2346
+1070,Wien,AT,Wien,,W. Europe Standard Time,true,1,19,postal_boundary,2689
 1080,Wien,AT,Wien,,W. Europe Standard Time,true,1,22,postal_boundary,1727
-1090,Wien,AT,Wien,,W. Europe Standard Time,true,1,16,postal_boundary,3349
+1090,Wien,AT,Wien,,W. Europe Standard Time,true,1,16,postal_boundary,3348
 1100,Wien,AT,Wien,,W. Europe Standard Time,true,1,4,postal_boundary,14614
-1110,Wien,AT,Wien,,W. Europe Standard Time,true,1,10,postal_boundary,7237
-1120,Wien,AT,Wien,,W. Europe Standard Time,true,1,9,postal_boundary,7268
+1110,Wien,AT,Wien,,W. Europe Standard Time,true,1,10,postal_boundary,7238
+1120,Wien,AT,Wien,,W. Europe Standard Time,true,1,9,postal_boundary,7269
 1130,Wien,AT,Wien,,W. Europe Standard Time,true,1,5,postal_boundary,11383
 1140,Wien,AT,Wien,Bezirk St. Pölten,W. Europe Standard Time,true,1,1,postal_boundary,0
 1140,Wien,AT,Wien,Bezirk Tulln,W. Europe Standard Time,false,2,1,postal_boundary,0
-1150,Wien,AT,Wien,,W. Europe Standard Time,true,1,14,postal_boundary,4269
+1150,Wien,AT,Wien,,W. Europe Standard Time,true,1,14,postal_boundary,4270
 1160,Wien,AT,Wien,,W. Europe Standard Time,true,1,7,postal_boundary,8074
-1170,Wien,AT,Wien,,W. Europe Standard Time,true,1,8,postal_boundary,7390
-1180,Wien,AT,Wien,,W. Europe Standard Time,true,1,12,postal_boundary,5954
+1170,Wien,AT,Wien,,W. Europe Standard Time,true,1,8,postal_boundary,7391
+1180,Wien,AT,Wien,,W. Europe Standard Time,true,1,12,postal_boundary,6014
 1190,Wien,AT,Wien,,W. Europe Standard Time,true,1,6,postal_boundary,10610
 1200,Wien,AT,Wien,,W. Europe Standard Time,true,1,17,postal_boundary,3105
 1210,Wien,AT,Wien,,W. Europe Standard Time,true,1,2,postal_boundary,21492
-1220,Wien,AT,Wien,,W. Europe Standard Time,true,1,1,postal_boundary,35661
-1230,Wien,AT,Wien,,W. Europe Standard Time,true,1,3,postal_boundary,17294
+1220,Wien,AT,Wien,,W. Europe Standard Time,true,1,1,postal_boundary,35664
+1230,Wien,AT,Wien,,W. Europe Standard Time,true,1,3,postal_boundary,17362
 1300,Wien-Flughafen,AT,Niederösterreich,Bezirk Bruck an der Leitha,W. Europe Standard Time,true,1,1,postal_boundary,23
 2000,Stockerau,AT,Niederösterreich,Bezirk Korneuburg,W. Europe Standard Time,true,1,1,postal_boundary,4277
 2002,Großmugl,AT,Niederösterreich,Bezirk Korneuburg,W. Europe Standard Time,true,1,1,postal_boundary,427
@@ -61,9 +61,9 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 2093,Geras,AT,Niederösterreich,Bezirk Horn,W. Europe Standard Time,true,1,1,postal_boundary,385
 2094,Zissersdorf,AT,Niederösterreich,Bezirk Waidhofen an der Thaya,W. Europe Standard Time,true,1,1,postal_boundary,4
 2095,Drosendorf,AT,Niederösterreich,Bezirk Horn,W. Europe Standard Time,true,1,1,postal_boundary,9
-2100,Korneuburg,AT,Niederösterreich,Bezirk Korneuburg,W. Europe Standard Time,true,1,1,postal_boundary,2532
-2102,Bisamberg,AT,Niederösterreich,Bezirk Korneuburg,W. Europe Standard Time,true,1,1,postal_boundary,1538
-2103,Langenzersdorf,AT,Niederösterreich,Bezirk Korneuburg,W. Europe Standard Time,true,1,1,postal_boundary,3048
+2100,Korneuburg,AT,Niederösterreich,Bezirk Korneuburg,W. Europe Standard Time,true,1,1,postal_boundary,2531
+2102,Bisamberg,AT,Niederösterreich,Bezirk Korneuburg,W. Europe Standard Time,true,1,1,postal_boundary,1540
+2103,Langenzersdorf,AT,Niederösterreich,Bezirk Korneuburg,W. Europe Standard Time,true,1,1,postal_boundary,3050
 2104,Spillern,AT,Niederösterreich,Bezirk Korneuburg,W. Europe Standard Time,true,1,1,postal_boundary,842
 2105,Oberrohrbach,AT,Niederösterreich,Bezirk Korneuburg,W. Europe Standard Time,true,1,1,postal_boundary,392
 2111,Rückersdorf-Harmannsdorf,AT,Niederösterreich,Bezirk Korneuburg,W. Europe Standard Time,true,1,1,postal_boundary,0
@@ -121,7 +121,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 2223,Hohenruppersdorf,AT,Niederösterreich,Bezirk Gänserndorf,W. Europe Standard Time,true,1,1,postal_boundary,551
 2224,Obersulz,AT,Niederösterreich,Bezirk Gänserndorf,W. Europe Standard Time,true,1,1,postal_boundary,334
 2225,Zistersdorf,AT,Niederösterreich,Bezirk Gänserndorf,W. Europe Standard Time,true,1,1,postal_boundary,2818
-2230,Gänserndorf,AT,Niederösterreich,Bezirk Gänserndorf,W. Europe Standard Time,true,1,1,postal_boundary,3726
+2230,Gänserndorf,AT,Niederösterreich,Bezirk Gänserndorf,W. Europe Standard Time,true,1,1,postal_boundary,3729
 2231,Strasshof an der Nordbahn,AT,Niederösterreich,Bezirk Gänserndorf,W. Europe Standard Time,true,1,1,postal_boundary,5387
 2232,Deutsch Wagram,AT,Niederösterreich,Bezirk Gänserndorf,W. Europe Standard Time,true,1,1,postal_boundary,0
 2241,Schönkirchen,AT,Niederösterreich,Bezirk Gänserndorf,W. Europe Standard Time,true,1,1,postal_boundary,0
@@ -165,8 +165,8 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 2332,Hennersdorf,AT,Niederösterreich,Bezirk Mödling,W. Europe Standard Time,true,1,1,postal_boundary,573
 2333,Leopoldsdorf,AT,Niederösterreich,Bezirk Bruck an der Leitha,W. Europe Standard Time,true,1,1,postal_boundary,2091
 2334,Vösendorf,AT,Niederösterreich,Bezirk Mödling,W. Europe Standard Time,true,1,2,postal_boundary,67
-2340,Mödling,AT,Niederösterreich,Bezirk Mödling,W. Europe Standard Time,true,1,1,postal_boundary,4320
-2344,Maria Enzersdorf,AT,Niederösterreich,Bezirk Mödling,W. Europe Standard Time,true,1,1,postal_boundary,2262
+2340,Mödling,AT,Niederösterreich,Bezirk Mödling,W. Europe Standard Time,true,1,1,postal_boundary,4319
+2344,Maria Enzersdorf,AT,Niederösterreich,Bezirk Mödling,W. Europe Standard Time,true,1,1,postal_boundary,2263
 2345,Brunn am Gebirge,AT,Niederösterreich,Bezirk Mödling,W. Europe Standard Time,true,1,1,postal_boundary,3352
 2351,Wiener Neudorf,AT,Niederösterreich,Bezirk Mödling,W. Europe Standard Time,true,1,1,postal_boundary,1459
 2352,Gumpoldskirchen,AT,Niederösterreich,Bezirk Mödling,W. Europe Standard Time,true,1,1,postal_boundary,1166
@@ -198,7 +198,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 2432,Schwadorf,AT,Niederösterreich,Bezirk Bruck an der Leitha,W. Europe Standard Time,true,1,1,postal_boundary,691
 2433,Margarethen am Moos,AT,Niederösterreich,Bezirk Bruck an der Leitha,W. Europe Standard Time,true,1,1,postal_boundary,592
 2434,Götzendorf an der Leitha,AT,Niederösterreich,Bezirk Bruck an der Leitha,W. Europe Standard Time,true,1,1,postal_boundary,949
-2435,Ebergassing,AT,Niederösterreich,Bezirk Bruck an der Leitha,W. Europe Standard Time,true,1,1,postal_boundary,845
+2435,Ebergassing,AT,Niederösterreich,Bezirk Bruck an der Leitha,W. Europe Standard Time,true,1,1,postal_boundary,846
 2440,Gramatneusiedl,AT,Niederösterreich,Bezirk Bruck an der Leitha,W. Europe Standard Time,true,1,1,postal_boundary,953
 2441,Mitterndorf an der Fischa,AT,Niederösterreich,Bezirk Baden,W. Europe Standard Time,true,1,1,postal_boundary,596
 2442,Unterwaltersdorf,AT,Niederösterreich,Bezirk Baden,W. Europe Standard Time,true,1,1,postal_boundary,907
@@ -322,7 +322,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 2881,Trattenbach,AT,Niederösterreich,Bezirk Neunkirchen,W. Europe Standard Time,true,1,1,postal_boundary,245
 3001,Mauerbach,AT,Niederösterreich,Bezirk St. Pölten,W. Europe Standard Time,true,1,1,postal_boundary,1508
 3002,Purkersdorf,AT,Niederösterreich,Bezirk St. Pölten,W. Europe Standard Time,true,1,1,postal_boundary,1869
-3003,Gablitz,AT,Niederösterreich,Bezirk St. Pölten,W. Europe Standard Time,true,1,1,postal_boundary,2191
+3003,Gablitz,AT,Niederösterreich,Bezirk St. Pölten,W. Europe Standard Time,true,1,1,postal_boundary,2192
 3004,Ried am Riederberg,AT,Niederösterreich,Bezirk Tulln,W. Europe Standard Time,true,1,1,postal_boundary,150
 3011,Untertullnerbach,AT,Niederösterreich,Bezirk St. Pölten,W. Europe Standard Time,true,1,1,postal_boundary,149
 3012,Wolfsgraben,AT,Niederösterreich,Bezirk St. Pölten,W. Europe Standard Time,true,1,1,postal_boundary,878
@@ -332,7 +332,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 3032,Eichgraben,AT,Niederösterreich,Bezirk St. Pölten,W. Europe Standard Time,true,1,1,postal_boundary,2477
 3033,Altlengbach,AT,Niederösterreich,Bezirk St. Pölten,W. Europe Standard Time,true,1,1,postal_boundary,1333
 3034,Maria Anzbach,AT,Niederösterreich,Bezirk St. Pölten,W. Europe Standard Time,true,1,1,postal_boundary,765
-3040,Neulengbach,AT,Niederösterreich,Bezirk St. Pölten,W. Europe Standard Time,true,1,1,postal_boundary,2191
+3040,Neulengbach,AT,Niederösterreich,Bezirk St. Pölten,W. Europe Standard Time,true,1,1,postal_boundary,2192
 3041,Asperhofen,AT,Niederösterreich,Bezirk St. Pölten,W. Europe Standard Time,true,1,1,postal_boundary,415
 3042,Würmla,AT,Niederösterreich,Bezirk Tulln,W. Europe Standard Time,true,1,1,postal_boundary,557
 3051,St. Christophen,AT,Niederösterreich,Bezirk St. Pölten,W. Europe Standard Time,true,1,1,postal_boundary,207
@@ -372,7 +372,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 3161,St. Veit an der Gölsen,AT,Niederösterreich,Bezirk Lilienfeld,W. Europe Standard Time,true,1,1,postal_boundary,1017
 3162,Rainfeld,AT,Niederösterreich,Bezirk Lilienfeld,W. Europe Standard Time,true,1,1,postal_boundary,1
 3163,Rohrbach,AT,Niederösterreich,Bezirk Lilienfeld,W. Europe Standard Time,true,1,1,postal_boundary,0
-3170,Hainfeld,AT,Niederösterreich,Bezirk Lilienfeld,W. Europe Standard Time,true,1,1,postal_boundary,1186
+3170,Hainfeld,AT,Niederösterreich,Bezirk Lilienfeld,W. Europe Standard Time,true,1,1,postal_boundary,1188
 3171,Kleinzell-Salzerbad,AT,Niederösterreich,Bezirk Lilienfeld,W. Europe Standard Time,true,1,1,postal_boundary,0
 3172,Ramsau,AT,Niederösterreich,Bezirk Lilienfeld,W. Europe Standard Time,true,1,1,postal_boundary,367
 3180,Lilienfeld,AT,Niederösterreich,Bezirk Lilienfeld,W. Europe Standard Time,true,1,1,postal_boundary,927
@@ -381,11 +381,11 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 3192,Hohenberg,AT,Niederösterreich,Bezirk Lilienfeld,W. Europe Standard Time,true,1,1,postal_boundary,620
 3193,St. Aegyd am Neuwalde,AT,Niederösterreich,Bezirk Lilienfeld,W. Europe Standard Time,true,1,1,postal_boundary,79
 3195,Kernhof,AT,Niederösterreich,Bezirk Lilienfeld,W. Europe Standard Time,true,1,1,postal_boundary,12
-3200,Ober-Grafendorf,AT,Niederösterreich,Bezirk St. Pölten,W. Europe Standard Time,true,1,1,postal_boundary,1293
+3200,Ober-Grafendorf,AT,Niederösterreich,Bezirk St. Pölten,W. Europe Standard Time,true,1,1,postal_boundary,1317
 3202,Hofstetten,AT,Niederösterreich,Bezirk St. Pölten,W. Europe Standard Time,true,1,1,postal_boundary,1
-3203,Rabenstein an der Pielach,AT,Niederösterreich,Bezirk St. Pölten,W. Europe Standard Time,true,1,1,postal_boundary,883
-3204,Kirchberg an der Pielach,AT,Niederösterreich,Bezirk St. Pölten,W. Europe Standard Time,true,1,1,postal_boundary,1085
-3205,Weinburg,AT,Niederösterreich,Bezirk St. Pölten,W. Europe Standard Time,true,1,1,postal_boundary,438
+3203,Rabenstein an der Pielach,AT,Niederösterreich,Bezirk St. Pölten,W. Europe Standard Time,true,1,1,postal_boundary,890
+3204,Kirchberg an der Pielach,AT,Niederösterreich,Bezirk St. Pölten,W. Europe Standard Time,true,1,1,postal_boundary,1086
+3205,Weinburg,AT,Niederösterreich,Bezirk St. Pölten,W. Europe Standard Time,true,1,1,postal_boundary,440
 3211,Loich,AT,Niederösterreich,Bezirk St. Pölten,W. Europe Standard Time,true,1,1,postal_boundary,238
 3212,Schwarzenbach an der Pielach,AT,Niederösterreich,Bezirk St. Pölten,W. Europe Standard Time,true,1,1,postal_boundary,180
 3213,Frankenfels,AT,Niederösterreich,Bezirk St. Pölten,W. Europe Standard Time,true,1,1,postal_boundary,646
@@ -411,7 +411,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 3262,Wang,AT,Niederösterreich,Bezirk Scheibbs,W. Europe Standard Time,true,1,1,postal_boundary,362
 3263,Randegg,AT,Niederösterreich,Bezirk Scheibbs,W. Europe Standard Time,true,1,1,postal_boundary,589
 3264,Gresten,AT,Niederösterreich,Bezirk Scheibbs,W. Europe Standard Time,true,1,1,postal_boundary,737
-3270,Scheibbs,AT,Niederösterreich,Bezirk Scheibbs,W. Europe Standard Time,true,1,1,postal_boundary,1443
+3270,Scheibbs,AT,Niederösterreich,Bezirk Scheibbs,W. Europe Standard Time,true,1,1,postal_boundary,1445
 3281,Oberndorf an der Melk,AT,Niederösterreich,Bezirk Scheibbs,W. Europe Standard Time,true,1,1,postal_boundary,883
 3282,St. Georgen an der Leys,AT,Niederösterreich,Bezirk Scheibbs,W. Europe Standard Time,true,1,1,postal_boundary,377
 3283,St. Anton an der Jeßnitz,AT,Niederösterreich,Bezirk Scheibbs,W. Europe Standard Time,true,1,1,postal_boundary,376
@@ -436,7 +436,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 3333,Böhlerwerk,AT,Niederösterreich,Bezirk Amstetten,W. Europe Standard Time,true,1,1,postal_boundary,226
 3334,Gaflenz,AT,Oberösterreich,Bezirk Steyr-Land,W. Europe Standard Time,true,1,1,postal_boundary,458
 3335,Weyer,AT,Oberösterreich,Bezirk Steyr-Land,W. Europe Standard Time,true,1,1,postal_boundary,1107
-3340,Waidhofen an der Ybbs,AT,Niederösterreich,Waidhofen an der Ybbs,W. Europe Standard Time,true,1,1,postal_boundary,3944
+3340,Waidhofen an der Ybbs,AT,Niederösterreich,Waidhofen an der Ybbs,W. Europe Standard Time,true,1,1,postal_boundary,3945
 3341,Ybbsitz,AT,Niederösterreich,Bezirk Amstetten,W. Europe Standard Time,true,1,1,postal_boundary,1187
 3342,Opponitz,AT,Niederösterreich,Bezirk Amstetten,W. Europe Standard Time,true,1,1,postal_boundary,286
 3343,Hollenstein an der Ybbs,AT,Niederösterreich,Bezirk Amstetten,W. Europe Standard Time,true,1,1,postal_boundary,699
@@ -472,7 +472,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 3392,Dunkelsteinerwald,AT,Niederösterreich,Bezirk Melk,W. Europe Standard Time,true,1,1,postal_boundary,296
 3393,Matzleinsdorf,AT,Niederösterreich,Bezirk Melk,W. Europe Standard Time,true,1,1,postal_boundary,0
 3394,Schönbühel-Aggsbach,AT,Niederösterreich,Bezirk Melk,W. Europe Standard Time,true,1,1,postal_boundary,10
-3400,Klosterneuburg,AT,Niederösterreich,Bezirk Tulln,W. Europe Standard Time,true,1,1,postal_boundary,8392
+3400,Klosterneuburg,AT,Niederösterreich,Bezirk Tulln,W. Europe Standard Time,true,1,1,postal_boundary,8695
 3413,Hintersdorf,AT,Niederösterreich,Bezirk Tulln,W. Europe Standard Time,true,1,1,postal_boundary,358
 3420,Kritzendorf,AT,Niederösterreich,Bezirk Tulln,W. Europe Standard Time,true,1,1,postal_boundary,1260
 3421,Höflein an der Donau,AT,Niederösterreich,Bezirk Tulln,W. Europe Standard Time,true,1,1,postal_boundary,541
@@ -505,7 +505,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 3483,Feuersbrunn,AT,Niederösterreich,Bezirk Tulln,W. Europe Standard Time,true,1,1,postal_boundary,282
 3484,Grafenwörth,AT,Niederösterreich,Bezirk Tulln,W. Europe Standard Time,true,1,1,postal_boundary,858
 3485,Haitzendorf,AT,Niederösterreich,Bezirk Krems,W. Europe Standard Time,true,1,1,postal_boundary,168
-3491,Straß im Straßertale,AT,Niederösterreich,Bezirk Krems,W. Europe Standard Time,true,1,1,postal_boundary,623
+3491,Straß im Straßertale,AT,Niederösterreich,Bezirk Krems,W. Europe Standard Time,true,1,1,postal_boundary,624
 3492,Etsdorf am Kamp,AT,Niederösterreich,Bezirk Krems,W. Europe Standard Time,true,1,1,postal_boundary,447
 3493,Hadersdorf am Kamp,AT,Niederösterreich,Bezirk Krems,W. Europe Standard Time,true,1,1,postal_boundary,103
 3494,Gedersdorf,AT,Niederösterreich,Bezirk Krems,W. Europe Standard Time,true,1,1,postal_boundary,315
@@ -611,7 +611,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 3824,Großau,AT,Niederösterreich,Bezirk Waidhofen an der Thaya,W. Europe Standard Time,true,1,1,postal_boundary,0
 3830,Waidhofen an der Thaya,AT,Niederösterreich,Bezirk Waidhofen an der Thaya,W. Europe Standard Time,true,1,1,postal_boundary,2273
 3834,Pfaffenschlag bei Waidhofen an der Thaya,AT,Niederösterreich,Bezirk Waidhofen an der Thaya,W. Europe Standard Time,true,1,1,postal_boundary,1
-3841,Windigsteig,AT,Niederösterreich,Bezirk Waidhofen an der Thaya,W. Europe Standard Time,true,1,1,postal_boundary,428
+3841,Windigsteig,AT,Niederösterreich,Bezirk Waidhofen an der Thaya,W. Europe Standard Time,true,1,1,postal_boundary,430
 3842,Thaya,AT,Niederösterreich,Bezirk Waidhofen an der Thaya,W. Europe Standard Time,true,1,1,postal_boundary,502
 3843,Dobersberg,AT,Niederösterreich,Bezirk Waidhofen an der Thaya,W. Europe Standard Time,true,1,1,postal_boundary,674
 3844,Waldkirchen an der Thaya,AT,Niederösterreich,Bezirk Waidhofen an der Thaya,W. Europe Standard Time,true,1,1,postal_boundary,303
@@ -628,7 +628,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 3900,Schwarzenau,AT,Niederösterreich,Bezirk Zwettl,W. Europe Standard Time,true,1,1,postal_boundary,708
 3902,Vitis,AT,Niederösterreich,Bezirk Waidhofen an der Thaya,W. Europe Standard Time,true,1,1,postal_boundary,1179
 3903,Echsenbach,AT,Niederösterreich,Bezirk Zwettl,W. Europe Standard Time,true,1,1,postal_boundary,514
-3910,Zwettl,AT,Niederösterreich,Bezirk Zwettl,W. Europe Standard Time,true,1,1,postal_boundary,1481
+3910,Zwettl,AT,Niederösterreich,Bezirk Zwettl,W. Europe Standard Time,true,1,1,postal_boundary,1482
 3911,Rappottenstein,AT,Niederösterreich,Bezirk Zwettl,W. Europe Standard Time,true,1,1,postal_boundary,753
 3912,Grafenschlag,AT,Niederösterreich,Bezirk Zwettl,W. Europe Standard Time,true,1,1,postal_boundary,349
 3913,Großgöttfritz,AT,Niederösterreich,Bezirk Zwettl,W. Europe Standard Time,true,1,1,postal_boundary,519
@@ -639,20 +639,20 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 3923,Jagenbach,AT,Niederösterreich,Bezirk Gmünd,W. Europe Standard Time,true,1,1,postal_boundary,34
 3924,Rosenau Schloß,AT,Niederösterreich,Bezirk Zwettl,W. Europe Standard Time,true,1,1,postal_boundary,0
 3925,Arbesbach,AT,Niederösterreich,Bezirk Zwettl,W. Europe Standard Time,true,1,1,postal_boundary,523
-3931,Schweiggers,AT,Niederösterreich,Bezirk Zwettl,W. Europe Standard Time,true,1,1,postal_boundary,771
-3932,Kirchberg am Walde,AT,Niederösterreich,Bezirk Gmünd,W. Europe Standard Time,true,1,1,postal_boundary,624
+3931,Schweiggers,AT,Niederösterreich,Bezirk Zwettl,W. Europe Standard Time,true,1,1,postal_boundary,772
+3932,Kirchberg am Walde,AT,Niederösterreich,Bezirk Gmünd,W. Europe Standard Time,true,1,1,postal_boundary,623
 3942,Hirschbach,AT,Niederösterreich,Bezirk Gmünd,W. Europe Standard Time,true,1,1,postal_boundary,304
 3943,Schrems,AT,Niederösterreich,Bezirk Gmünd,W. Europe Standard Time,true,1,1,postal_boundary,1951
 3944,Pürbach,AT,Niederösterreich,Bezirk Gmünd,W. Europe Standard Time,true,1,1,postal_boundary,0
 3945,Hoheneich,AT,Niederösterreich,Bezirk Gmünd,W. Europe Standard Time,true,1,1,postal_boundary,717
-3950,Gmünd,AT,Niederösterreich,Bezirk Gmünd,W. Europe Standard Time,true,1,1,postal_boundary,2009
+3950,Gmünd,AT,Niederösterreich,Bezirk Gmünd,W. Europe Standard Time,true,1,1,postal_boundary,2010
 3961,Waldenstein,AT,Niederösterreich,Bezirk Gmünd,W. Europe Standard Time,true,1,1,postal_boundary,585
 3962,Heinrichs bei Weitra,AT,Niederösterreich,Bezirk Gmünd,W. Europe Standard Time,true,1,1,postal_boundary,0
 3970,Weitra,AT,Niederösterreich,Bezirk Gmünd,W. Europe Standard Time,true,1,1,postal_boundary,1427
 3971,St. Martin,AT,Niederösterreich,Bezirk Gmünd,W. Europe Standard Time,true,1,1,postal_boundary,438
 3972,Bad Großpertholz,AT,Niederösterreich,Bezirk Gmünd,W. Europe Standard Time,true,1,1,postal_boundary,555
 3973,Karlstift,AT,Niederösterreich,Bezirk Gmünd,W. Europe Standard Time,true,1,1,postal_boundary,1
-4020,Linz,AT,Oberösterreich,Linz,W. Europe Standard Time,true,1,1,postal_boundary,12335
+4020,Linz,AT,Oberösterreich,Linz,W. Europe Standard Time,true,1,1,postal_boundary,12443
 4030,Linz,AT,Oberösterreich,Linz,W. Europe Standard Time,true,1,2,postal_boundary,7114
 4040,Linz,AT,Oberösterreich,Linz,W. Europe Standard Time,true,1,3,postal_boundary,6714
 4048,Puchenau,AT,Oberösterreich,Bezirk Urfahr-Umgebung,W. Europe Standard Time,true,1,1,postal_boundary,1537
@@ -660,12 +660,12 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 4052,Ansfelden,AT,Oberösterreich,Bezirk Linz-Land,W. Europe Standard Time,true,1,1,postal_boundary,1836
 4053,Haid,AT,Oberösterreich,Bezirk Linz-Land,W. Europe Standard Time,true,1,1,postal_boundary,14
 4055,Pucking,AT,Oberösterreich,Bezirk Linz-Land,W. Europe Standard Time,true,1,1,postal_boundary,1263
-4060,Leonding,AT,Oberösterreich,Bezirk Linz-Land,W. Europe Standard Time,true,1,1,postal_boundary,5322
-4061,Pasching,AT,Oberösterreich,Bezirk Linz-Land,W. Europe Standard Time,true,1,1,postal_boundary,2076
+4060,Leonding,AT,Oberösterreich,Bezirk Linz-Land,W. Europe Standard Time,true,1,1,postal_boundary,5477
+4061,Pasching,AT,Oberösterreich,Bezirk Linz-Land,W. Europe Standard Time,true,1,1,postal_boundary,2079
 4062,Thening,AT,Oberösterreich,Bezirk Linz-Land,W. Europe Standard Time,true,1,1,postal_boundary,0
 4063,Hörsching,AT,Oberösterreich,Bezirk Linz-Land,W. Europe Standard Time,true,1,1,postal_boundary,1994
 4064,Oftering,AT,Oberösterreich,Bezirk Linz-Land,W. Europe Standard Time,true,1,1,postal_boundary,761
-4070,Eferding,AT,Oberösterreich,Bezirk Eferding,W. Europe Standard Time,true,1,1,postal_boundary,833
+4070,Eferding,AT,Oberösterreich,Bezirk Eferding,W. Europe Standard Time,true,1,1,postal_boundary,893
 4072,Alkoven,AT,Oberösterreich,Bezirk Eferding,W. Europe Standard Time,true,1,1,postal_boundary,2049
 4073,Wilhering,AT,Oberösterreich,Bezirk Linz-Land,W. Europe Standard Time,true,1,1,postal_boundary,2005
 4074,Stroheim,AT,Oberösterreich,Bezirk Eferding,W. Europe Standard Time,true,1,1,postal_boundary,524
@@ -720,8 +720,8 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 4181,Oberneukirchen,AT,Oberösterreich,Bezirk Urfahr-Umgebung,W. Europe Standard Time,true,1,1,postal_boundary,710
 4182,Waxenberg,AT,Oberösterreich,Bezirk Rohrbach,W. Europe Standard Time,true,1,1,postal_boundary,0
 4182,Waxenberg,AT,Oberösterreich,Bezirk Urfahr-Umgebung,W. Europe Standard Time,false,2,1,postal_boundary,0
-4183,Traberg,AT,Oberösterreich,Bezirk Rohrbach,W. Europe Standard Time,true,1,1,postal_boundary,2
-4184,Helfenberg,AT,Oberösterreich,Bezirk Rohrbach,W. Europe Standard Time,true,1,1,postal_boundary,478
+4183,Traberg,AT,Oberösterreich,Bezirk Urfahr-Umgebung,W. Europe Standard Time,true,1,1,postal_boundary,1
+4184,Helfenberg,AT,Oberösterreich,Bezirk Rohrbach,W. Europe Standard Time,true,1,1,postal_boundary,491
 4190,Bad Leonfelden,AT,Oberösterreich,Bezirk Urfahr-Umgebung,W. Europe Standard Time,true,1,1,postal_boundary,1285
 4191,Vorderweißenbach,AT,Oberösterreich,Bezirk Urfahr-Umgebung,W. Europe Standard Time,true,1,1,postal_boundary,580
 4192,Schenkenfelden,AT,Oberösterreich,Bezirk Urfahr-Umgebung,W. Europe Standard Time,true,1,1,postal_boundary,590
@@ -763,7 +763,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 4291,Lasberg,AT,Oberösterreich,Bezirk Freistadt,W. Europe Standard Time,true,1,1,postal_boundary,645
 4292,Kefermarkt,AT,Oberösterreich,Bezirk Freistadt,W. Europe Standard Time,true,1,1,postal_boundary,549
 4293,Gutau,AT,Oberösterreich,Bezirk Freistadt,W. Europe Standard Time,true,1,1,postal_boundary,822
-4294,St. Leonhard bei Freistadt,AT,Oberösterreich,Bezirk Freistadt,W. Europe Standard Time,true,1,1,postal_boundary,516
+4294,St. Leonhard bei Freistadt,AT,Oberösterreich,Bezirk Freistadt,W. Europe Standard Time,true,1,1,postal_boundary,521
 4300,St. Valentin,AT,Niederösterreich,Bezirk Amstetten,W. Europe Standard Time,true,1,1,postal_boundary,1915
 4303,St. Pantaleon,AT,Niederösterreich,Bezirk Amstetten,W. Europe Standard Time,true,1,1,postal_boundary,0
 4310,Mauthausen,AT,Oberösterreich,Bezirk Perg,W. Europe Standard Time,true,1,1,postal_boundary,1253
@@ -790,7 +790,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 4382,Sarmingstein,AT,Oberösterreich,Bezirk Perg,W. Europe Standard Time,true,1,1,postal_boundary,0
 4391,Waldhausen im Strudengau,AT,Oberösterreich,Bezirk Perg,W. Europe Standard Time,true,1,1,postal_boundary,814
 4392,Dorfstetten,AT,Niederösterreich,Bezirk Melk,W. Europe Standard Time,true,1,1,postal_boundary,231
-4400,Steyr,AT,Oberösterreich,Steyr,W. Europe Standard Time,true,1,1,postal_boundary,6191
+4400,Steyr,AT,Oberösterreich,Steyr,W. Europe Standard Time,true,1,1,postal_boundary,6190
 4407,Steyr-Gleink,AT,Oberösterreich,Steyr,W. Europe Standard Time,true,1,1,postal_boundary,21
 4421,Aschach an der Steyr,AT,Oberösterreich,Bezirk Steyr-Land,W. Europe Standard Time,true,1,1,postal_boundary,830
 4431,Haidershofen,AT,Niederösterreich,Bezirk Amstetten,W. Europe Standard Time,true,1,1,postal_boundary,1229
@@ -863,7 +863,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 4623,Gunskirchen,AT,Oberösterreich,Bezirk Wels-Land,W. Europe Standard Time,true,1,1,postal_boundary,2108
 4624,Pennewang,AT,Oberösterreich,Bezirk Wels-Land,W. Europe Standard Time,true,1,1,postal_boundary,346
 4625,Offenhausen,AT,Oberösterreich,Bezirk Wels-Land,W. Europe Standard Time,true,1,1,postal_boundary,559
-4631,Krenglbach,AT,Oberösterreich,Bezirk Wels-Land,W. Europe Standard Time,true,1,1,postal_boundary,1355
+4631,Krenglbach,AT,Oberösterreich,Bezirk Wels-Land,W. Europe Standard Time,true,1,1,postal_boundary,1357
 4632,Pichl bei Wels,AT,Oberösterreich,Bezirk Wels-Land,W. Europe Standard Time,true,1,1,postal_boundary,1007
 4633,Kematen am Innbach,AT,Oberösterreich,Bezirk Grieskirchen,W. Europe Standard Time,true,1,1,postal_boundary,480
 4641,Steinhaus,AT,Oberösterreich,Bezirk Wels-Land,W. Europe Standard Time,true,1,1,postal_boundary,838
@@ -876,8 +876,8 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 4652,Steinerkirchen an der Traun,AT,Oberösterreich,Bezirk Wels-Land,W. Europe Standard Time,true,1,1,postal_boundary,731
 4653,Eberstalzell,AT,Oberösterreich,Bezirk Wels-Land,W. Europe Standard Time,true,1,1,postal_boundary,855
 4654,Bad Wimsbach-Neydharting,AT,Oberösterreich,Bezirk Wels-Land,W. Europe Standard Time,true,1,1,postal_boundary,884
-4655,Vorchdorf,AT,Oberösterreich,Bezirk Gmunden,W. Europe Standard Time,true,1,1,postal_boundary,2441
-4656,Kirchham,AT,Oberösterreich,Bezirk Gmunden,W. Europe Standard Time,true,1,1,postal_boundary,768
+4655,Vorchdorf,AT,Oberösterreich,Bezirk Gmunden,W. Europe Standard Time,true,1,1,postal_boundary,2446
+4656,Kirchham,AT,Oberösterreich,Bezirk Gmunden,W. Europe Standard Time,true,1,1,postal_boundary,799
 4661,Roitham am Traunfall,AT,Oberösterreich,Bezirk Gmunden,W. Europe Standard Time,true,1,1,postal_boundary,687
 4662,Steyrermühl,AT,Oberösterreich,Bezirk Gmunden,W. Europe Standard Time,true,1,1,postal_boundary,0
 4663,Laakirchen,AT,Oberösterreich,Bezirk Gmunden,W. Europe Standard Time,true,1,1,postal_boundary,1564
@@ -947,7 +947,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 4800,Attnang-Puchheim,AT,Oberösterreich,Bezirk Vöcklabruck,W. Europe Standard Time,true,1,1,postal_boundary,2198
 4801,Traunkirchen,AT,Oberösterreich,Bezirk Gmunden,W. Europe Standard Time,true,1,1,postal_boundary,798
 4802,Ebensee,AT,Oberösterreich,Bezirk Gmunden,W. Europe Standard Time,true,1,1,postal_boundary,1122
-4810,Gmunden,AT,Oberösterreich,Bezirk Gmunden,W. Europe Standard Time,true,1,1,postal_boundary,3315
+4810,Gmunden,AT,Oberösterreich,Bezirk Gmunden,W. Europe Standard Time,true,1,1,postal_boundary,3317
 4812,Pinsdorf,AT,Oberösterreich,Bezirk Gmunden,W. Europe Standard Time,true,1,1,postal_boundary,1323
 4813,Altmünster,AT,Oberösterreich,Bezirk Gmunden,W. Europe Standard Time,true,1,1,postal_boundary,1988
 4814,Neukirchen,AT,Oberösterreich,Bezirk Gmunden,W. Europe Standard Time,true,1,1,postal_boundary,0
@@ -961,7 +961,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 4825,Gosau-Hintertal,AT,Oberösterreich,Bezirk Gmunden,W. Europe Standard Time,true,1,1,postal_boundary,0
 4830,Hallstatt,AT,Oberösterreich,Bezirk Gmunden,W. Europe Standard Time,true,1,1,postal_boundary,391
 4831,Obertraun,AT,Oberösterreich,Bezirk Gmunden,W. Europe Standard Time,true,1,1,postal_boundary,477
-4840,Vöcklabruck,AT,Oberösterreich,Bezirk Vöcklabruck,W. Europe Standard Time,true,1,1,postal_boundary,2848
+4840,Vöcklabruck,AT,Oberösterreich,Bezirk Vöcklabruck,W. Europe Standard Time,true,1,1,postal_boundary,2849
 4841,Ungenach,AT,Oberösterreich,Bezirk Vöcklabruck,W. Europe Standard Time,true,1,1,postal_boundary,496
 4842,Zell am Pettenfirst,AT,Oberösterreich,Bezirk Vöcklabruck,W. Europe Standard Time,true,1,1,postal_boundary,424
 4843,Ampflwang,AT,Oberösterreich,Bezirk Vöcklabruck,W. Europe Standard Time,true,1,1,postal_boundary,3
@@ -1009,7 +1009,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 4926,St. Marienkirchen am Hausruck,AT,Oberösterreich,Bezirk Ried,W. Europe Standard Time,true,1,1,postal_boundary,284
 4931,Mettmach,AT,Oberösterreich,Bezirk Ried,W. Europe Standard Time,true,1,1,postal_boundary,925
 4932,Kirchheim im Innkreis,AT,Oberösterreich,Bezirk Ried,W. Europe Standard Time,true,1,1,postal_boundary,262
-4933,Wildenau,AT,Oberösterreich,Bezirk Braunau,W. Europe Standard Time,true,1,1,postal_boundary,3
+4933,Wildenau,AT,Oberösterreich,Bezirk Braunau,W. Europe Standard Time,true,1,1,postal_boundary,0
 4941,Mehrnbach,AT,Oberösterreich,Bezirk Ried,W. Europe Standard Time,true,1,1,postal_boundary,848
 4942,Gurten,AT,Oberösterreich,Bezirk Ried,W. Europe Standard Time,true,1,1,postal_boundary,424
 4943,Geinberg,AT,Oberösterreich,Bezirk Ried,W. Europe Standard Time,true,1,1,postal_boundary,503
@@ -1030,14 +1030,14 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 4982,Obernberg am Inn,AT,Oberösterreich,Bezirk Ried,W. Europe Standard Time,true,1,1,postal_boundary,569
 4983,St. Georgen bei Obernberg am Inn,AT,Oberösterreich,Bezirk Ried,W. Europe Standard Time,true,1,1,postal_boundary,191
 4984,Weilbach,AT,Oberösterreich,Bezirk Ried,W. Europe Standard Time,true,1,1,postal_boundary,224
-5020,Salzburg,AT,Salzburg,Salzburg,W. Europe Standard Time,true,1,1,postal_boundary,21356
+5020,Salzburg,AT,Salzburg,Salzburg,W. Europe Standard Time,true,1,1,postal_boundary,21368
 5023,Salzburg-Gnigl,AT,Salzburg,Salzburg,W. Europe Standard Time,true,1,1,postal_boundary,31
 5026,Salzburg-Aigen,AT,Salzburg,Salzburg,W. Europe Standard Time,true,1,1,postal_boundary,2
 5061,Elsbethen-Glasenbach,AT,Salzburg,Bezirk Salzburg-Umgebung,W. Europe Standard Time,true,1,1,postal_boundary,0
 5061,Elsbethen-Glasenbach,AT,Salzburg,Salzburg,W. Europe Standard Time,false,2,1,postal_boundary,0
 5071,Wals,AT,Salzburg,Bezirk Salzburg-Umgebung,W. Europe Standard Time,true,1,1,postal_boundary,3
 5081,Anif,AT,Salzburg,Bezirk Salzburg-Umgebung,W. Europe Standard Time,true,1,1,postal_boundary,1087
-5082,Grödig,AT,Salzburg,Bezirk Salzburg-Umgebung,W. Europe Standard Time,true,1,1,postal_boundary,1239
+5082,Grödig,AT,Salzburg,Bezirk Salzburg-Umgebung,W. Europe Standard Time,true,1,1,postal_boundary,1241
 5083,Gartenau-St. Leonhard,AT,Salzburg,Bezirk Hallein,W. Europe Standard Time,true,1,1,postal_boundary,0
 5083,Gartenau-St. Leonhard,AT,Salzburg,Bezirk Salzburg-Umgebung,W. Europe Standard Time,false,2,1,postal_boundary,0
 5084,Großgmain,AT,Salzburg,Bezirk Salzburg-Umgebung,W. Europe Standard Time,true,1,1,postal_boundary,659
@@ -1052,7 +1052,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 5112,Lamprechtshausen,AT,Salzburg,Bezirk Salzburg-Umgebung,W. Europe Standard Time,true,1,1,postal_boundary,1208
 5113,St. Georgen bei Salzburg,AT,Salzburg,Bezirk Salzburg-Umgebung,W. Europe Standard Time,true,1,1,postal_boundary,0
 5114,Göming,AT,Salzburg,Bezirk Salzburg-Umgebung,W. Europe Standard Time,true,1,1,postal_boundary,174
-5120,St. Pantaleon,AT,Oberösterreich,Bezirk Braunau,W. Europe Standard Time,true,1,1,postal_boundary,936
+5120,St. Pantaleon,AT,Oberösterreich,Bezirk Braunau,W. Europe Standard Time,true,1,1,postal_boundary,1030
 5121,Ostermiething,AT,Oberösterreich,Bezirk Braunau,W. Europe Standard Time,true,1,1,postal_boundary,1175
 5122,Ach,AT,Oberösterreich,Bezirk Braunau,W. Europe Standard Time,true,1,1,postal_boundary,0
 5123,Überackern,AT,Oberösterreich,Bezirk Braunau,W. Europe Standard Time,true,1,1,postal_boundary,311
@@ -1064,7 +1064,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 5141,Moosdorf,AT,Oberösterreich,Bezirk Braunau,W. Europe Standard Time,true,1,1,postal_boundary,600
 5142,Eggelsberg,AT,Oberösterreich,Bezirk Braunau,W. Europe Standard Time,true,1,1,postal_boundary,889
 5143,Feldkirchen bei Mattighofen,AT,Oberösterreich,Bezirk Braunau,W. Europe Standard Time,true,1,1,postal_boundary,783
-5144,Handenberg,AT,Oberösterreich,Bezirk Braunau,W. Europe Standard Time,true,1,1,postal_boundary,650
+5144,Handenberg,AT,Oberösterreich,Bezirk Braunau,W. Europe Standard Time,true,1,1,postal_boundary,647
 5145,Neukirchen an der Enknach,AT,Oberösterreich,Bezirk Braunau,W. Europe Standard Time,true,1,1,postal_boundary,792
 5151,Nußdorf am Haunsberg,AT,Salzburg,Bezirk Salzburg-Umgebung,W. Europe Standard Time,true,1,1,postal_boundary,761
 5152,Michaelbeuern,AT,Salzburg,Bezirk Salzburg-Umgebung,W. Europe Standard Time,true,1,1,postal_boundary,103
@@ -1081,7 +1081,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 5205,Schleedorf,AT,Salzburg,Bezirk Salzburg-Umgebung,W. Europe Standard Time,true,1,1,postal_boundary,90
 5211,Friedburg,AT,Oberösterreich,Bezirk Braunau,W. Europe Standard Time,true,1,1,postal_boundary,88
 5212,Schneegattern,AT,Oberösterreich,Bezirk Braunau,W. Europe Standard Time,true,1,1,postal_boundary,19
-5221,Lochen am See,AT,Oberösterreich,Bezirk Braunau,W. Europe Standard Time,true,1,1,postal_boundary,1234
+5221,Lochen am See,AT,Oberösterreich,Bezirk Braunau,W. Europe Standard Time,true,1,1,postal_boundary,1328
 5222,Munderfing,AT,Oberösterreich,Bezirk Braunau,W. Europe Standard Time,true,1,1,postal_boundary,1031
 5223,Pfaffstätt,AT,Oberösterreich,Bezirk Braunau,W. Europe Standard Time,true,1,1,postal_boundary,466
 5224,Auerbach,AT,Oberösterreich,Bezirk Braunau,W. Europe Standard Time,true,1,1,postal_boundary,278
@@ -1092,7 +1092,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 5233,Pischelsdorf am Engelbach,AT,Oberösterreich,Bezirk Braunau,W. Europe Standard Time,true,1,1,postal_boundary,675
 5241,Maria Schmolln,AT,Oberösterreich,Bezirk Braunau,W. Europe Standard Time,true,1,1,postal_boundary,449
 5242,St. Johann am Walde,AT,Oberösterreich,Bezirk Braunau,W. Europe Standard Time,true,1,1,postal_boundary,679
-5251,Höhnhart,AT,Oberösterreich,Bezirk Braunau,W. Europe Standard Time,true,1,1,postal_boundary,561
+5251,Höhnhart,AT,Oberösterreich,Bezirk Braunau,W. Europe Standard Time,true,1,1,postal_boundary,560
 5252,Aspach,AT,Oberösterreich,Bezirk Braunau,W. Europe Standard Time,true,1,1,postal_boundary,443
 5261,Uttendorf,AT,Oberösterreich,Bezirk Braunau,W. Europe Standard Time,true,1,1,postal_boundary,302
 5270,Mauerkirchen,AT,Oberösterreich,Bezirk Braunau,W. Europe Standard Time,true,1,1,postal_boundary,820
@@ -1156,7 +1156,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 5573,Weißpriach,AT,Salzburg,Bezirk Tamsweg,W. Europe Standard Time,true,1,1,postal_boundary,179
 5574,Göriach,AT,Salzburg,Bezirk Tamsweg,W. Europe Standard Time,true,1,1,postal_boundary,135
 5575,Lessach,AT,Salzburg,Bezirk Tamsweg,W. Europe Standard Time,true,1,1,postal_boundary,198
-5580,Tamsweg,AT,Salzburg,Bezirk Tamsweg,W. Europe Standard Time,true,1,1,postal_boundary,1390
+5580,Tamsweg,AT,Salzburg,Bezirk Tamsweg,W. Europe Standard Time,true,1,1,postal_boundary,1391
 5581,St. Margarethen im Lungau,AT,Salzburg,Bezirk Tamsweg,W. Europe Standard Time,true,1,1,postal_boundary,0
 5582,St. Michael im Lungau,AT,Salzburg,Bezirk Tamsweg,W. Europe Standard Time,true,1,1,postal_boundary,1
 5583,Muhr,AT,Salzburg,Bezirk Tamsweg,W. Europe Standard Time,true,1,1,postal_boundary,203
@@ -1202,7 +1202,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 5760,Saalfelden am Steinernen Meer,AT,Salzburg,Bezirk Zell am See,W. Europe Standard Time,true,1,1,postal_boundary,3924
 5761,Maria Alm am Steinernen Meer,AT,Salzburg,Bezirk Zell am See,W. Europe Standard Time,true,1,1,postal_boundary,1299
 5771,Leogang,AT,Salzburg,Bezirk Zell am See,W. Europe Standard Time,true,1,1,postal_boundary,1242
-6020,Innsbruck,AT,Tirol,Innsbruck,W. Europe Standard Time,true,1,1,postal_boundary,14590
+6020,Innsbruck,AT,Tirol,Innsbruck,W. Europe Standard Time,true,1,1,postal_boundary,14603
 6060,Hall in Tirol,AT,Tirol,Bezirk Innsbruck-Land,W. Europe Standard Time,true,1,1,postal_boundary,2244
 6063,Rum,AT,Tirol,Bezirk Innsbruck-Land,W. Europe Standard Time,true,1,1,postal_boundary,1443
 6065,Thaur,AT,Tirol,Bezirk Innsbruck-Land,W. Europe Standard Time,true,1,1,postal_boundary,1145
@@ -1225,7 +1225,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 6100,Seefeld in Tirol,AT,Tirol,Bezirk Innsbruck-Land,W. Europe Standard Time,true,1,1,postal_boundary,1182
 6103,Reith bei Seefeld,AT,Tirol,Bezirk Innsbruck-Land,W. Europe Standard Time,true,1,1,postal_boundary,420
 6105,Leutasch,AT,Tirol,Bezirk Innsbruck-Land,W. Europe Standard Time,true,1,1,postal_boundary,1204
-6108,Scharnitz,AT,Tirol,Bezirk Innsbruck-Land,W. Europe Standard Time,true,1,1,postal_boundary,631
+6108,Scharnitz,AT,Tirol,Bezirk Innsbruck-Land,W. Europe Standard Time,true,1,1,postal_boundary,630
 6111,Volders,AT,Tirol,Bezirk Innsbruck-Land,W. Europe Standard Time,true,1,1,postal_boundary,1228
 6112,Wattens,AT,Tirol,Bezirk Innsbruck-Land,W. Europe Standard Time,true,1,1,postal_boundary,1465
 6113,Wattenberg,AT,Tirol,Bezirk Innsbruck-Land,W. Europe Standard Time,true,1,1,postal_boundary,344
@@ -1250,7 +1250,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 6156,Gries am Brenner,AT,Tirol,Bezirk Innsbruck-Land,W. Europe Standard Time,true,1,1,postal_boundary,495
 6157,Obernberg am Brenner,AT,Tirol,Bezirk Innsbruck-Land,W. Europe Standard Time,true,1,1,postal_boundary,198
 6161,Natters,AT,Tirol,Bezirk Innsbruck-Land,W. Europe Standard Time,true,1,1,postal_boundary,601
-6162,Mutters,AT,Tirol,Bezirk Innsbruck-Land,W. Europe Standard Time,true,1,1,postal_boundary,619
+6162,Mutters,AT,Tirol,Bezirk Innsbruck-Land,W. Europe Standard Time,true,1,1,postal_boundary,618
 6165,Telfes im Stubai,AT,Tirol,Bezirk Innsbruck-Land,W. Europe Standard Time,true,1,1,postal_boundary,485
 6166,Fulpmes,AT,Tirol,Bezirk Innsbruck-Land,W. Europe Standard Time,true,1,1,postal_boundary,1174
 6167,Neustift im Stubaital,AT,Tirol,Bezirk Innsbruck-Land,W. Europe Standard Time,true,1,1,postal_boundary,1521
@@ -1301,10 +1301,10 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 6284,Ramsau im Zillertal,AT,Tirol,Bezirk Schwaz,W. Europe Standard Time,true,1,1,postal_boundary,482
 6290,Mayrhofen,AT,Tirol,Bezirk Schwaz,W. Europe Standard Time,true,1,1,postal_boundary,1122
 6292,Finkenberg,AT,Tirol,Bezirk Schwaz,W. Europe Standard Time,true,1,1,postal_boundary,493
-6293,Tux,AT,Tirol,Bezirk Schwaz,W. Europe Standard Time,true,1,1,postal_boundary,643
+6293,Tux,AT,Tirol,Bezirk Schwaz,W. Europe Standard Time,true,1,1,postal_boundary,645
 6294,Hintertux,AT,Tirol,Bezirk Schwaz,W. Europe Standard Time,true,1,1,postal_boundary,0
 6295,Ginzling,AT,Tirol,Bezirk Schwaz,W. Europe Standard Time,true,1,1,postal_boundary,0
-6300,Wörgl,AT,Tirol,Bezirk Kufstein,W. Europe Standard Time,true,1,1,postal_boundary,2319
+6300,Wörgl,AT,Tirol,Bezirk Kufstein,W. Europe Standard Time,true,1,1,postal_boundary,2320
 6305,Itter,AT,Tirol,Bezirk Kitzbühel,W. Europe Standard Time,true,1,1,postal_boundary,481
 6306,Söll,AT,Tirol,Bezirk Kufstein,W. Europe Standard Time,true,1,1,postal_boundary,1342
 6311,Wildschönau-Oberau,AT,Tirol,Bezirk Kufstein,W. Europe Standard Time,true,1,1,postal_boundary,0
@@ -1318,7 +1318,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 6324,Mariastein,AT,Tirol,Bezirk Kufstein,W. Europe Standard Time,true,1,1,postal_boundary,147
 6330,Kufstein,AT,Tirol,Bezirk Kufstein,W. Europe Standard Time,true,1,1,postal_boundary,2938
 6334,Schwoich,AT,Tirol,Bezirk Kufstein,W. Europe Standard Time,true,1,1,postal_boundary,916
-6335,Thiersee,AT,Tirol,Bezirk Kufstein,W. Europe Standard Time,true,1,1,postal_boundary,1374
+6335,Thiersee,AT,Tirol,Bezirk Kufstein,W. Europe Standard Time,true,1,1,postal_boundary,1376
 6336,Langkampfen,AT,Tirol,Bezirk Kufstein,W. Europe Standard Time,true,1,1,postal_boundary,1372
 6341,Ebbs,AT,Tirol,Bezirk Kufstein,W. Europe Standard Time,true,1,1,postal_boundary,1868
 6342,Niederndorf,AT,Tirol,Bezirk Kufstein,W. Europe Standard Time,true,1,1,postal_boundary,908
@@ -1368,11 +1368,11 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 6432,Sautens,AT,Tirol,Bezirk Imst,W. Europe Standard Time,true,1,1,postal_boundary,553
 6433,Oetz,AT,Tirol,Bezirk Imst,W. Europe Standard Time,true,1,1,postal_boundary,865
 6441,Umhausen,AT,Tirol,Bezirk Imst,W. Europe Standard Time,true,1,1,postal_boundary,1138
-6444,Längenfeld,AT,Tirol,Bezirk Imst,W. Europe Standard Time,true,1,1,postal_boundary,1661
+6444,Längenfeld,AT,Tirol,Bezirk Imst,W. Europe Standard Time,true,1,1,postal_boundary,1662
 6450,Sölden,AT,Tirol,Bezirk Imst,W. Europe Standard Time,true,1,1,postal_boundary,1149
 6456,Obergurgl,AT,Tirol,Bezirk Imst,W. Europe Standard Time,true,1,1,postal_boundary,0
 6458,Vent,AT,Tirol,Bezirk Imst,W. Europe Standard Time,true,1,1,postal_boundary,0
-6460,Imst,AT,Tirol,Bezirk Imst,W. Europe Standard Time,true,1,1,postal_boundary,2600
+6460,Imst,AT,Tirol,Bezirk Imst,W. Europe Standard Time,true,1,1,postal_boundary,2601
 6462,Karres,AT,Tirol,Bezirk Imst,W. Europe Standard Time,true,1,1,postal_boundary,205
 6463,Karrösten,AT,Tirol,Bezirk Imst,W. Europe Standard Time,true,1,1,postal_boundary,259
 6464,Tarrenz,AT,Tirol,Bezirk Imst,W. Europe Standard Time,true,1,1,postal_boundary,978
@@ -1395,14 +1395,14 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 6528,Fendels,AT,Tirol,Bezirk Landeck,W. Europe Standard Time,true,1,1,postal_boundary,96
 6531,Ried im Oberinntal,AT,Tirol,Bezirk Landeck,W. Europe Standard Time,true,1,1,postal_boundary,392
 6532,Ladis,AT,Tirol,Bezirk Landeck,W. Europe Standard Time,true,1,1,postal_boundary,268
-6533,Fiss,AT,Tirol,Bezirk Landeck,W. Europe Standard Time,true,1,1,postal_boundary,377
-6534,Serfaus,AT,Tirol,Bezirk Landeck,W. Europe Standard Time,true,1,1,postal_boundary,477
+6533,Fiss,AT,Tirol,Bezirk Landeck,W. Europe Standard Time,true,1,1,postal_boundary,380
+6534,Serfaus,AT,Tirol,Bezirk Landeck,W. Europe Standard Time,true,1,1,postal_boundary,479
 6541,Tösens,AT,Tirol,Bezirk Landeck,W. Europe Standard Time,true,1,1,postal_boundary,232
 6542,Pfunds,AT,Tirol,Bezirk Landeck,W. Europe Standard Time,true,1,1,postal_boundary,841
 6543,Nauders,AT,Tirol,Bezirk Landeck,W. Europe Standard Time,true,1,1,postal_boundary,633
 6544,Spiss,AT,Tirol,Bezirk Landeck,W. Europe Standard Time,true,1,1,postal_boundary,53
 6551,Pians,AT,Tirol,Bezirk Landeck,W. Europe Standard Time,true,1,1,postal_boundary,263
-6552,Tobadill,AT,Tirol,Bezirk Landeck,W. Europe Standard Time,true,1,1,postal_boundary,203
+6552,Tobadill,AT,Tirol,Bezirk Landeck,W. Europe Standard Time,true,1,1,postal_boundary,204
 6553,See,AT,Tirol,Bezirk Landeck,W. Europe Standard Time,true,1,1,postal_boundary,356
 6555,Kappl,AT,Tirol,Bezirk Landeck,W. Europe Standard Time,true,1,1,postal_boundary,763
 6561,Ischgl,AT,Tirol,Bezirk Landeck,W. Europe Standard Time,true,1,1,postal_boundary,543
@@ -1474,7 +1474,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 6791,St. Gallenkirch,AT,Vorarlberg,Bezirk Bludenz,W. Europe Standard Time,true,1,1,postal_boundary,1038
 6793,Gaschurn,AT,Vorarlberg,Bezirk Bludenz,W. Europe Standard Time,true,1,1,postal_boundary,601
 6794,Partenen,AT,Vorarlberg,Bezirk Bludenz,W. Europe Standard Time,true,1,1,postal_boundary,3
-6800,Feldkirch,AT,Vorarlberg,Bezirk Feldkirch,W. Europe Standard Time,true,1,1,postal_boundary,8356
+6800,Feldkirch,AT,Vorarlberg,Bezirk Feldkirch,W. Europe Standard Time,true,1,1,postal_boundary,8357
 6811,Göfis,AT,Vorarlberg,Bezirk Feldkirch,W. Europe Standard Time,true,1,1,postal_boundary,1082
 6812,Meiningen,AT,Vorarlberg,Bezirk Feldkirch,W. Europe Standard Time,true,1,1,postal_boundary,831
 6820,Frastanz,AT,Vorarlberg,Bezirk Feldkirch,W. Europe Standard Time,true,1,1,postal_boundary,1894
@@ -1508,7 +1508,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 6888,Schröcken,AT,Vorarlberg,Bezirk Bregenz,W. Europe Standard Time,true,1,1,postal_boundary,128
 6890,Lustenau,AT,Vorarlberg,Bezirk Dornbirn,W. Europe Standard Time,true,1,1,postal_boundary,5775
 6900,Bregenz,AT,Vorarlberg,Bezirk Bregenz,W. Europe Standard Time,true,1,1,postal_boundary,3940
-6911,Lochau,AT,Vorarlberg,Bezirk Bregenz,W. Europe Standard Time,true,1,1,postal_boundary,1055
+6911,Lochau,AT,Vorarlberg,Bezirk Bregenz,W. Europe Standard Time,true,1,1,postal_boundary,1056
 6912,Hörbranz,AT,Vorarlberg,Bezirk Bregenz,W. Europe Standard Time,true,1,1,postal_boundary,1782
 6914,Hohenweiler,AT,Vorarlberg,Bezirk Bregenz,W. Europe Standard Time,true,1,1,postal_boundary,443
 6921,Kennelbach,AT,Vorarlberg,Bezirk Bregenz,W. Europe Standard Time,true,1,1,postal_boundary,434
@@ -1525,11 +1525,11 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 6960,Wolfurt-Bahnhof,AT,Vorarlberg,Bezirk Bregenz,W. Europe Standard Time,true,1,1,postal_boundary,0
 6971,Hard,AT,Vorarlberg,Bezirk Bregenz,W. Europe Standard Time,true,1,1,postal_boundary,3495
 6972,Fußach,AT,Vorarlberg,Bezirk Bregenz,W. Europe Standard Time,true,1,1,postal_boundary,951
-6973,Höchst,AT,Vorarlberg,Bezirk Bregenz,W. Europe Standard Time,true,1,1,postal_boundary,2525
+6973,Höchst,AT,Vorarlberg,Bezirk Bregenz,W. Europe Standard Time,true,1,1,postal_boundary,2529
 6974,Gaißau,AT,Vorarlberg,Bezirk Bregenz,W. Europe Standard Time,true,1,1,postal_boundary,682
 6991,Riezlern,AT,Vorarlberg,Bezirk Bregenz,W. Europe Standard Time,true,1,1,postal_boundary,148
 6992,Hirschegg,AT,Vorarlberg,Bezirk Bregenz,W. Europe Standard Time,true,1,1,postal_boundary,3
-6993,Mittelberg,AT,Vorarlberg,Bezirk Bregenz,W. Europe Standard Time,true,1,1,postal_boundary,453
+6993,Mittelberg,AT,Vorarlberg,Bezirk Bregenz,W. Europe Standard Time,true,1,1,postal_boundary,452
 7000,Eisenstadt,AT,Burgenland,Eisenstadt,W. Europe Standard Time,true,1,1,postal_boundary,4169
 7011,Siegendorf,AT,Burgenland,Bezirk Eisenstadt-Umgebung,W. Europe Standard Time,true,1,1,postal_boundary,1418
 7012,Zagersdorf,AT,Burgenland,Bezirk Eisenstadt-Umgebung,W. Europe Standard Time,true,1,1,postal_boundary,507
@@ -1586,14 +1586,14 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 7221,Marz,AT,Burgenland,Bezirk Mattersburg,W. Europe Standard Time,true,1,1,postal_boundary,941
 7222,Rohrbach bei Mattersburg,AT,Burgenland,Bezirk Mattersburg,W. Europe Standard Time,true,1,1,postal_boundary,1076
 7223,Sieggraben,AT,Burgenland,Bezirk Mattersburg,W. Europe Standard Time,true,1,1,postal_boundary,547
-7301,Deutschkreutz,AT,Burgenland,Bezirk Oberpullendorf,W. Europe Standard Time,true,1,1,postal_boundary,1589
+7301,Deutschkreutz,AT,Burgenland,Bezirk Oberpullendorf,W. Europe Standard Time,true,1,1,postal_boundary,1626
 7302,Nikitsch,AT,Burgenland,Bezirk Oberpullendorf,W. Europe Standard Time,true,1,1,postal_boundary,543
-7304,Großwarasdorf,AT,Burgenland,Bezirk Oberpullendorf,W. Europe Standard Time,true,1,1,postal_boundary,905
-7311,Neckenmarkt,AT,Burgenland,Bezirk Oberpullendorf,W. Europe Standard Time,true,1,1,postal_boundary,912
+7304,Großwarasdorf,AT,Burgenland,Bezirk Oberpullendorf,W. Europe Standard Time,true,1,1,postal_boundary,908
+7311,Neckenmarkt,AT,Burgenland,Bezirk Oberpullendorf,W. Europe Standard Time,true,1,1,postal_boundary,918
 7312,Horitschon,AT,Burgenland,Bezirk Oberpullendorf,W. Europe Standard Time,true,1,1,postal_boundary,647
 7321,Lackendorf,AT,Burgenland,Bezirk Oberpullendorf,W. Europe Standard Time,true,1,1,postal_boundary,294
 7322,Lackenbach,AT,Burgenland,Bezirk Oberpullendorf,W. Europe Standard Time,true,1,1,postal_boundary,757
-7323,Ritzing,AT,Burgenland,Bezirk Oberpullendorf,W. Europe Standard Time,true,1,1,postal_boundary,609
+7323,Ritzing,AT,Burgenland,Bezirk Oberpullendorf,W. Europe Standard Time,true,1,1,postal_boundary,614
 7331,Weppersdorf,AT,Burgenland,Bezirk Oberpullendorf,W. Europe Standard Time,true,1,1,postal_boundary,554
 7332,Kobersdorf,AT,Burgenland,Bezirk Oberpullendorf,W. Europe Standard Time,true,1,1,postal_boundary,544
 7341,Markt St. Martin,AT,Burgenland,Bezirk Oberpullendorf,W. Europe Standard Time,true,1,1,postal_boundary,1
@@ -1654,7 +1654,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 7544,Tobaj,AT,Burgenland,Bezirk Güssing,W. Europe Standard Time,true,1,1,postal_boundary,679
 7545,Neustift bei Güssing,AT,Burgenland,Bezirk Güssing,W. Europe Standard Time,true,1,1,postal_boundary,270
 7546,Moschendorf,AT,Burgenland,Bezirk Güssing,W. Europe Standard Time,true,1,1,postal_boundary,284
-7550,Wörterberg,AT,Burgenland,Bezirk Güssing,W. Europe Standard Time,true,1,1,postal_boundary,240
+7550,Wörterberg,AT,Burgenland,Bezirk Güssing,W. Europe Standard Time,true,1,1,postal_boundary,243
 7551,Stegersbach,AT,Burgenland,Bezirk Güssing,W. Europe Standard Time,true,1,1,postal_boundary,1190
 7552,Stinatz,AT,Burgenland,Bezirk Güssing,W. Europe Standard Time,true,1,1,postal_boundary,420
 7553,Bocksdorf,AT,Burgenland,Bezirk Güssing,W. Europe Standard Time,true,1,1,postal_boundary,375
@@ -1665,10 +1665,10 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 7564,Dobersdorf,AT,Burgenland,Bezirk Jennersdorf,W. Europe Standard Time,true,1,1,postal_boundary,26
 7571,Rudersdorf,AT,Burgenland,Bezirk Jennersdorf,W. Europe Standard Time,true,1,1,postal_boundary,696
 7572,Deutsch Kaltenbrunn,AT,Burgenland,Bezirk Jennersdorf,W. Europe Standard Time,true,1,1,postal_boundary,703
-7574,Burgauberg-Neudauberg,AT,Burgenland,Bezirk Güssing,W. Europe Standard Time,true,1,1,postal_boundary,601
-8010,Graz,AT,Steiermark,Graz,W. Europe Standard Time,true,1,1,postal_boundary,15362
-8020,Graz,AT,Steiermark,Graz,W. Europe Standard Time,true,1,2,postal_boundary,10178
-8036,Graz,AT,Steiermark,Graz,W. Europe Standard Time,true,1,3,postal_boundary,167
+7574,Burgauberg-Neudauberg,AT,Burgenland,Bezirk Güssing,W. Europe Standard Time,true,1,1,postal_boundary,602
+8010,Graz,AT,Steiermark,Graz,W. Europe Standard Time,true,1,1,postal_boundary,15361
+8020,Graz,AT,Steiermark,Graz,W. Europe Standard Time,true,1,2,postal_boundary,10190
+8036,Graz,AT,Steiermark,Graz,W. Europe Standard Time,true,1,3,postal_boundary,166
 8041,Graz-Liebenau,AT,Steiermark,Graz,W. Europe Standard Time,true,1,1,postal_boundary,0
 8042,Graz-St. Peter,AT,Steiermark,Graz,W. Europe Standard Time,true,1,1,postal_boundary,0
 8043,Graz-Kroisbach,AT,Steiermark,Graz,W. Europe Standard Time,true,1,1,postal_boundary,0
@@ -1690,7 +1690,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 8063,Eggersdorf bei Graz,AT,Steiermark,Bezirk Graz-Umgebung,W. Europe Standard Time,true,1,1,postal_boundary,2068
 8071,Hausmannstätten,AT,Steiermark,Bezirk Graz-Umgebung,W. Europe Standard Time,true,1,1,postal_boundary,1172
 8072,Fernitz,AT,Steiermark,Bezirk Graz-Umgebung,W. Europe Standard Time,true,1,1,postal_boundary,32
-8073,Feldkirchen bei Graz,AT,Steiermark,Bezirk Graz-Umgebung,W. Europe Standard Time,true,1,1,postal_boundary,1257
+8073,Feldkirchen bei Graz,AT,Steiermark,Bezirk Graz-Umgebung,W. Europe Standard Time,true,1,1,postal_boundary,1256
 8074,Raaba,AT,Steiermark,Bezirk Graz-Umgebung,W. Europe Standard Time,true,1,1,postal_boundary,89
 8075,Hart bei Graz,AT,Steiermark,Bezirk Graz-Umgebung,W. Europe Standard Time,true,1,1,postal_boundary,1469
 8076,Vasoldsberg,AT,Steiermark,Bezirk Graz-Umgebung,W. Europe Standard Time,true,1,1,postal_boundary,1756
@@ -1722,7 +1722,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 8151,Hitzendorf,AT,Steiermark,Bezirk Graz-Umgebung,W. Europe Standard Time,true,1,1,postal_boundary,2139
 8152,Stallhofen,AT,Steiermark,Bezirk Voitsberg,W. Europe Standard Time,true,1,1,postal_boundary,1131
 8153,Geistthal,AT,Steiermark,Bezirk Graz-Umgebung,W. Europe Standard Time,true,1,1,postal_boundary,1
-8160,Weiz,AT,Steiermark,Bezirk Weiz,W. Europe Standard Time,true,1,1,postal_boundary,3528
+8160,Weiz,AT,Steiermark,Bezirk Weiz,W. Europe Standard Time,true,1,1,postal_boundary,3527
 8162,Passail,AT,Steiermark,Bezirk Weiz,W. Europe Standard Time,true,1,1,postal_boundary,1551
 8163,Fladnitz an der Teichalm,AT,Steiermark,Bezirk Weiz,W. Europe Standard Time,true,1,1,postal_boundary,686
 8164,Gutenberg,AT,Steiermark,Bezirk Weiz,W. Europe Standard Time,true,1,1,postal_boundary,627
@@ -1749,10 +1749,10 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 8232,Grafendorf bei Hartberg,AT,Steiermark,Bezirk Hartberg-Fürstenfeld,W. Europe Standard Time,true,1,1,postal_boundary,1106
 8233,Lafnitz,AT,Steiermark,Bezirk Hartberg-Fürstenfeld,W. Europe Standard Time,true,1,1,postal_boundary,346
 8234,Rohrbach an der Lafnitz,AT,Steiermark,Bezirk Hartberg-Fürstenfeld,W. Europe Standard Time,true,1,1,postal_boundary,784
-8240,Friedberg,AT,Steiermark,Bezirk Hartberg-Fürstenfeld,W. Europe Standard Time,true,1,1,postal_boundary,1003
-8241,Dechantskirchen,AT,Steiermark,Bezirk Hartberg-Fürstenfeld,W. Europe Standard Time,true,1,1,postal_boundary,739
+8240,Friedberg,AT,Steiermark,Bezirk Hartberg-Fürstenfeld,W. Europe Standard Time,true,1,1,postal_boundary,1005
+8241,Dechantskirchen,AT,Steiermark,Bezirk Hartberg-Fürstenfeld,W. Europe Standard Time,true,1,1,postal_boundary,767
 8242,St. Lorenzen am Wechsel,AT,Steiermark,Bezirk Hartberg-Fürstenfeld,W. Europe Standard Time,true,1,1,postal_boundary,1
-8243,Pinggau,AT,Steiermark,Bezirk Hartberg-Fürstenfeld,W. Europe Standard Time,true,1,1,postal_boundary,971
+8243,Pinggau,AT,Steiermark,Bezirk Hartberg-Fürstenfeld,W. Europe Standard Time,true,1,1,postal_boundary,987
 8244,Schäffern,AT,Steiermark,Bezirk Hartberg-Fürstenfeld,W. Europe Standard Time,true,1,1,postal_boundary,392
 8250,Vorau,AT,Steiermark,Bezirk Hartberg-Fürstenfeld,W. Europe Standard Time,true,1,1,postal_boundary,1562
 8251,Bruck an der Lafnitz,AT,Steiermark,Bezirk Hartberg-Fürstenfeld,W. Europe Standard Time,true,1,1,postal_boundary,0
@@ -1769,11 +1769,11 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 8272,Sebersdorf,AT,Steiermark,Bezirk Hartberg-Fürstenfeld,W. Europe Standard Time,true,1,1,postal_boundary,117
 8273,Ebersdorf,AT,Steiermark,Bezirk Hartberg-Fürstenfeld,W. Europe Standard Time,true,1,1,postal_boundary,423
 8274,Buch,AT,Steiermark,Bezirk Hartberg-Fürstenfeld,W. Europe Standard Time,true,1,1,postal_boundary,0
-8280,Fürstenfeld,AT,Steiermark,Bezirk Hartberg-Fürstenfeld,W. Europe Standard Time,true,1,1,postal_boundary,2838
-8282,Bad Loipersdorf,AT,Steiermark,Bezirk Hartberg-Fürstenfeld,W. Europe Standard Time,true,1,1,postal_boundary,551
+8280,Fürstenfeld,AT,Steiermark,Bezirk Hartberg-Fürstenfeld,W. Europe Standard Time,true,1,1,postal_boundary,2845
+8282,Bad Loipersdorf,AT,Steiermark,Bezirk Hartberg-Fürstenfeld,W. Europe Standard Time,true,1,1,postal_boundary,567
 8283,Bad Blumau,AT,Steiermark,Bezirk Hartberg-Fürstenfeld,W. Europe Standard Time,true,1,1,postal_boundary,616
 8291,Burgau,AT,Steiermark,Bezirk Hartberg-Fürstenfeld,W. Europe Standard Time,true,1,1,postal_boundary,485
-8292,Neudau,AT,Steiermark,Bezirk Hartberg-Fürstenfeld,W. Europe Standard Time,true,1,1,postal_boundary,530
+8292,Neudau,AT,Steiermark,Bezirk Hartberg-Fürstenfeld,W. Europe Standard Time,true,1,1,postal_boundary,531
 8293,Wörth an der Lafnitz,AT,Steiermark,Bezirk Hartberg-Fürstenfeld,W. Europe Standard Time,true,1,1,postal_boundary,3
 8294,Unterrohr,AT,Steiermark,Bezirk Hartberg-Fürstenfeld,W. Europe Standard Time,true,1,1,postal_boundary,4
 8295,St. Johann in der Haide,AT,Steiermark,Bezirk Hartberg-Fürstenfeld,W. Europe Standard Time,true,1,1,postal_boundary,0
@@ -1785,8 +1785,8 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 8321,St. Margarethen an der Raab,AT,Steiermark,Bezirk Weiz,W. Europe Standard Time,true,1,1,postal_boundary,1516
 8322,Studenzen,AT,Steiermark,Bezirk Südoststeiermark,W. Europe Standard Time,true,1,1,postal_boundary,9
 8323,St. Marein bei Graz,AT,Steiermark,Bezirk Graz-Umgebung,W. Europe Standard Time,true,1,1,postal_boundary,9
-8324,Kirchberg an der Raab,AT,Steiermark,Bezirk Südoststeiermark,W. Europe Standard Time,true,1,1,postal_boundary,1227
-8330,Feldbach,AT,Steiermark,Bezirk Südoststeiermark,W. Europe Standard Time,true,1,1,postal_boundary,4526
+8324,Kirchberg an der Raab,AT,Steiermark,Bezirk Südoststeiermark,W. Europe Standard Time,true,1,1,postal_boundary,1229
+8330,Feldbach,AT,Steiermark,Bezirk Südoststeiermark,W. Europe Standard Time,true,1,1,postal_boundary,4531
 8332,Edelsbach bei Feldbach,AT,Steiermark,Bezirk Südoststeiermark,W. Europe Standard Time,true,1,1,postal_boundary,384
 8333,Riegersburg,AT,Steiermark,Bezirk Südoststeiermark,W. Europe Standard Time,true,1,1,postal_boundary,793
 8334,Lödersdorf,AT,Steiermark,Bezirk Südoststeiermark,W. Europe Standard Time,true,1,1,postal_boundary,6
@@ -1795,7 +1795,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 8343,Trautmannsdorf in Oststeiermark,AT,Steiermark,Bezirk Südoststeiermark,W. Europe Standard Time,true,1,1,postal_boundary,1
 8344,Bad Gleichenberg,AT,Steiermark,Bezirk Südoststeiermark,W. Europe Standard Time,true,1,1,postal_boundary,1789
 8345,Straden,AT,Steiermark,Bezirk Südoststeiermark,W. Europe Standard Time,true,1,1,postal_boundary,1542
-8350,Fehring,AT,Steiermark,Bezirk Südoststeiermark,W. Europe Standard Time,true,1,1,postal_boundary,2086
+8350,Fehring,AT,Steiermark,Bezirk Südoststeiermark,W. Europe Standard Time,true,1,1,postal_boundary,2092
 8352,Unterlamm,AT,Steiermark,Bezirk Südoststeiermark,W. Europe Standard Time,true,1,1,postal_boundary,505
 8353,Kapfenstein,AT,Steiermark,Bezirk Südoststeiermark,W. Europe Standard Time,true,1,1,postal_boundary,457
 8354,St. Anna am Aigen,AT,Steiermark,Bezirk Südoststeiermark,W. Europe Standard Time,true,1,1,postal_boundary,2
@@ -1911,7 +1911,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 8670,Krieglach,AT,Steiermark,Bezirk Bruck-Mürzzuschlag,W. Europe Standard Time,true,1,1,postal_boundary,1848
 8671,Alpl,AT,Steiermark,Bezirk Weiz,W. Europe Standard Time,true,1,1,postal_boundary,1
 8672,St. Kathrein am Hauenstein,AT,Steiermark,Bezirk Weiz,W. Europe Standard Time,true,1,1,postal_boundary,253
-8673,Ratten,AT,Steiermark,Bezirk Weiz,W. Europe Standard Time,true,1,1,postal_boundary,355
+8673,Ratten,AT,Steiermark,Bezirk Weiz,W. Europe Standard Time,true,1,1,postal_boundary,357
 8674,Rettenegg,AT,Steiermark,Bezirk Weiz,W. Europe Standard Time,true,1,1,postal_boundary,344
 8680,Mürzzuschlag,AT,Steiermark,Bezirk Bruck-Mürzzuschlag,W. Europe Standard Time,true,1,1,postal_boundary,1700
 8682,Mürzzuschlag-Hönigsberg,AT,Steiermark,Bezirk Bruck-Mürzzuschlag,W. Europe Standard Time,true,1,1,postal_boundary,1
@@ -1933,9 +1933,9 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 8732,Seckau,AT,Steiermark,Bezirk Murtal,W. Europe Standard Time,true,1,1,postal_boundary,553
 8733,St. Marein bei Knittelfeld,AT,Steiermark,Bezirk Murtal,W. Europe Standard Time,true,1,1,postal_boundary,1
 8734,Großlobming,AT,Steiermark,Bezirk Murtal,W. Europe Standard Time,true,1,1,postal_boundary,507
-8740,Zeltweg,AT,Steiermark,Bezirk Murtal,W. Europe Standard Time,true,1,1,postal_boundary,1376
+8740,Zeltweg,AT,Steiermark,Bezirk Murtal,W. Europe Standard Time,true,1,1,postal_boundary,1377
 8741,Weißkirchen in Steiermark,AT,Steiermark,Bezirk Murtal,W. Europe Standard Time,true,1,1,postal_boundary,1425
-8742,Obdach,AT,Steiermark,Bezirk Murtal,W. Europe Standard Time,true,1,1,postal_boundary,1616
+8742,Obdach,AT,Steiermark,Bezirk Murtal,W. Europe Standard Time,true,1,1,postal_boundary,1618
 8750,Judenburg,AT,Steiermark,Bezirk Murtal,W. Europe Standard Time,true,1,1,postal_boundary,2765
 8753,Fohnsdorf,AT,Steiermark,Bezirk Murtal,W. Europe Standard Time,true,1,1,postal_boundary,1454
 8754,Thalheim,AT,Steiermark,Bezirk Murtal,W. Europe Standard Time,true,1,1,postal_boundary,2
@@ -1986,7 +1986,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 8900,Selzthal,AT,Steiermark,Bezirk Liezen,W. Europe Standard Time,true,1,1,postal_boundary,591
 8903,Lassing,AT,Steiermark,Bezirk Liezen,W. Europe Standard Time,true,1,1,postal_boundary,481
 8904,Ardning,AT,Steiermark,Bezirk Liezen,W. Europe Standard Time,true,1,1,postal_boundary,506
-8911,Admont,AT,Steiermark,Bezirk Liezen,W. Europe Standard Time,true,1,1,postal_boundary,1668
+8911,Admont,AT,Steiermark,Bezirk Liezen,W. Europe Standard Time,true,1,1,postal_boundary,1667
 8912,Johnsbach,AT,Steiermark,Bezirk Liezen,W. Europe Standard Time,true,1,1,postal_boundary,1
 8913,Weng,AT,Steiermark,Bezirk Liezen,W. Europe Standard Time,true,1,1,postal_boundary,0
 8920,Hieflau,AT,Steiermark,Bezirk Liezen,W. Europe Standard Time,true,1,1,postal_boundary,19
@@ -2026,7 +2026,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 8990,Bad Aussee,AT,Steiermark,Bezirk Liezen,W. Europe Standard Time,true,1,1,postal_boundary,646
 8992,Altaussee,AT,Steiermark,Bezirk Liezen,W. Europe Standard Time,true,1,1,postal_boundary,1401
 8993,Grundlsee,AT,Steiermark,Bezirk Liezen,W. Europe Standard Time,true,1,1,postal_boundary,777
-9020,Klagenfurt am Wörthersee,AT,Kärnten,Klagenfurt am Wörthersee,W. Europe Standard Time,true,1,1,postal_boundary,6258
+9020,Klagenfurt am Wörthersee,AT,Kärnten,Klagenfurt am Wörthersee,W. Europe Standard Time,true,1,1,postal_boundary,6259
 9061,Klagenfurt-Wölfnitz,AT,Kärnten,Klagenfurt am Wörthersee,W. Europe Standard Time,true,1,1,postal_boundary,1
 9062,Moosburg,AT,Kärnten,Bezirk Klagenfurt-Land,W. Europe Standard Time,true,1,1,postal_boundary,1604
 9063,Maria Saal,AT,Kärnten,Bezirk Klagenfurt-Land,W. Europe Standard Time,true,1,1,postal_boundary,1544
@@ -2119,7 +2119,7 @@ code,city,country,state,county,time_zone,is_primary_location,location_rank,posta
 9470,St. Paul im Lavanttal,AT,Kärnten,Bezirk Wolfsberg,W. Europe Standard Time,true,1,1,postal_boundary,1108
 9472,Ettendorf,AT,Kärnten,Bezirk Wolfsberg,W. Europe Standard Time,true,1,1,postal_boundary,0
 9473,Lavamünd,AT,Kärnten,Bezirk Wolfsberg,W. Europe Standard Time,true,1,1,postal_boundary,751
-9500,Villach,AT,Kärnten,Villach,W. Europe Standard Time,true,1,1,postal_boundary,9180
+9500,Villach,AT,Kärnten,Villach,W. Europe Standard Time,true,1,1,postal_boundary,9181
 9504,Villach-Warmbad Villach,AT,Kärnten,Villach,W. Europe Standard Time,true,1,1,postal_boundary,0
 9520,Sattendorf,AT,Kärnten,Bezirk Villach-Land,W. Europe Standard Time,true,1,1,postal_boundary,2
 9521,Treffen,AT,Kärnten,Bezirk Villach-Land,W. Europe Standard Time,true,1,1,postal_boundary,10
